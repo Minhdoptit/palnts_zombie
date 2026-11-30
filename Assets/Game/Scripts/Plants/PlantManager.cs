@@ -43,6 +43,8 @@ public class PlantManager : Singleton<PlantManager>
             "Cherry Peashooter",
             250,
             300,
+            2,
+            EffectHitType.Burn,
             "Fusion: Peashooter + Cherry Bomb. Fires explosive cherry peas that deal AoE burn damage.");
 
         RegisterRuntimeCherryPlant(
@@ -51,10 +53,62 @@ public class PlantManager : Singleton<PlantManager>
             "Cherry Repeater",
             350,
             350,
+            2,
+            EffectHitType.Burn,
             "Fusion: Cherry Peashooter + Peashooter (or Repeater + Cherry Bomb). Fires a double burst of explosive cherry peas.");
+
+        RegisterRuntimeCherryPlant(
+            PlantType.CherryGatling,
+            PoolKey.CherryGatling,
+            "Cherry Gatling",
+            500,
+            450,
+            3,
+            EffectHitType.Burn,
+            "Fusion: Cherry Repeater + Cherry Peashooter (or Repeater). Fires a 4-shot rapid barrage of explosive cherry peas.");
+
+        RegisterRuntimeCherryPlant(
+            PlantType.CherrySunflower,
+            PoolKey.CherrySunflower,
+            "Cherry Sunflower",
+            200,
+            350,
+            2,
+            EffectHitType.Burn,
+            "Fusion: Sunflower + Cherry Bomb. Produces double Sun and explodes like a Cherry Bomb when eaten.");
+
+        RegisterRuntimeCherryPlant(
+            PlantType.FireGatling,
+            PoolKey.FireGatling,
+            "Fire Gatling",
+            450,
+            420,
+            3,
+            EffectHitType.Burn,
+            "Fusion: Fireshooter + Repeater (or Cherry Repeater + Jalapeno). Fires a 4-shot blazing fire barrage.");
+
+        RegisterRuntimeCherryPlant(
+            PlantType.IceGatling,
+            PoolKey.IceGatling,
+            "Ice Gatling",
+            450,
+            420,
+            3,
+            EffectHitType.Chill,
+            "Fusion: Snowpea + Repeater (or Snowpea + IceStorm). Fires a 4-shot frost barrage that chills zombies.");
+
+        RegisterRuntimeCherryPlant(
+            PlantType.FrostfirePea,
+            PoolKey.FrostfirePea,
+            "Frostfire Pea",
+            375,
+            380,
+            3,
+            EffectHitType.Burn,
+            "Fusion: Fireshooter + Snowpea. Fires alternating Fire and Ice projectiles.");
     }
 
-    private void RegisterRuntimeCherryPlant(PlantType plantType, PoolKey poolKey, string plantName, int sunCost, int maxHP, string description)
+    private void RegisterRuntimeCherryPlant(PlantType plantType, PoolKey poolKey, string plantName, int sunCost, int maxHP, int tier, EffectHitType hitType, string description)
     {
         if (plantKeyLookup.ContainsKey(plantType) && dataLookup.ContainsKey(plantType)) return;
 
@@ -62,12 +116,13 @@ public class PlantManager : Singleton<PlantManager>
         data.name = plantName;
         data.plantName = plantName;
         data.plantType = plantType;
-        data.tier = 2;
+        data.tier = tier;
         data.maxHP = maxHP;
         data.sunCost = sunCost;
         data.description = description;
-        data.effectHitType = EffectHitType.Burn;
-        data.damageSource = DamageSource.Burn;
+        data.effectHitType = hitType;
+        data.effectDuration = 5f;
+        data.damageSource = hitType == EffectHitType.Burn ? DamageSource.Burn : DamageSource.Normal;
         data.rangeRow = 1;
         data.aoeDamage = 30;
 
@@ -155,7 +210,11 @@ public class PlantManager : Singleton<PlantManager>
         cell.SetPlant(result.GetFieldType(), result, plantToPlace);
 
         if (isFusion)
+        {
             plantToPlace.VisualHandler?.PlayFusionFeedback();
+            CharacterEffects.PlayFusion(result, cell.transform.position, cell.Row);
+            FusionHUDController.ShowFusionBanner(result);
+        }
 
         EndDrag();
     }
@@ -200,6 +259,43 @@ public class PlantManager : Singleton<PlantManager>
         ghostPlant.SetupAsGhost(cell, plantType.GetFieldType());
     }
 
+    public PlantBase SpawnPlantDirect(Cell cell, PlantType plantType)
+    {
+        if (cell == null || !cell.CanPlant()) return null;
+        if (!plantKeyLookup.TryGetValue(plantType, out var key)) return null;
+        if (!dataLookup.TryGetValue(plantType, out var data)) return null;
+
+        FieldType fieldType = plantType.GetFieldType();
+        if (cell.GetPlantInstance(fieldType) != null)
+            DestroyPlantAt(cell, fieldType);
+
+        var plant = PoolManager.Instance.Get<PlantBase>(key, cell.transform.position, Quaternion.identity);
+        if (plant == null) return null;
+
+        plant.Init(data);
+        plant.transform.position = cell.transform.position;
+        plant.SetupAsReal(cell, fieldType, false);
+        cell.SetPlant(fieldType, plantType, plant);
+        plant.VisualHandler?.PlayFusionFeedback();
+        return plant;
+    }
+
+    public void ClearAllPlants()
+    {
+        if (GridManager.Instance == null) return;
+        for (int r = 0; r < GridManager.Instance.Row; r++)
+        {
+            for (int c = 0; c < GridManager.Instance.Col; c++)
+            {
+                var cell = GridManager.Instance.GetCell(r, c);
+                if (cell == null) continue;
+                if (cell.NormalPlantInstance != null) DestroyPlantAt(cell, FieldType.Normal);
+                if (cell.SupportPlantInstance != null) DestroyPlantAt(cell, FieldType.Support);
+            }
+        }
+    }
+
     public PlantData GetPlantData(PlantType plantType) => dataLookup[plantType];
+    public PlantData TryGetPlantData(PlantType plantType) => dataLookup.TryGetValue(plantType, out var d) ? d : null;
     public PoolKey GetPoolKey(PlantType plantType) => plantKeyLookup[plantType];
 }

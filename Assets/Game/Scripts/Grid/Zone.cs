@@ -76,13 +76,21 @@ public class Zone : MonoBehaviour
         bool isFusion = canPlace && plantManager.CurrentPlantType.HasValue && result.Value != plantManager.CurrentPlantType.Value;
         cell.ToggleHighlight(canPlace, isFusion);
         if (isFusion)
+        {
             cell.GetPlantInstance(result.Value.GetFieldType())?.VisualHandler?.FlashHit();
+            FusionHUDController.SetHoverFusion(result.Value, cell.transform.position);
+        }
+        else
+        {
+            FusionHUDController.ClearHoverFusion();
+        }
     }
 
     public void OnDragHoverExit()
     {
         if (!dragController.IsDragging) return;
         cell.ToggleHighlight(false);
+        FusionHUDController.ClearHoverFusion();
     }
 
     private PlantBase GetPlantInCell() => cell.GetPlantInstance(fieldType);

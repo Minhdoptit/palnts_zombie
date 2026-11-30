@@ -44,11 +44,23 @@ public class FusionDatabase
             { new FusionKey(PlantType.Peashooter, PlantType.CherryBomb), PlantType.CherryPeashooter },
             { new FusionKey(PlantType.CherryPeashooter, PlantType.Peashooter), PlantType.CherryRepeater },
             { new FusionKey(PlantType.Repeater, PlantType.CherryBomb), PlantType.CherryRepeater },
+            { new FusionKey(PlantType.CherryRepeater, PlantType.CherryPeashooter), PlantType.CherryGatling },
+            { new FusionKey(PlantType.CherryRepeater, PlantType.Repeater), PlantType.CherryGatling },
+            { new FusionKey(PlantType.Sunflower, PlantType.CherryBomb), PlantType.CherrySunflower },
+
+            // Fire & Ice ultimate fusions
+            { new FusionKey(PlantType.Fireshooter, PlantType.Repeater), PlantType.FireGatling },
+            { new FusionKey(PlantType.CherryRepeater, PlantType.Jalapeno), PlantType.FireGatling },
+            { new FusionKey(PlantType.Snowpea, PlantType.Repeater), PlantType.IceGatling },
+            { new FusionKey(PlantType.Snowpea, PlantType.IceStorm), PlantType.IceGatling },
+            { new FusionKey(PlantType.Fireshooter, PlantType.Snowpea), PlantType.FrostfirePea },
 
             //test
             { new FusionKey(PlantType.GreenGourd, PlantType.GreenGourd), PlantType.XVine },
         };
     }
+
+    public IReadOnlyDictionary<FusionKey, PlantType> GetAllRecipes() => recipes;
 
     public PlantType? GetPlantResult(PlantType incoming, PlantType? primaryExisting, PlantType? otherExisting)
     {

@@ -1,0 +1,89 @@
+using DG.Tweening;
+using UnityEngine;
+
+public static class CharacterEffects
+{
+    private const float SparkLifetime = 0.32f;
+    private const float SparkSpeed = 1.35f;
+    private const float SparkSize = 0.095f;
+    private static Sprite diamond;
+
+    public static void PlayFusion(PlantType result, Vector3 position, int row)
+    {
+        Color tint = result switch
+        {
+            PlantType.CherryPeashooter or PlantType.CherryRepeater or PlantType.CherryGatling
+                or PlantType.CherrySunflower or PlantType.Exonut => new Color(1f, 0.3f, 0.42f),
+            PlantType.Fireshooter or PlantType.FireGatling or PlantType.PepperPult => new Color(1f, 0.56f, 0.15f),
+            PlantType.Snowpea or PlantType.IceStorm or PlantType.IceGatling
+                or PlantType.WinterMelon => new Color(0.33f, 0.85f, 1f),
+            PlantType.GooPeashooter => new Color(0.84f, 0.48f, 1f),
+            PlantType.FrostfirePea => new Color(0.65f, 0.84f, 1f),
+            PlantType.Twinflower or PlantType.Tallnut => new Color(1f, 0.85f, 0.39f),
+            _ => new Color(0.71f, 1f, 0.48f)
+        };
+
+        var effectPosition = position + Vector3.up * 0.25f;
+        int order = SortingOrderUtility.GetSortingOrder(LayerType.TopPlantEffect, row);
+        if (result == PlantType.FrostfirePea)
+            PlayBurst(effectPosition, 0, order, new Color(1f, 0.56f, 0.15f), 7, 1.35f);
+        PlayBurst(effectPosition, 0, order + 1, tint, 11, 1.65f);
+    }
+
+    // Adapted from the radial diamond particles in LaneDefenseDemo.
+    public static void PlayBurst(Vector3 position, int sortingLayer, int order, Color color,
+        int count, float sizeMultiplier = 1f)
+    {
+        if (diamond == null) diamond = MakeDiamond();
+
+        var burst = new GameObject("LaneDefenseBurst");
+        burst.transform.position = position;
+        var sparks = new Transform[count];
+        var velocities = new Vector3[count];
+
+        for (int i = 0; i < count; i++)
+        {
+            float angle = i * (Mathf.PI * 2f / count);
+            velocities[i] = new Vector3(Mathf.Cos(angle), Mathf.Sin(angle), 0f) * (SparkSpeed * sizeMultiplier);
+            var renderer = new GameObject("Spark").AddComponent<SpriteRenderer>();
+            renderer.transform.SetParent(burst.transform, false);
+            renderer.transform.localScale = Vector3.one * (SparkSize * sizeMultiplier);
+            renderer.sprite = diamond;
+            renderer.color = color;
+            renderer.sortingLayerID = sortingLayer;
+            renderer.sortingOrder = order;
+            sparks[i] = renderer.transform;
+        }
+
+        DOVirtual.Float(0f, 1f, SparkLifetime, progress =>
+        {
+            float size = SparkSize * sizeMultiplier * Mathf.Sqrt(1f - progress);
+            for (int i = 0; i < sparks.Length; i++)
+            {
+                sparks[i].localPosition = velocities[i] * (SparkLifetime * progress);
+                sparks[i].localScale = new Vector3(size, size, 1f);
+            }
+        }).SetEase(Ease.Linear).SetLink(burst).OnComplete(() => Object.Destroy(burst));
+    }
+
+    private static Sprite MakeDiamond()
+    {
+        const int size = 64;
+        var texture = new Texture2D(size, size, TextureFormat.RGBA32, false)
+        {
+            wrapMode = TextureWrapMode.Clamp
+        };
+        var pixels = new Color32[size * size];
+        for (int y = 0; y < size; y++)
+        for (int x = 0; x < size; x++)
+        {
+            float dx = Mathf.Abs((x + 0.5f) / size * 2f - 1f);
+            float dy = Mathf.Abs((y + 0.5f) / size * 2f - 1f);
+            byte alpha = (byte)Mathf.RoundToInt(Mathf.Clamp01((1f - dx - dy) * 32f) * 255f);
+            pixels[y * size + x] = new Color32(255, 255, 255, alpha);
+        }
+        texture.SetPixels32(pixels);
+        texture.Apply(false, true);
+        return Sprite.Create(texture, new Rect(0f, 0f, size, size), new Vector2(0.5f, 0.5f), size);
+    }
+}

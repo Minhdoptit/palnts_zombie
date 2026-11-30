@@ -48,6 +48,7 @@ public abstract class ZombieBase : MonoBehaviour, IPoolable
     {
         isReturned = false;
         IsDead = false;
+        VisualHandler.SetCharacterSprite(RuntimeVisualLibrary.GetZombieSprite(zombieKey));
         SetGhostZombie(false);
         AnimController.PlayWalk();
         SpineController.Init();
@@ -108,6 +109,7 @@ public abstract class ZombieBase : MonoBehaviour, IPoolable
         {
             LostHead();
             VisualHandler.ResetGlowPreset();
+            VisualHandler.UseDeathAnimation();
             AnimController.PlayDie();
         }
         else if (source == DamageSource.Burn)

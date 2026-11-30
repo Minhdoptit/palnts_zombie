@@ -81,11 +81,35 @@ public class PoolManager : Singleton<PoolManager>
             }
         }
 
-        RegisterCherryShooterPool(PoolKey.CherryPeashooter, "RuntimeTemplate_CherryPeashooter", 1, 0.14f);
-        RegisterCherryShooterPool(PoolKey.CherryRepeater, "RuntimeTemplate_CherryRepeater", 2, 0.16f);
+        RegisterCherryShooterPool(PoolKey.CherryPeashooter, "RuntimeTemplate_CherryPeashooter", 1, 0.14f, PoolKey.CherryPeaProjectile);
+        RegisterCherryShooterPool(PoolKey.CherryRepeater, "RuntimeTemplate_CherryRepeater", 2, 0.16f, PoolKey.CherryPeaProjectile);
+        RegisterCherryShooterPool(PoolKey.CherryGatling, "RuntimeTemplate_CherryGatling", 4, 0.10f, PoolKey.CherryPeaProjectile);
+        RegisterCherryShooterPool(PoolKey.FireGatling, "RuntimeTemplate_FireGatling", 4, 0.10f, PoolKey.FirepeaProjectile);
+        RegisterCherryShooterPool(PoolKey.IceGatling, "RuntimeTemplate_IceGatling", 4, 0.10f, PoolKey.SnowpeaProjectile);
+        RegisterCherryShooterPool(PoolKey.FrostfirePea, "RuntimeTemplate_FrostfirePea", 2, 0.14f, PoolKey.FirepeaProjectile, PoolKey.SnowpeaProjectile);
+        RegisterCherrySunflowerPool();
     }
 
-    private void RegisterCherryShooterPool(PoolKey key, string templateName, int shotsPerBurst, float burstInterval)
+    private void RegisterCherrySunflowerPool()
+    {
+        if (pools.ContainsKey(PoolKey.CherrySunflower)) return;
+
+        var basePrefab = FindPrefab(plantEntries, PoolKey.Sunflower) ?? FindPrefab(plantEntries, PoolKey.Peashooter);
+        if (basePrefab == null) return;
+
+        var template = Instantiate(basePrefab, transform);
+        template.name = "RuntimeTemplate_CherrySunflower";
+        template.SetActive(false);
+
+        var oldPlant = template.GetComponent<PlantBase>();
+        var cherrySun = template.AddComponent<CherrySunflower>();
+        cherrySun.SetPlantKey(PoolKey.CherrySunflower);
+        if (oldPlant != null) DestroyImmediate(oldPlant);
+
+        pools[PoolKey.CherrySunflower] = new ObjectPool<MonoBehaviour>(template, transform, 0);
+    }
+
+    private void RegisterCherryShooterPool(PoolKey key, string templateName, int shotsPerBurst, float burstInterval, PoolKey projKey, PoolKey? altProjKey = null)
     {
         if (pools.ContainsKey(key)) return;
 
@@ -100,7 +124,7 @@ public class PoolManager : Singleton<PoolManager>
         var cherryShooter = template.AddComponent<CherryPeashooter>();
         cherryShooter.CopyBaseConfigFrom(oldShooter);
         cherryShooter.SetPlantKey(key);
-        cherryShooter.ConfigureCherry(shotsPerBurst, burstInterval, PoolKey.CherryPeaProjectile);
+        cherryShooter.ConfigureCherry(shotsPerBurst, burstInterval, projKey, altProjKey);
         if (oldShooter != null) DestroyImmediate(oldShooter);
 
         pools[key] = new ObjectPool<MonoBehaviour>(template, transform, 0);
@@ -257,6 +281,11 @@ public enum PoolKey
     PeaVine = 227,
     CherryPeashooter = 228,
     CherryRepeater = 229,
+    CherryGatling = 230,
+    CherrySunflower = 231,
+    FireGatling = 232,
+    IceGatling = 233,
+    FrostfirePea = 234,
 
     //Plant Effect
     CherryBombTop = 300,

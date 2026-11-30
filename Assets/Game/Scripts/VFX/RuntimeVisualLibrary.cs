@@ -10,15 +10,59 @@ public static class RuntimeVisualLibrary
     {
         string resourceName = plantType switch
         {
+            PlantType.Peashooter => "FusionSprites/peashooter",
+            PlantType.Sunflower => "FusionSprites/sunflower",
+            PlantType.Twinflower => "FusionSprites/twinflower",
+            PlantType.Wallnut => "FusionSprites/wallnut",
+            PlantType.Tallnut => "FusionSprites/tallnut",
             PlantType.CherryBomb => "FusionSprites/cherry_bomb",
+            PlantType.PotatoMine => "FusionSprites/potato_mine",
+            PlantType.Pumpkin => "FusionSprites/pumpkin",
+            PlantType.BooShroom => "FusionSprites/boo_shroom",
+            PlantType.CabbagePult => "FusionSprites/cabbage_pult",
+            PlantType.KernelPult => "FusionSprites/kernel_pult",
+            PlantType.MelonPult => "FusionSprites/melon_pult",
+            PlantType.Spikeweed => "FusionSprites/spikeweed",
+            PlantType.Glaric => "FusionSprites/garlic",
             PlantType.CherryPeashooter => "FusionSprites/cherry_peashooter",
             PlantType.CherryRepeater => "FusionSprites/cherry_repeater",
+            PlantType.CherryGatling => "FusionSprites/cherry_gatling",
+            PlantType.CherrySunflower => "FusionSprites/cherry_sunflower",
+            PlantType.Exonut => "FusionSprites/exonut",
             PlantType.Repeater => "FusionSprites/repeater",
+            PlantType.Splitpea => "FusionSprites/splitpea",
+            PlantType.GooPeashooter => "FusionSprites/goo_peashooter",
+            PlantType.PeaVine => "FusionSprites/pea_vine",
+            PlantType.Fireshooter => "FusionSprites/fireshooter",
+            PlantType.Jalapeno => "FusionSprites/jalapeno",
+            PlantType.PepperPult => "FusionSprites/pepperpult",
+            PlantType.FireGatling => "FusionSprites/fire_gatling",
+            PlantType.Snowpea => "FusionSprites/snowpea",
+            PlantType.Iceberg => "FusionSprites/iceberg",
+            PlantType.IceStorm => "FusionSprites/icestorm",
+            PlantType.WinterMelon => "FusionSprites/wintermelon",
+            PlantType.IceGatling => "FusionSprites/ice_gatling",
+            PlantType.FrostfirePea => "FusionSprites/frostfire_pea",
             _ => null
         };
 
         if (string.IsNullOrEmpty(resourceName)) return null;
         return LoadSprite(resourceName, 256f);
+    }
+
+    public static Sprite GetZombieSprite(ZombiePoolKey key)
+    {
+        string name = key switch
+        {
+            ZombiePoolKey.BasicZombie => "0000_NormalZombie",
+            ZombiePoolKey.ConeheadZombie => "0002_ConeZombie",
+            ZombiePoolKey.BucketheadZombie => "0004_BucketZombie",
+            ZombiePoolKey.BrickheadZombie => "0087_IronConeZombie",
+            ZombiePoolKey.Gargantuar => "0035_Gargantuar",
+            ZombiePoolKey.Imp => "0037_ImpZombie",
+            _ => null
+        };
+        return name == null ? null : LoadSprite("ZombiePreviews/" + name, 100f);
     }
 
     public static Sprite GetProjectileSprite(PoolKey projectileKey)
@@ -63,55 +107,6 @@ public static class RuntimeVisualLibrary
 
         var sprite = CreateOrbSprite(64, coreColor, rimColor, highlightColor, isCherry);
         projectileFallbackCache[projectileKey] = sprite;
-        return sprite;
-    }
-
-    public static Sprite GetExplosionBurstSprite()
-    {
-        if (spriteCache.TryGetValue("__explosion_burst", out var cached) && cached != null)
-            return cached;
-
-        const int size = 128;
-        var tex = new Texture2D(size, size, TextureFormat.RGBA32, false)
-        {
-            filterMode = FilterMode.Bilinear,
-            wrapMode = TextureWrapMode.Clamp
-        };
-
-        float half = size * 0.5f;
-        for (int y = 0; y < size; y++)
-        {
-            for (int x = 0; x < size; x++)
-            {
-                float dx = (x - half) / half;
-                float dy = (y - half) / half;
-                float dist = Mathf.Sqrt(dx * dx + dy * dy);
-                float angle = Mathf.Atan2(dy, dx);
-                float spike = 0.82f + 0.18f * Mathf.Sin(angle * 10f);
-                float d = dist / spike;
-
-                if (d >= 1f)
-                {
-                    tex.SetPixel(x, y, Color.clear);
-                }
-                else
-                {
-                    Color c;
-                    if (d < 0.35f)
-                        c = Color.Lerp(new Color(1f, 0.98f, 0.7f, 1f), new Color(1f, 0.65f, 0.15f, 1f), d / 0.35f);
-                    else if (d < 0.75f)
-                        c = Color.Lerp(new Color(1f, 0.65f, 0.15f, 1f), new Color(0.95f, 0.15f, 0.1f, 0.95f), (d - 0.35f) / 0.4f);
-                    else
-                        c = new Color(0.85f, 0.08f, 0.05f, Mathf.Clamp01((1f - d) / 0.25f));
-
-                    tex.SetPixel(x, y, c);
-                }
-            }
-        }
-
-        tex.Apply();
-        var sprite = Sprite.Create(tex, new Rect(0, 0, size, size), new Vector2(0.5f, 0.5f), 64f);
-        spriteCache["__explosion_burst"] = sprite;
         return sprite;
     }
 

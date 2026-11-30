@@ -1,5 +1,4 @@
 using System.Collections.Generic;
-using DG.Tweening;
 using UnityEngine;
 
 public class CherryPeaProjectile : PeaProjectile
@@ -42,22 +41,10 @@ public class CherryPeaProjectile : PeaProjectile
         }
     }
 
-    private static void SpawnMiniExplosion(Vector3 pos, int row)
+    private static void SpawnMiniExplosion(Vector3 position, int row)
     {
-        var go = new GameObject("CherryPeaExplosionVFX");
-        go.transform.position = pos;
-        go.transform.localScale = Vector3.one * 0.35f;
-
-        var sr = go.AddComponent<SpriteRenderer>();
-        sr.sprite = RuntimeVisualLibrary.GetExplosionBurstSprite();
-        sr.sortingOrder = SortingOrderUtility.GetSortingOrder(LayerType.TopPlantEffect, row);
-
-        go.transform.DOScale(1.45f, 0.24f).SetEase(Ease.OutQuad);
-        DOTween.To(() => sr.color, c => sr.color = c, new Color(1f, 1f, 1f, 0f), 0.26f)
-            .SetEase(Ease.InQuad)
-            .OnComplete(() =>
-            {
-                if (go != null) Destroy(go);
-            });
+        CharacterEffects.PlayBurst(position, 0,
+            SortingOrderUtility.GetSortingOrder(LayerType.TopPlantEffect, row),
+            new Color(1f, 0.38f, 0.28f), 9, 1.55f);
     }
 }

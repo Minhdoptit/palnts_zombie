@@ -28,7 +28,6 @@ public class ZombieAnimationController : MonoBehaviour
     public void RefreshState()
     {
         if (zombie.IsDead) return;
-        var currentAnim = skeletonAnim.AnimationState.GetCurrent(0).Animation.Name;
         if (cellTracker.TargetPlant != null)
             state = WantToStates.Attack;
         else

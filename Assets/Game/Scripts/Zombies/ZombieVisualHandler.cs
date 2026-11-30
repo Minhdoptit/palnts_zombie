@@ -1,6 +1,5 @@
 using Spine.Unity;
 using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public enum GlowType { None, Freeze, Poison, Mix }
@@ -55,6 +54,8 @@ public class ZombieVisualHandler : MonoBehaviour
     private SkeletonAnimation skeletonAnim;
     private MeshRenderer meshRenderer;
     private Material glowMaterial;
+    private SpriteRenderer characterRenderer;
+    public bool UsesCharacterSprite => characterRenderer != null && characterRenderer.enabled;
 
     private GlowType currentGlow = GlowType.None;
     private Coroutine flashCoroutine;
@@ -76,7 +77,35 @@ public class ZombieVisualHandler : MonoBehaviour
     {
         FreezeEffect.SetActive(false);
         meshRenderer.sortingOrder = SortingOrderUtility.GetSortingOrder(LayerType.Zombie, cell.Row);
+        if (UsesCharacterSprite)
+            characterRenderer.sortingOrder = meshRenderer.sortingOrder;
         freezeEffect.sortingOrder = SortingOrderUtility.GetSortingOrder(LayerType.ZombieEffect, cell.Row);
+    }
+
+    public void SetCharacterSprite(Sprite sprite)
+    {
+        if (sprite == null) return;
+        if (characterRenderer == null)
+        {
+            var art = new GameObject("ZombieSprite").transform;
+            art.SetParent(transform, false);
+            characterRenderer = art.gameObject.AddComponent<SpriteRenderer>();
+        }
+
+        // The source sprites have a bottom pivot at the feet.
+        characterRenderer.transform.position = shadow.transform.position;
+        characterRenderer.sortingLayerID = meshRenderer.sortingLayerID;
+        characterRenderer.sortingOrder = meshRenderer.sortingOrder;
+        characterRenderer.sprite = sprite;
+        characterRenderer.enabled = true;
+        meshRenderer.enabled = false;
+    }
+
+    public void UseDeathAnimation()
+    {
+        if (characterRenderer != null)
+            characterRenderer.enabled = false;
+        meshRenderer.enabled = true;
     }
 
     private void EnsureGlowMaterial()
@@ -94,10 +123,15 @@ public class ZombieVisualHandler : MonoBehaviour
 
     public void ApplyGlowPreset(GlowType glowType)
     {
+        GlowPreset glow = GetGlowPreset(glowType);
+        if (UsesCharacterSprite)
+        {
+            characterRenderer.color = Color.Lerp(Color.white, glow.skeletonTint, 0.55f);
+            return;
+        }
+
         EnsureGlowMaterial();
         if (glowMaterial == null) return;
-
-        GlowPreset glow = GetGlowPreset(glowType);
         skeletonAnim.Skeleton.SetColor(glow.skeletonTint);
         glowMaterial.SetColor(PropGlowColor, glow.glowColor);
         glowMaterial.SetFloat(PropGlowIntensity, glow.glowIntensity);
@@ -106,10 +140,16 @@ public class ZombieVisualHandler : MonoBehaviour
 
     public void ResetGlowPreset()
     {
+        currentGlow = GlowType.None;
+        if (UsesCharacterSprite)
+        {
+            characterRenderer.color = Color.white;
+            return;
+        }
+
         EnsureGlowMaterial();
         if (glowMaterial == null) return;
 
-        currentGlow = GlowType.None;
         skeletonAnim.Skeleton.SetColor(Color.white);
         glowMaterial.SetColor(PropGlowColor, Color.white);
         glowMaterial.SetFloat(PropGlowIntensity, 0f);
@@ -141,6 +181,16 @@ public class ZombieVisualHandler : MonoBehaviour
 
     private IEnumerator FlashRoutine()
     {
+        if (UsesCharacterSprite)
+        {
+            characterRenderer.color = Color.Lerp(characterRenderer.color, new Color(1f, 0.78f, 0.55f), 0.6f);
+            yield return new WaitForSeconds(flashDuration);
+            characterRenderer.color = currentGlow == GlowType.None ? Color.white :
+                Color.Lerp(Color.white, GetGlowPreset(currentGlow).skeletonTint, 0.55f);
+            flashCoroutine = null;
+            yield break;
+        }
+
         EnsureGlowMaterial();
         if (glowMaterial == null) yield break;
 
@@ -165,6 +215,18 @@ public class ZombieVisualHandler : MonoBehaviour
 
     public void ResetAll()
     {
+        if (characterRenderer != null)
+        {
+            characterRenderer.enabled = false;
+            characterRenderer.color = Color.white;
+            characterRenderer.sprite = null;
+        }
+        meshRenderer.enabled = true;
+        if (flashCoroutine != null)
+        {
+            StopCoroutine(flashCoroutine);
+            flashCoroutine = null;
+        }
         FreezeEffect.SetActive(false);
         Shadow.SetActive(true);
         ResetGlowPreset();

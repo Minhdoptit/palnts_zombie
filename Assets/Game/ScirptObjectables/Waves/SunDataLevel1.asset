@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 04d0e9e1897b97242a3a6ca3639a5f56, type: 3}
   m_Name: SunDataLevel1
   m_EditorClassIdentifier: 
-  startingSun: 50
+  startingSun: 1000
   autoSpawn: 1
   firstDuration: 5
   interval: 8

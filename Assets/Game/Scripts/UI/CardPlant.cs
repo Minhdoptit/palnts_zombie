@@ -51,7 +51,7 @@ public class CardPlant : MonoBehaviour, IDraggableButton, ISelectableButton
         this.data = data;
         Cost = data.sunCost;
         plantType = data.plantType;
-        if (cardImage != null) cardImage.sprite = data.cardSprite;
+        if (cardImage != null) cardImage.sprite = RuntimeVisualLibrary.GetPlantSprite(data.plantType) ?? data.cardSprite;
         if (sunCostText != null) sunCostText.text = data.sunCost.ToString();
     }
 
@@ -124,6 +124,11 @@ public class CardPlant : MonoBehaviour, IDraggableButton, ISelectableButton
     public void TriggerCooldown()
     {
         StartCooldown(data.cooldown);
+    }
+
+    public void ResetCooldown()
+    {
+        EndCooldown();
     }
 
     public void OnPointerClick(PointerEventData eventData)

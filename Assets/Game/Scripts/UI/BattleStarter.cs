@@ -25,6 +25,12 @@ public class BattleStarter : Singleton<BattleStarter>
         return card;
     }
 
+    public void ResetAllCooldowns()
+    {
+        foreach (var card in allCards.Values)
+            card?.ResetCooldown();
+    }
+
     private void OnStartBattle(GameState gameState)
     {
         if (gameState == GameState.Playing)

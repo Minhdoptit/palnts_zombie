@@ -38,6 +38,9 @@ public class ArmoredHeadZombie : BasicZombie
 
         onPartDropped?.Raise();
 
+        if (VisualHandler.UsesCharacterSprite)
+            VisualHandler.SetCharacterSprite(RuntimeVisualLibrary.GetZombieSprite(ZombiePoolKey.BasicZombie));
+
         var armor = PoolManager.Instance.GetZombie<BodyPart>(armorPartKey, headSpawnPoint.position, Quaternion.identity);
         armor.Init(GetGroundY(), 12);
     }

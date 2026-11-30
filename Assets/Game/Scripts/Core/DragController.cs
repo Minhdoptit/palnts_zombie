@@ -103,6 +103,7 @@ public class DragController : Singleton<DragController>
                 break;
         }
         SetTool(ToolType.None);
+        FusionHUDController.ClearHoverFusion();
         OnDragEnd?.Invoke();
     }
 

@@ -34,6 +34,11 @@ public enum PlantType
     [PlantField(FieldType.Support)] PeaVine, //a28
     [PlantField(FieldType.Normal)] CherryPeashooter,
     [PlantField(FieldType.Normal)] CherryRepeater,
+    [PlantField(FieldType.Normal)] CherryGatling,
+    [PlantField(FieldType.Normal)] CherrySunflower,
+    [PlantField(FieldType.Normal)] FireGatling,
+    [PlantField(FieldType.Normal)] IceGatling,
+    [PlantField(FieldType.Normal)] FrostfirePea,
 
     [PlantField(FieldType.Support)] GreenGourd, //test
     [PlantField(FieldType.Support)] XVine, //test

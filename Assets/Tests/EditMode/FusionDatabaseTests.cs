@@ -51,6 +51,12 @@ namespace FusionDatabaseTests
         [TestCase(PlantType.Peashooter, PlantType.CherryBomb, null, PlantType.CherryPeashooter)]
         [TestCase(PlantType.Peashooter, PlantType.CherryPeashooter, null, PlantType.CherryRepeater)]
         [TestCase(PlantType.CherryBomb, PlantType.Repeater, null, PlantType.CherryRepeater)]
+        [TestCase(PlantType.CherryRepeater, PlantType.CherryPeashooter, null, PlantType.CherryGatling)]
+        [TestCase(PlantType.CherryRepeater, PlantType.Repeater, null, PlantType.CherryGatling)]
+        [TestCase(PlantType.Sunflower, PlantType.CherryBomb, null, PlantType.CherrySunflower)]
+        [TestCase(PlantType.Fireshooter, PlantType.Repeater, null, PlantType.FireGatling)]
+        [TestCase(PlantType.Snowpea, PlantType.Repeater, null, PlantType.IceGatling)]
+        [TestCase(PlantType.Fireshooter, PlantType.Snowpea, null, PlantType.FrostfirePea)]
         public void OnExisting_NormalIncoming_CanFuse_ReturnsFused(PlantType incoming, PlantType? primaryExisting, PlantType? otherExisting, PlantType expected)
         {
             var result = db.GetPlantResult(incoming, primaryExisting, otherExisting);
