@@ -1,0 +1,175 @@
+{
+  "image_size": [
+    2172,
+    724
+  ],
+  "position": [
+    1.830057593336793,
+    -0.19424535995402703
+  ],
+  "scale": [
+    1.436799048113465,
+    1.6075478065160742
+  ],
+  "world_bounds": [
+    -13.773580069175436,
+    -6.013568419542216,
+    17.433695255849024,
+    5.625077699634162
+  ],
+  "column_error": 0.02708555733788298,
+  "row_error": 0.019489623184112403,
+  "camera_checks": [
+    {
+      "aspect": 1.6,
+      "state": "initial",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 1.6,
+      "state": "selection",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 1.6,
+      "state": "battle",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 1.7777777777777777,
+      "state": "initial",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 1.7777777777777777,
+      "state": "selection",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 1.7777777777777777,
+      "state": "battle",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 2.164705882352941,
+      "state": "initial",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 2.164705882352941,
+      "state": "selection",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 2.164705882352941,
+      "state": "battle",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 2.3333333333333335,
+      "state": "initial",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 2.3333333333333335,
+      "state": "selection",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 2.3333333333333335,
+      "state": "battle",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 2.5,
+      "state": "initial",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 2.5,
+      "state": "selection",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "aspect": 2.5,
+      "state": "battle",
+      "uncovered_world_units": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "image_sha256": "fb24e47c2c3194e96c13812ec4bb73fdd861dbc1493ef6a009a6ba2ee4657cfa"
+}

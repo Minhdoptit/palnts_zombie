@@ -6,6 +6,8 @@
 # See: https://github.com/github/gitignore/tree/main/Global
 #
 .utmp/
+__pycache__/
+*.py[cod]
 /[Ll]ibrary/
 /[Tt]emp/
 /[Oo]bj/

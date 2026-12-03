@@ -1287,7 +1287,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bgmFadeDuration: 0.5
   camShiftRightX: 2
-  camShiftLeftX: -2
+  camShiftLeftX: 1.32
   camDuration: 0.6
   camEase: 4
   selectionPanel: {fileID: 1043517678}
@@ -4329,7 +4329,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 5.6
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -4990,6 +4990,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1382457698}
   - component: {fileID: 1382457697}
+  - component: {fileID: 713040520260001}
   m_Layer: 0
   m_Name: Background
   m_TagString: Untagged
@@ -5038,7 +5039,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
-  m_Sprite: {fileID: 21300000, guid: a1325cf2b5adc8e40ae25c2521e1eff0, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 12b3ef659d5c43c9b60ae61edda81d38, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5049,6 +5050,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &713040520260001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382457696}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0977384cb6b2440b98cea70b6c4264b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &1382457698
 Transform:
   m_ObjectHideFlags: 0
@@ -5058,9 +5071,9 @@ Transform:
   m_GameObject: {fileID: 1382457696}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.24, y: 0.97, z: 0}
-  m_LocalScale: {x: 0.83, y: 0.83, z: 0.83}
-  m_ConstrainProportionsScale: 1
+  m_LocalPosition: {x: 1.83005759, y: -0.19424536, z: 0}
+  m_LocalScale: {x: 1.43679905, y: 1.60754781, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
