@@ -1,0 +1,10403 @@
+{
+  "basic": {
+    "rest": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_left": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_right": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "bite": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "hit": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_0": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_1": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_2": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_3": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_4": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_5": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_6": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_7": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_8": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_9": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_10": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_11": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_12": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_13": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_14": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_15": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_16": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_17": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_18": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_19": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_20": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_21": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_22": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_23": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "dimensions": {
+      "source_height": 1.5500000198717951,
+      "height": 1.5500000198717951,
+      "width": 0.9478942375712756,
+      "source_width": 0.9935897563280738
+    }
+  },
+  "cone": {
+    "rest": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_left": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_right": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "bite": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "hit": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_0": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_1": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_2": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_3": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_4": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_5": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_6": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_7": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_8": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_9": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_10": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_11": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_12": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_13": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_14": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_15": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_16": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_17": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_18": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_19": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_20": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_21": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_22": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_23": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "dimensions": {
+      "source_height": 1.800000190728497,
+      "height": 1.8000001907284973,
+      "width": 0.7845272258671698,
+      "source_width": 0.9035762546835767
+    }
+  },
+  "bucket": {
+    "rest": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_left": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_right": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "bite": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "hit": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_0": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_1": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_2": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_3": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_4": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_5": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_6": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_7": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_8": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_9": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_10": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_11": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_12": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_13": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_14": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_15": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_16": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_17": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_18": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_19": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_20": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_21": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_22": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_23": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "dimensions": {
+      "source_height": 1.64999987109376,
+      "height": 1.64999987109376,
+      "width": 0.8008733562729954,
+      "source_width": 0.9164061784057673
+    }
+  },
+  "ironcone": {
+    "rest": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_left": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_right": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "bite": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "hit": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_0": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_1": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_2": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_3": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_4": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_5": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_6": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_7": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_8": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_9": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_10": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_11": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_12": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_13": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_14": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_15": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_16": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_17": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_18": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_19": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_20": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_21": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_22": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_23": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "dimensions": {
+      "source_height": 1.7999996987448201,
+      "height": 1.7999996987448204,
+      "width": 0.8236401671379776,
+      "source_width": 0.9414224365820189
+    }
+  },
+  "gargantuar": {
+    "rest": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "walk_left": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "walk_right": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "bite": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "hit": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_0": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_1": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_2": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_3": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_4": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_5": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_6": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_7": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_8": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_9": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_10": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_11": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_12": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_13": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_14": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_15": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_16": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_17": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_18": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_19": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_20": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_21": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_22": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "cycle_23": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "forearm",
+        "gap": 0.0
+      },
+      {
+        "part": "secondary",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_mid",
+        "parent": "accessory",
+        "gap": 0.0
+      },
+      {
+        "part": "weapon_tip",
+        "parent": "weapon_mid",
+        "gap": 0.0
+      }
+    ],
+    "dimensions": {
+      "source_height": 2.349999684655818,
+      "height": 2.3499996846558178,
+      "width": 1.8194394188500498,
+      "source_width": 2.0511082428501193
+    }
+  },
+  "imp": {
+    "rest": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_left": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "walk_right": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "bite": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "hit": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_0": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_1": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_2": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_3": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_4": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_5": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_6": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_7": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_8": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_9": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_10": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_11": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_12": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_13": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_14": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_15": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_16": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_17": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_18": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_19": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_20": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_21": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_22": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "cycle_23": [
+      {
+        "part": "head",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "jaw",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "upper_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "forearm",
+        "parent": "upper_arm",
+        "gap": 0.0
+      },
+      {
+        "part": "back_arm",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "thigh",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "shin",
+        "parent": "thigh",
+        "gap": 0.0
+      },
+      {
+        "part": "back_leg",
+        "parent": "torso",
+        "gap": 0.0
+      },
+      {
+        "part": "accessory",
+        "parent": "head",
+        "gap": 0.0
+      },
+      {
+        "part": "front_foot",
+        "parent": "shin",
+        "gap": 0.0
+      },
+      {
+        "part": "back_foot",
+        "parent": "back_leg",
+        "gap": 0.0
+      }
+    ],
+    "dimensions": {
+      "source_height": 1.0,
+      "height": 1.0,
+      "width": 0.6000781347146309,
+      "source_width": 0.6597014925373135
+    }
+  }
+}

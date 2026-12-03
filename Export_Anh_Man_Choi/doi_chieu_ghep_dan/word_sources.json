@@ -1,0 +1,2587 @@
+{
+  "characters": [
+    {
+      "name": "boo_shroom",
+      "source": "Assets/Resources/FusionSprites/boo_shroom.png",
+      "image": "character_ec6bb68bf80e3481.png",
+      "crop": null
+    },
+    {
+      "name": "cabbage_pult",
+      "source": "Assets/Resources/FusionSprites/cabbage_pult.png",
+      "image": "character_0b5f610a9d85b350.png",
+      "crop": null
+    },
+    {
+      "name": "cherry_bomb",
+      "source": "Assets/Resources/FusionSprites/cherry_bomb.png",
+      "image": "character_f75096bdbb916e2c.png",
+      "crop": null
+    },
+    {
+      "name": "cherry_gatling",
+      "source": "Assets/Resources/FusionSprites/cherry_gatling.png",
+      "image": "character_3b5b395a159ef276.png",
+      "crop": null
+    },
+    {
+      "name": "cherry_peashooter",
+      "source": "Assets/Resources/FusionSprites/cherry_peashooter.png",
+      "image": "character_c3f201a366f12b21.png",
+      "crop": null
+    },
+    {
+      "name": "cherry_repeater",
+      "source": "Assets/Resources/FusionSprites/cherry_repeater.png",
+      "image": "character_dde8aa43d1f318fd.png",
+      "crop": null
+    },
+    {
+      "name": "cherry_sunflower",
+      "source": "Assets/Resources/FusionSprites/cherry_sunflower.png",
+      "image": "character_6f1ecae4a472a50d.png",
+      "crop": null
+    },
+    {
+      "name": "exonut",
+      "source": "Assets/Resources/FusionSprites/exonut.png",
+      "image": "character_7528300be14b8b59.png",
+      "crop": null
+    },
+    {
+      "name": "fire_gatling",
+      "source": "Assets/Resources/FusionSprites/fire_gatling.png",
+      "image": "character_b39168fdafadf45b.png",
+      "crop": null
+    },
+    {
+      "name": "fireshooter",
+      "source": "Assets/Resources/FusionSprites/fireshooter.png",
+      "image": "character_d089e065f139a250.png",
+      "crop": null
+    },
+    {
+      "name": "frostfire_pea",
+      "source": "Assets/Resources/FusionSprites/frostfire_pea.png",
+      "image": "character_147f8681dc7e9ffa.png",
+      "crop": null
+    },
+    {
+      "name": "garlic",
+      "source": "Assets/Resources/FusionSprites/garlic.png",
+      "image": "character_c5c8d8caeb2f4c50.png",
+      "crop": null
+    },
+    {
+      "name": "goo_peashooter",
+      "source": "Assets/Resources/FusionSprites/goo_peashooter.png",
+      "image": "character_28ddc26aa43e04fc.png",
+      "crop": null
+    },
+    {
+      "name": "ice_gatling",
+      "source": "Assets/Resources/FusionSprites/ice_gatling.png",
+      "image": "character_798cd74929823957.png",
+      "crop": null
+    },
+    {
+      "name": "iceberg",
+      "source": "Assets/Resources/FusionSprites/iceberg.png",
+      "image": "character_cb920949239bea5c.png",
+      "crop": null
+    },
+    {
+      "name": "icestorm",
+      "source": "Assets/Resources/FusionSprites/icestorm.png",
+      "image": "character_6e88dd455de2a1f1.png",
+      "crop": null
+    },
+    {
+      "name": "jalapeno",
+      "source": "Assets/Resources/FusionSprites/jalapeno.png",
+      "image": "character_fce75a460caa4075.png",
+      "crop": null
+    },
+    {
+      "name": "kernel_pult",
+      "source": "Assets/Resources/FusionSprites/kernel_pult.png",
+      "image": "character_449a183faf71faa9.png",
+      "crop": null
+    },
+    {
+      "name": "melon_pult",
+      "source": "Assets/Resources/FusionSprites/melon_pult.png",
+      "image": "character_24294a1dafa1d71e.png",
+      "crop": null
+    },
+    {
+      "name": "pea_vine",
+      "source": "Assets/Resources/FusionSprites/pea_vine.png",
+      "image": "character_a951f9733c47a1dd.png",
+      "crop": null
+    },
+    {
+      "name": "peashooter",
+      "source": "Assets/Resources/FusionSprites/peashooter.png",
+      "image": "character_3acdee2fee5b842e.png",
+      "crop": null
+    },
+    {
+      "name": "pepperpult",
+      "source": "Assets/Resources/FusionSprites/pepperpult.png",
+      "image": "character_0ac3f867ec43c208.png",
+      "crop": null
+    },
+    {
+      "name": "potato_mine",
+      "source": "Assets/Resources/FusionSprites/potato_mine.png",
+      "image": "character_20d8395c40adbea5.png",
+      "crop": null
+    },
+    {
+      "name": "pumpkin",
+      "source": "Assets/Resources/FusionSprites/pumpkin.png",
+      "image": "character_3bed7eb079a8dd71.png",
+      "crop": null
+    },
+    {
+      "name": "repeater",
+      "source": "Assets/Resources/FusionSprites/repeater.png",
+      "image": "character_671ddc003ca2bd6d.png",
+      "crop": null
+    },
+    {
+      "name": "snowpea",
+      "source": "Assets/Resources/FusionSprites/snowpea.png",
+      "image": "character_7fce6de173d3ab67.png",
+      "crop": null
+    },
+    {
+      "name": "spikeweed",
+      "source": "Assets/Resources/FusionSprites/spikeweed.png",
+      "image": "character_a30e182a50e34d6b.png",
+      "crop": null
+    },
+    {
+      "name": "splitpea",
+      "source": "Assets/Resources/FusionSprites/splitpea.png",
+      "image": "character_74db32b321f087a5.png",
+      "crop": null
+    },
+    {
+      "name": "sunflower",
+      "source": "Assets/Resources/FusionSprites/sunflower.png",
+      "image": "character_54ccf4223d365004.png",
+      "crop": null
+    },
+    {
+      "name": "tallnut",
+      "source": "Assets/Resources/FusionSprites/tallnut.png",
+      "image": "character_f5c899d983bac9ec.png",
+      "crop": null
+    },
+    {
+      "name": "twinflower",
+      "source": "Assets/Resources/FusionSprites/twinflower.png",
+      "image": "character_6242c2c8602a9270.png",
+      "crop": null
+    },
+    {
+      "name": "wallnut",
+      "source": "Assets/Resources/FusionSprites/wallnut.png",
+      "image": "character_1d86dcec3f384f64.png",
+      "crop": null
+    },
+    {
+      "name": "wintermelon",
+      "source": "Assets/Resources/FusionSprites/wintermelon.png",
+      "image": "character_96a4f610276061cb.png",
+      "crop": null
+    },
+    {
+      "name": "0000_NormalZombie",
+      "source": "Assets/Resources/ZombiePreviews/0000_NormalZombie.png",
+      "image": "character_c7f9733e3c1e9733.png",
+      "crop": null
+    },
+    {
+      "name": "0002_ConeZombie",
+      "source": "Assets/Resources/ZombiePreviews/0002_ConeZombie.png",
+      "image": "character_55166f5bcc690a79.png",
+      "crop": null
+    },
+    {
+      "name": "0004_BucketZombie",
+      "source": "Assets/Resources/ZombiePreviews/0004_BucketZombie.png",
+      "image": "character_207e0bd9a35406b8.png",
+      "crop": null
+    },
+    {
+      "name": "0035_Gargantuar",
+      "source": "Assets/Resources/ZombiePreviews/0035_Gargantuar.png",
+      "image": "character_a3457ec8f2b6cc9f.png",
+      "crop": null
+    },
+    {
+      "name": "0037_ImpZombie",
+      "source": "Assets/Resources/ZombiePreviews/0037_ImpZombie.png",
+      "image": "character_55ba877f0c4aab0e.png",
+      "crop": null
+    },
+    {
+      "name": "0087_IronConeZombie",
+      "source": "Assets/Resources/ZombiePreviews/0087_IronConeZombie.png",
+      "image": "character_de1897fc02258b48.png",
+      "crop": null
+    },
+    {
+      "name": "cherry_peashooter_parts",
+      "source": "Assets/Resources/FusionSprites/cherry_peashooter_parts.png",
+      "image": "character_9f5baba2fbfd0fd4.png",
+      "crop": null
+    },
+    {
+      "name": "a1_peashooter_atlas",
+      "source": "Assets/SpineAssets/Plants/a1_peashooter_export/a1_peashooter_atlas.png",
+      "image": "character_d1874200ed1be626.png",
+      "crop": null
+    },
+    {
+      "name": "b1_basiczombie_atlas",
+      "source": "Assets/SpineAssets/Zombies/b1_basiczombie_export/b1_basiczombie_atlas.png",
+      "image": "character_2d457d0eb0c06441.png",
+      "crop": null
+    }
+  ],
+  "bullets": [
+    {
+      "id": 1,
+      "name": "01. Đậu thường / Pea",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đậu bẹt tại điểm chạm, bung dịch xanh và vài mảnh vỏ nhỏ; hạt bắn tản rồi tan. Không nổ lửa.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_f769c5387a5d1a93.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "02. Đậu băng / Frozen pea",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Chớp lạnh xanh, mảnh băng nhỏ văng quanh tâm; sương trắng tan sau cùng.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83f8d089fbe58cbd.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "03. Bào tử / Spore",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Bào tử phồng nhẹ rồi tản thành bụi tím mềm, không tạo mảnh cứng hay cầu lửa.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_6af5d4eae0c7577b.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "04. Đậu lửa / Fireball",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đậu lửa bùng thành chớp vàng cam, lưỡi lửa tỏa ngắn; kết thúc bằng tàn lửa.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_e708704353ba861c.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "05. Gai xương rồng / Spike",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Gai chạm bằng tia lóe trắng nhỏ; đầu gai gãy, vài vụn xanh rơi xuống, không nổ diện rộng.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_7cb8a289ccca6ec8.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "06. Ngôi sao / Star",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Ngôi sao lóe vàng tại điểm trúng, vỡ thành hạt sáng hình sao rồi tắt.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_920341a2d1a69545.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "07. Bắp cải / Cabbage",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Bắp cải dập lõi, các lớp lá xanh bung thành mảnh lớn và vụn lá rơi thấp.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_13e5a7d838244574.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "08. Hạt ngô / Kernel",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt ngô nứt và dẹt, bung vụn vàng nhỏ; không có vụ nổ lửa.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_f4a17e551a3bba8c.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "09. Bơ / Butter",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Bơ ép bẹt thành mảng dính màu vàng, giọt bơ văng ngắn rồi chảy; không vỡ giòn.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_3725c5375ba1a404.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "10. Dưa hấu / Melon",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Dưa vỡ thành miếng vỏ cong, thịt đỏ và hạt đen phóng ra; vòng nước ép lan tại tâm.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_b6746c1e5a329704.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "11. Dưa hấu băng / Frozen melon",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Dưa băng bung vỏ xanh lam, thịt quả và tuyết vụn; màn sương lạnh mỏng tan sau mảnh lớn.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_41cb59f0f3b68120.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "12. Bắp ngô pháo / Corn cob",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Bắp ngô phát nổ bằng chớp trắng vàng lớn, lõi và hạt ngô văng mạnh qua vòng xung bụi.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_8c15d0803c4cc940.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_8f7f1f50eb7ff4f3.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "13. Cầu lửa Zomboss / Dr. Zomboss's fireball",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Cầu lửa boss bùng lửa cam rộng, vành lửa nhọn mở nhanh; khói tối và tàn đỏ theo sau.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_992ac19896862d69.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "14. Cầu băng Zomboss / Dr. Zomboss's iceball",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Cầu băng boss vỡ thành tảng băng xanh lớn, chớp lạnh và vòng sương trắng thấp.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_8b0d74bedee18fa6.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "15. Bóng rổ zombie / Catapult Zombie's basketball",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Bóng rổ ép dẹt lúc chạm rồi nảy tiếp; vệt bụi và đường đàn hồi thể hiện lực, không vẽ nổ lửa.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_04bb27fa4c552f7a.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "16. Boomerang / Boomerang",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Boomerang lướt cắt bằng vệt trắng, tiếp tục vòng quay còn nguyên; vài vụn va chạm nhỏ tan phía sau.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_feeebbcbd34615f3.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "17. Bắp cải lớn / Big cabbage",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Bắp cải lớn bung nhiều lớp lá và mảnh lõi to hơn bản thường; quầng bụi xanh rộng rồi lắng.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_9273dcda42722ac7.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "18. Đậu lớn / Big pea",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đậu lớn dập mạnh thành dịch xanh và vỏ đậu dày, hạt bắn xa hơn đậu thường.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_e8490fe3e6cdb2e6.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "19. Dừa / Coconut",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Dừa nứt mạnh với chớp vàng trắng; mảng vỏ nâu và cơm trắng tách khỏi vòng bụi.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_84e7690db7e6500b.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "20. Dừa khổng lồ / Giant coconut",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Dừa khổng lồ bung mảng vỏ lớn, vòng xung rộng; mảnh nặng rơi trước, bụi và cơm dừa theo sau.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_77a5e0a33a0ae879.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "21. Đậu khổng lồ / Giant pea",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đậu khổng lồ tạo tâm chớp trắng xanh và vòng dịch đậu lớn, mảnh vỏ bật mạnh rồi rơi.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_b0059e327ef5b8bb.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "22. Cầu plasma / Plasma",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Plasma bung quầng năng lượng trắng cam và vòng sáng; tan thành tia điện nhỏ, không có vỏ quả.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_ff19f0cd2f6d7f4a.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "23. Cầu plasma lớn / Big plasma",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Plasma lớn mở nhiều vòng xung đồng tâm quanh lõi trắng, tia cam kéo dài rồi tắt.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_723fdbe7bcb73506.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "24. Củ bowling xanh ngọc / Aquamarine Bowling Bulb",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Củ xanh ngọc nén nhẹ tại va chạm, lóe sáng lam rồi nảy theo hướng mới; củ còn nguyên.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_e493550a0c287195.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_db036c8cf75e34b1.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "25. Củ bowling xanh dương / Blue Bowling Bulb",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Củ xanh dương chạm bằng vệt lực xanh đậm và hạt sáng; chuyển hướng nảy, không nổ tung.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_2130a94bf60ca56a.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "26. Củ bowling cam / Orange Bowling Bulb",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Củ cam tạo chớp va chạm vàng cam mạnh, bật nảy tiếp với vệt cong; giữ nguyên thân củ.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_8ef38b4309b4ee55.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "27. Hạt quả / Pit",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt quả nứt vỏ cứng, vài mảnh nâu và bụi nhạt bắn ra; không nổ cháy.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_175cf696a90d7890.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "28. Tên lửa chuối / Banana",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Tên lửa chuối bùng chớp vàng, vỏ chuối xé thành dải và vòng khói bụi lan rộng.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_1d3b6dd9241d1317.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "29. Kim dẫn đường / Needle",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Kim dẫn đường tạo tia chạm trắng sắc; mũi gãy và hạt sáng tắt nhanh, không bùng diện rộng.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_e9629ec60b851e0c.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "30. Ớt cháy / Flaming pepper",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Ớt cháy phụt lửa đỏ cam khi vỡ, vỏ ớt bật khỏi tâm; tàn lửa tản thấp.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_521344071e758682.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "31. Củ cải Thụy Điển / Rutabaga",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Củ cải tách thịt trắng và vỏ tím thành mảng, bụi thực vật và giọt nhựa bắn ngắn.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_686ac5160a86534f.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "32. Hạt nổ / Explosive seed",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt nổ bồ công anh bung chớp vàng với hạt và tơ trắng, sau đó thành đám bụi tơi nhẹ.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_b6e1dd02d13c9673.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "33. Ngòi chích / Stinger",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Ngòi chích tạo tia đâm hẹp, đầu ngòi gãy và vài hạt vàng rơi; tránh vẽ như lựu đạn.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_27c9d42d350477ce.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "34. Hạt A.K.E.E. / A.K.E.E. seed",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt A.K.E.E. chạm lóe vàng rồi nảy tiếp, giữ thân hạt; đường cong cho thấy hướng bật mới.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_36e93ceac78bd2da.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "35. Dâu tây bay / Flying Strawburst",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Dâu tây bung dịch đỏ và mảng thịt quả, đài xanh văng theo; vòng nước ép lan khỏi tâm.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_27cf5dce6e2cd9ce.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "36. Bào tử Spore-shroom / Spore-shroom's spore",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Bào tử tím mở thành mây bụi phát sáng; mầm nấm được dùng như dấu hiệu gợi hình, không phải mảnh nổ cứng.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_acab1cc3dce79905.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_407da1f63c0c6808.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "37. Đậu đá nguyên thủy / Pea boulder",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đậu đá chạm mạnh bằng chớp ngắn, mảnh đá xám bật ra và bụi nâu lắng thấp.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c5f82694532e0a7b.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "38. Cánh Nightshade / Nightshade's petal",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Cánh Nightshade cắt qua bằng vệt tím hẹp, cánh vụn và bụi tối tan nhanh.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_bee5ff081aae2167.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "39. Cánh Nightshade cường hóa / Powered Nightshade's petal",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Cánh cường hóa tạo vệt chém tím sáng và mảnh cánh lớn hơn, đuôi ánh sáng kéo dài.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_e8b62c51a18ae80b.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "40. Trái tim nở / A blooming heart",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Trái tim nở thành quầng hồng, cánh hoa và hạt sáng hình tim tản ra; không có khói cháy đen.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_9192435d2a008e2e.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "41. Đậu napalm / Napalm pea",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đậu napalm bung khối lửa đỏ cam lớn, giọt cháy tản và khói sẫm kéo theo.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_e07fc8db140d717d.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "42. Nụ Dusk Lobber thường / Dusk Lobber Bud (normal level)",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Nụ Dusk thường nổ ngắn thành cánh tím và bụi tối; tâm sáng nhỏ, vành bung gọn.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c09d12aedac59426.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "43. Nụ Dusk Lobber cấp 3 / Dusk Lobber Bud (level 3)",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Nụ cấp 3 bung chớp hồng tím rõ hơn, cánh hoa tỏa rộng và vòng bụi tăng kích thước.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_7f1e2d60543d577d.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "44. Nụ Dusk Lobber cấp 7–10 / Dusk Lobber Bud (level 7-10)",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Nụ cấp cao mở nhiều lớp cánh tím với tâm chớp mạnh; hạt sáng và bụi bay xa hơn.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_5417b68127b9b907.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "45. Nụ Dusk Lobber khổng lồ / Giant Dusk Lobber Buds",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Nụ khổng lồ bung vòng cánh lớn, lõi trắng tím và màn bụi tối; tách lớp mảnh to rồi hạt nhỏ.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_6388129d286cc942.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "46. Đậu điện / Electric Pea",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đậu điện lướt qua với hồ quang lam phân nhánh và vệt sáng tiếp diễn; không mặc định phá hủy viên đạn tại mục tiêu đầu.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_5cd785fce313f835.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "47. Lõi táo / Apple Core",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Lõi táo dập thành vụn thịt trắng và vỏ đỏ; ngôi sao va chạm nhỏ nhấn lực đập.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_9e98eab625c34f69.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "48. Siêu táo / Super Apple",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Siêu táo vỡ mảng thịt lớn, vỏ đỏ bật mạnh qua vòng dịch nhạt; bụi và hạt rơi sau.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_5802421cec715750.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_7de9a668601d7339.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "49. Đậu bóng tối / Shadowy Pea",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đậu bóng tối tản thành chớp tím và mây tối cô đặc, điểm sáng nhỏ rời tâm rồi tắt.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_6337b58049763e94.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "50. Đậu bóng tối Plant Food chưa cường hóa / Shadowy Pea (Plant Food, unpowered)",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đậu bóng tối Plant Food chưa cường hóa mở quầng tím đậm, vòng xung mỏng và bụi tối lan quanh.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_a0edaeb49785a528.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "51. Đậu bóng tối Plant Food cường hóa / Shadowy Pea (Plant Food, powered) (AKA Spirit Bomb)",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Cầu bóng tối cường hóa nén lõi đen rồi bung vòng tím lớn; hạt tối bị hút vào và tia sáng tỏa ra.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_b0c8d04fb9ef7431.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "52. Đạn vàng / Yellow Bullets",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đạn vàng chạm bằng tia lóe vàng trắng rất gọn, vài vụn nhỏ bay thẳng rồi tắt.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_22026d48035d00c9.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "53. Đạn đỏ / Red Bullets",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đạn đỏ tạo chớp trắng viền đỏ và vụn đỏ gọn; không tự thêm vụ nổ lớn nếu chưa có cơ chế tương ứng.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_491bf69844e1721e.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "54. Luồng lạnh / Cold Blast",
+      "paragraphs": [
+        "THAM KHẢO WEB",
+        "Nguồn ảnh đạn gốc",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Luồng lạnh trải quạt băng xanh nhạt, tuyết mịn và sương trắng; tan mềm thay vì vỡ như quả đặc.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c576c445a6126db8.png",
+          "crop": null
+        },
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "55. Đậu tụ điện",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Viên xanh lam có ba vòng điện vàng.",
+        "Cách hoạt động đề xuất: Bay thẳng, tích điện sau mỗi lần trúng; lần thứ ba phóng sang tối đa 2 mục tiêu gần.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Chạm lóe xanh; ở nhịp kích hoạt, ba vòng điện co rồi phóng tia vàng sang mục tiêu gần, để lại hồ quang tan nhanh.",
+        "Thông số thử nghiệm: 20 sát thương trực tiếp; điện lan 10; dấu điện tồn tại 3 giây.",
+        "Vai trò và giới hạn: Chống cụm nhỏ; mỗi zombie chỉ nhận một lần điện lan mỗi phát.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "56. Mật ong níu chân",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Giọt hổ phách có sợi mật kéo dài.",
+        "Cách hoạt động đề xuất: Bắn cầu vồng; để lại vũng mật đường kính 1 ô trong 3 giây.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Mật ép thành giọt vàng kéo sợi, rơi tạo vũng hổ phách; không nổ hoặc tạo mảnh giòn.",
+        "Thông số thử nghiệm: 10 sát thương; giảm tốc 25% trong vũng.",
+        "Vai trò và giới hạn: Khống chế lối vào; không cộng dồn nhiều vũng cùng loại.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "57. Hạt gai xuyên giáp",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Mũi bạc nhọn, hai cánh lá cứng.",
+        "Cách hoạt động đề xuất: Bay thẳng, xuyên 2 mục tiêu, mất 40% lực sau lần đầu.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Mũi gai xuyên bằng vệt trắng sắc, vụn giáp nhỏ văng ở hai bên; đạn giữ hướng bay đến giới hạn xuyên.",
+        "Thông số thử nghiệm: 30 sát thương; cộng 10 khi mục tiêu còn giáp.",
+        "Vai trò và giới hạn: Trị zombie đội giáp; không bỏ qua toàn bộ giáp.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "58. Lá hồi quy",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Lưỡi liềm lá xanh, gân lá sáng.",
+        "Cách hoạt động đề xuất: Bay xa 4 ô rồi quay về cây; mỗi lượt chạm tối đa 3 zombie.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Lá chém bằng cung xanh sáng rồi quay về còn nguyên; chỉ vụn lá nhỏ tản nhẹ, không vỡ thân đạn sớm.",
+        "Thông số thử nghiệm: 15 sát thương/lượt; cùng zombie tối đa 2 lần.",
+        "Vai trò và giới hạn: Tấn công hai lượt; biến mất nếu cây nguồn bị hủy.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "59. Quả trọng lực",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Quả tím có vành quỹ đạo nghiêng.",
+        "Cách hoạt động đề xuất: Bắn cầu vồng; tạo vùng hút nhỏ kéo zombie về tâm.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Quả trọng lực co lõi tím, hút hạt bụi về tâm rồi mở vòng quỹ đạo thấp; mảnh chuyển hướng vào trong.",
+        "Thông số thử nghiệm: 25 sát thương; hút 0,25 ô trong 0,6 giây.",
+        "Vai trò và giới hạn: Gom cụm để phối hợp đạn nổ; boss miễn kéo.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "60. Hạt lăng kính",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Tinh thể hồng trong suốt, lõi trắng.",
+        "Cách hoạt động đề xuất: Chạm mục tiêu thì tách 3 mảnh theo quạt phía trước.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Tinh thể lóe trắng hồng, tách đúng ba mảnh chính về phía trước; vụn sáng nhỏ tan, không chia tiếp vô hạn.",
+        "Thông số thử nghiệm: 20 sát thương chính, 8/mảnh; mảnh không tách tiếp.",
+        "Vai trò và giới hạn: Dọn nhóm phía sau; không cho mảnh trúng lại mục tiêu chính.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_0ac951f80be9184a.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "61. Bong bóng thủy áp",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Bong bóng xanh chứa một hạt trắng.",
+        "Cách hoạt động đề xuất: Bay chậm, bọc mục tiêu nhỏ rồi vỡ thành giọt.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Bong bóng căng rồi bục thành giọt nước xanh và hạt trắng; vòng nước mỏng tắt nhanh, không nổ lửa.",
+        "Thông số thử nghiệm: 15 sát thương; giữ chân 0,7 giây; tối đa một bóng/mục tiêu.",
+        "Vai trò và giới hạn: Ngắt tiến quân; zombie lớn chỉ bị giảm tốc 15%.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "62. Sồi dung nham",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Quả sồi nứt cam, khe đỏ phát sáng.",
+        "Cách hoạt động đề xuất: Bay cầu vồng; để lại một đốm nóng dưới điểm chạm.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Vỏ sồi bật mạnh, dung nham cam và mảnh tối phóng ra; đốm nóng cùng tàn lửa lưu ở điểm chạm.",
+        "Thông số thử nghiệm: 30 trực tiếp; 5/giây trong 3 giây ở vùng 0,6 ô.",
+        "Vai trò và giới hạn: Giữ vùng; tối đa 2 vùng nóng trên một ô.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "63. Bồ công anh lốc",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Chùm tơ trắng có luồng xoáy bạc.",
+        "Cách hoạt động đề xuất: Bay thẳng, lốc cuốn nhẹ zombie lùi về phía phải.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Tơ trắng bị cuốn thành vòng gió, hạt bay theo đường xoắn; hiệu ứng nhấn lực đẩy thay vì mảnh nổ cứng.",
+        "Thông số thử nghiệm: 10 sát thương; đẩy 0,3 ô, hồi miễn đẩy 3 giây.",
+        "Vai trò và giới hạn: Câu giờ; boss và zombie đang đào đất miễn đẩy.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "64. Nang bào tử ký sinh",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Nang xanh có ba đốm phát sáng.",
+        "Cách hoạt động đề xuất: Đạn cầu vồng gắn mầm lên zombie; hết thời gian thì nổ một lần.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Nang bám trước rồi mới bung mây bào tử xanh, vỏ nang mở và bụi phát sáng tản; phân biệt rõ pha chờ và pha nổ.",
+        "Thông số thử nghiệm: 10 trực tiếp; sau 3 giây nổ 20 trong 0,7 ô.",
+        "Vai trò và giới hạn: Dồn sát thương trễ; một mầm/mục tiêu, không sinh đạn vô hạn.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "65. Hạt nhật quang",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Hạt hướng dương vàng có hào quang.",
+        "Cách hoạt động đề xuất: Bay thẳng, đánh dấu mục tiêu để hỗ trợ thu nắng.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt tạo hoa sáng vàng nhỏ và dấu mặt trời tại mục tiêu; tia vàng tắt dần, không vẽ nổ gây hại diện rộng.",
+        "Thông số thử nghiệm: 20 sát thương; nếu mục tiêu chết trong 2 giây có 20% rơi 5 nắng.",
+        "Vai trò và giới hạn: Hỗ trợ kinh tế; tối đa 15 nắng/cây mỗi 10 giây.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "66. Đậu nhật thực",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Cầu tím đen, mép vàng hình trăng.",
+        "Cách hoạt động đề xuất: Bay thẳng, phát nổ khi gặp mục tiêu mang dấu sáng.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Khi gặp dấu sáng, lõi tối nén rồi bung vòng tím viền vàng; nếu không kích combo chỉ là chớp tím nhỏ.",
+        "Thông số thử nghiệm: 20 thường; thêm 15 nếu có dấu nhật quang và tiêu thụ dấu.",
+        "Vai trò và giới hạn: Combo hai cây; không tự tạo dấu và kích nổ trong cùng phát.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "67. Hạt từ cực",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Hạt kim loại chia đỏ và xanh.",
+        "Cách hoạt động đề xuất: Bay thẳng; bám giáp rồi phát xung kéo một mảnh giáp.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt bám giáp rồi phát vòng từ đỏ lam, vụn kim loại bị kéo về tâm; không dùng khói lửa.",
+        "Thông số thử nghiệm: 15 sát thương; giảm thêm 20 độ bền giáp sau 1 giây.",
+        "Vai trò và giới hạn: Chống giáp; khi giáp đã mất chỉ gây sát thương thường.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "68. Giọt cam ăn mòn",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Giọt cam có khói xanh nhạt.",
+        "Cách hoạt động đề xuất: Bay cầu vồng; phủ axit lên giáp, không làm chậm.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Giọt cam bẹt thành chất lỏng sủi xanh vàng trên giáp; bọt nhỏ và vệt ăn mòn thay cho mảnh nổ.",
+        "Thông số thử nghiệm: 10 trực tiếp; giảm giáp 5/giây trong 4 giây.",
+        "Vai trò và giới hạn: Hỗ trợ phá giáp; không chuyển lượng phá giáp thành sát thương máu.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "name": "69. Hạch khoan",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Vỏ óc chó nhọn như mũi khoan.",
+        "Cách hoạt động đề xuất: Bay thẳng, dừng khoan mục tiêu trong 0,6 giây rồi biến mất.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Mũi khoan tì vào mục tiêu với tia ma sát và vụn vỏ theo nhịp; khi kết thúc mới rơi các mảnh nhỏ.",
+        "Thông số thử nghiệm: 6 lần chạm, mỗi lần 5 sát thương.",
+        "Vai trò và giới hạn: Đánh một mục tiêu; không kích hiệu ứng trúng đòn 6 lần.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "70. Dừa giáp bật",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Quả dừa đai vỏ cứng, vệt nâu.",
+        "Cách hoạt động đề xuất: Bắn cầu vồng; nảy thêm 1 lần về phía sau mục tiêu đầu.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Dừa nứt vỏ một phần với cơm trắng và bụi bắn ra, phần lõi còn lại bật nảy cho lượt thứ hai.",
+        "Thông số thử nghiệm: 40 lần đầu; 20 lần nảy trong cùng hàng.",
+        "Vai trò và giới hạn: Dọn hàng sau; không khóa lại mục tiêu đã bị đánh.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "name": "71. Quạt gai xương rồng",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Bó 5 kim xanh ngọc xòe quạt.",
+        "Cách hoạt động đề xuất: Bắn 5 kim theo góc hẹp trong cùng hành lang.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Các kim tạo nhiều điểm chạm trắng sắc rải hẹp, đầu kim gãy nhỏ; không gom thành một quả nổ tròn.",
+        "Thông số thử nghiệm: 6 sát thương/kim; tối đa 3 kim gây sát thương lên một zombie.",
+        "Vai trò và giới hạn: Cận chiến chống cụm; khống chế sát thương áp sát.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "name": "72. Sao sương vỡ",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Sao băng xanh có 6 nhánh trong suốt.",
+        "Cách hoạt động đề xuất: Bay thẳng, nổ sương khi tích đủ 3 dấu lạnh.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Mỗi chạm thêm dấu lạnh; đủ ba dấu mới bung sao băng và vòng khóa lạnh, mảnh băng sắc tan trong sương.",
+        "Thông số thử nghiệm: 15 sát thương; dấu lạnh 3 giây, đủ 3 thì đóng băng 0,8 giây.",
+        "Vai trò và giới hạn: Khống chế theo nhịp; miễn đóng băng lại 4 giây.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_83b2cbe82f498f03.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "73. Lựu hẹn giờ",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Quả lựu đỏ có cuống như ngòi.",
+        "Cách hoạt động đề xuất: Bắn cầu vồng, nằm trên đất 1 giây rồi vỡ thành hạt.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Quả nằm chờ rồi chớp trắng đỏ, vỏ lựu vỡ thành mảng và hạt đỏ phóng mạnh; sóng dịch lan khỏi tâm.",
+        "Thông số thử nghiệm: 45 sát thương vùng bán kính 0,8 ô.",
+        "Vai trò và giới hạn: Đánh vị trí dự đoán; zombie có thể đi khỏi vùng trước khi nổ.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "name": "74. Nho chuyền cụm",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Quả nho tím có cuống xoắn.",
+        "Cách hoạt động đề xuất: Nảy giữa tối đa 4 zombie gần nhau, không quay lại mục tiêu cũ.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Nho bật bằng vệt dịch tím gọn và vòng lực, hạt chính tiếp tục nảy giữa các mục tiêu; không vỡ hết ngay lần đầu.",
+        "Thông số thử nghiệm: 24, 18, 12, 6 sát thương theo thứ tự.",
+        "Vai trò và giới hạn: Chống đàn; yếu khi chỉ còn một zombie.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "name": "75. Bắp bung hạt",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Hạt ngô vàng nứt thành bắp trắng.",
+        "Cách hoạt động đề xuất: Bay cầu vồng; phát đầu gắn hạt, phát sau làm hạt bung.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt vàng gắn trước, phát sau làm bung bắp trắng; vụn ngô và sóng bụp nhỏ tỏa ngắn.",
+        "Thông số thử nghiệm: 15 trực tiếp; bung thêm 20 trong 0,5 ô.",
+        "Vai trò và giới hạn: Dồn hai phát; hạt chờ chỉ tồn tại 2 giây.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "name": "76. Phi tiêu tre xoắn",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Mũi tre xanh có rãnh xoắn.",
+        "Cách hoạt động đề xuất: Bay thẳng, tăng lực theo quãng đường trước khi trúng.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Mũi tre chạm bằng xoắn sáng xanh và mảnh tre mỏng; vệt dài tăng theo quãng bay để gợi lực tích lũy.",
+        "Thông số thử nghiệm: 15 cơ bản; thêm 5 mỗi ô, trần 35.",
+        "Vai trò và giới hạn: Đánh tầm xa; yếu khi zombie đã áp sát.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "77. Hạt cộng hưởng",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Hạt đồng có ba vòng âm xanh.",
+        "Cách hoạt động đề xuất: Xung thẳng chạm tối đa 3 mục tiêu, đánh dấu cộng hưởng.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Va chạm phát vòng âm xanh; đủ dấu cộng hưởng thì các vòng đồng tâm chồng sáng rồi giãn ra, không dùng mảnh quả.",
+        "Thông số thử nghiệm: 10 sát thương; đủ 3 dấu gây thêm 25 rồi xóa dấu.",
+        "Vai trò và giới hạn: Phối hợp nhiều cây; dấu tồn tại 2 giây.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "78. Hạt đồng hồ",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Hạt đồng hình mặt số xanh lam.",
+        "Cách hoạt động đề xuất: Bay chậm; tạo trường nhịp chậm trên mặt đất.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt mở trường nhịp chậm thành vòng xanh mềm, vệt kim đồng hồ và bụi đồng trôi chậm; không nổ cháy.",
+        "Thông số thử nghiệm: 10 sát thương; giảm tốc và nhịp ăn 15% trong 2 giây.",
+        "Vai trò và giới hạn: Bảo vệ cây chắn; không chồng thêm với trường cùng loại.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "name": "79. Hạt dây leo trói",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Hạt lục kéo một tua cuộn.",
+        "Cách hoạt động đề xuất: Bay cầu vồng, mọc tua quấn chân đúng một zombie.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Vỏ hạt hé mở tại chạm, tua xanh bật ra quấn chân; mảnh vỏ rơi nhẹ dưới vòng lá.",
+        "Thông số thử nghiệm: 15 sát thương; trói 1 giây.",
+        "Vai trò và giới hạn: Giữ mục tiêu; zombie lớn chỉ bị giảm tốc 20%.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "name": "80. Mũi rễ xuyên đất",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Mũi rễ nâu có mảnh đất văng.",
+        "Cách hoạt động đề xuất: Đi ngầm dọc một hàng, trồi lên tại zombie gần nhất.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Rễ trồi lên tạo cột đất ngắn, mảnh đất và đầu rễ bật lên rồi rơi xuống; lực đi từ dưới lên.",
+        "Thông số thử nghiệm: 30 sát thương, không va đồ vật trên mặt đất khi đang ngầm.",
+        "Vai trò và giới hạn: Chống mục tiêu sau vật cản; không đánh mục tiêu bay.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "name": "81. Đĩa cánh hồng",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Đĩa đỏ ruby ghép nhiều cánh.",
+        "Cách hoạt động đề xuất: Lướt thẳng, cắt một mục tiêu rồi vỡ thành cánh bay tản.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đĩa cánh hồng cắt thành vệt đỏ sáng, cánh rách tản chéo và bụi hồng tan sau đường chém.",
+        "Thông số thử nghiệm: 25 trực tiếp; chảy máu 3/giây trong 3 giây.",
+        "Vai trò và giới hạn: Đánh máu trực tiếp bằng hiệu ứng; một vết cùng loại/mục tiêu.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "name": "82. Chuối vòng cung",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Quả chuối vàng có vệt cong dài.",
+        "Cách hoạt động đề xuất: Bay vòng cung sang hàng trên rồi trở về hàng ban đầu.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Chuối chạm bằng cung vàng và vụn vỏ rất nhỏ, vẫn giữ hình để lượn sang hàng rồi quay lại.",
+        "Thông số thử nghiệm: 20 sát thương/lượt; tổng tối đa 3 mục tiêu.",
+        "Vai trò và giới hạn: Đánh chéo hàng; hàng biên chỉ bay vào phía trong sân.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "66667",
+            "b": "16667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "name": "83. Đèn bí ma trơi",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Cầu đèn bí cam có lõi tím.",
+        "Cách hoạt động đề xuất: Bay chậm, khi chạm phát xung khiến một zombie đổi hàng.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Đèn bí phát xung cam tím, vụn vỏ và khói ma trơi cuộn sang bên; vệt ngang gợi việc đổi hàng.",
+        "Thông số thử nghiệm: 20 sát thương; đổi tối đa 1 hàng lân cận hợp lệ.",
+        "Vai trò và giới hạn: Phá đội hình; boss miễn đổi hàng, không đẩy ra ngoài sân.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "name": "84. Giọt mực che mắt",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Giọt tím có tua mực đen.",
+        "Cách hoạt động đề xuất: Bay cầu vồng, bám mặt zombie đang dùng kỹ năng đặc biệt.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Mực bẹt thành mảng tím đậm trên vùng va chạm, giọt văng ngắn và vệt chảy; không tạo cầu lửa hoặc mảnh sắc.",
+        "Thông số thử nghiệm: 10 sát thương; trì hoãn kỹ năng chủ động 1 giây.",
+        "Vai trò và giới hạn: Khắc chế kỹ năng; không tắt đi bộ hay đòn ăn thường.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_c2e5a7b1662716c4.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "83333",
+            "b": "0"
+          }
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "name": "85. Chùm muối kết tinh",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Cụm tinh thể trắng có cạnh xanh.",
+        "Cách hoạt động đề xuất: Bay thẳng, tạo lớp giòn khiến phát kế tiếp mạnh hơn.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Muối rạn thành mảnh góc cạnh trắng lam, bột trắng bám mục tiêu và bụi mịn lắng; biểu thị lớp giòn chờ đòn sau.",
+        "Thông số thử nghiệm: 15 trực tiếp; đòn kế tiếp cộng 10 sát thương, tiêu thụ dấu.",
+        "Vai trò và giới hạn: Hỗ trợ tập trung hỏa lực; dấu 2 giây và không cộng chồng.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_28eade3ed9f5dede.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "name": "86. Viên bạc hà đảo nhịp",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Viên sọc đỏ trắng có vệt xanh.",
+        "Cách hoạt động đề xuất: Bay thẳng; luân phiên hai chế độ theo từng lần bắn.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Phát lẻ vỡ bằng chớp trắng đỏ sắc; phát chẵn tan thành quầng bạc hà xanh mát, khác nhau rõ về màu và nhịp.",
+        "Thông số thử nghiệm: Phát lẻ 25 sát thương; phát chẵn 10 và giảm tốc 20% trong 1 giây.",
+        "Vai trò và giới hạn: Nhịp bắn có chủ ý; không đồng thời nhận cả hai lợi ích.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_28eade3ed9f5dede.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "0",
+            "b": "83333"
+          }
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "name": "87. Hạt phong lượn",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Hạt nâu có hai cánh lá đỏ.",
+        "Cách hoạt động đề xuất: Lượn theo đường chữ S, chọn zombie gần nhất trong 2 hàng.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt phong lượn chéo rồi va bằng vệt lá đỏ, cánh mỏng gãy và hạt nâu rơi theo quỹ đạo ngắn.",
+        "Thông số thử nghiệm: 18 sát thương; chỉ khóa mục tiêu một lần khi bắn.",
+        "Vai trò và giới hạn: Bắn hỗ trợ hàng cạnh; hủy nếu không còn mục tiêu hợp lệ.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_28eade3ed9f5dede.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "name": "88. Nang nhựa xanh",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Viên nhựa lam trong, đuôi kéo sợi.",
+        "Cách hoạt động đề xuất: Bay cầu vồng, dính lên zombie và tạo dây nối mặt đất.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Nhựa vỡ mềm thành giọt lam rồi kéo dây dính; dây căng sau bước đi mới đứt, tạo tia bật nhỏ thay vì nổ ngay.",
+        "Thông số thử nghiệm: 10 trực tiếp; sau khi mục tiêu đi 0,5 ô dây đứt gây thêm 25.",
+        "Vai trò và giới hạn: Phạt di chuyển; dây tự hết sau 4 giây nếu zombie đứng yên.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_28eade3ed9f5dede.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "16667",
+            "b": "66667"
+          }
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "name": "89. Hạt đom đóm",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Hạt vàng xanh có ba đốm sáng quanh.",
+        "Cách hoạt động đề xuất: Bay thẳng, gắn dấu soi sáng giúp đạn sau ưu tiên khóa.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Hạt lóe vàng xanh, ba đốm sáng bay quanh dấu soi; không cần vỏ nổ lớn vì vai trò chính là đánh dấu mục tiêu.",
+        "Thông số thử nghiệm: 15 trực tiếp; trong 3 giây đạn dẫn đường chọn mục tiêu này trước.",
+        "Vai trò và giới hạn: Điều phối hỏa lực; không làm đạn thường tự dẫn đường.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_28eade3ed9f5dede.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "name": "90. Hạt cà phê tăng áp",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Hạt cà phê nâu có vệt vàng nhanh.",
+        "Cách hoạt động đề xuất: Tích lực ở nòng rồi bắn một phát tốc độ cao.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Cà phê va với chớp vàng trắng hẹp, vỏ nâu tách và vụn cà phê văng theo hướng bay nhanh.",
+        "Thông số thử nghiệm: 35 sát thương; mỗi lần bắn cần nạp 1,5 giây.",
+        "Vai trò và giới hạn: Bắn chính xác; không tăng nhịp vô hạn theo tốc độ game.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_28eade3ed9f5dede.png",
+          "crop": {
+            "l": "50000",
+            "r": "0",
+            "t": "33333",
+            "b": "50000"
+          }
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "name": "91. Thiên thạch thanh long",
+      "paragraphs": [
+        "Ý TƯỞNG MỚI",
+        "Hình dáng: Cầu tím có vảy xanh, đuôi sao tím.",
+        "Cách hoạt động đề xuất: Bắn cao tới ô được chọn; tách hai mảnh rơi vào hai ô kề.",
+        "Hình đạn → va chạm → kết quả",
+        "Nổ/vỡ như thế nào: Thiên thạch nổ tâm tím hồng, vảy xanh bật ra; hai mảnh chính rơi sang hai ô kề, hạt nhỏ tắt sau cùng.",
+        "Thông số thử nghiệm: 35 tại tâm; 15 mỗi mảnh, không trúng lại tâm.",
+        "Vai trò và giới hạn: Dọn vùng rộng; cảnh báo điểm rơi 0,8 giây cho cả ba vùng.",
+        "Nhịp hình gợi ý: tiếp xúc ngắn → đỉnh lực rõ → mảnh/hạt tản hoặc đạn tiếp tục; thời lượng điều chỉnh theo cơ chế từng loại."
+      ],
+      "pictures": [
+        {
+          "image": "bullet_28eade3ed9f5dede.png",
+          "crop": {
+            "l": "0",
+            "r": "50000",
+            "t": "50000",
+            "b": "33333"
+          }
+        }
+      ]
+    }
+  ]
+}

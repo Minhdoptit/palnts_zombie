@@ -1,0 +1,110 @@
+[
+  {
+    "name": "cabbage_pult",
+    "width": 1.35,
+    "height": 1.308,
+    "floor": 0.0
+  },
+  {
+    "name": "cherry_gatling",
+    "width": 1.316,
+    "height": 1.35,
+    "floor": 0.0
+  },
+  {
+    "name": "cherry_peashooter",
+    "width": 1.35,
+    "height": 1.2657,
+    "floor": -0.0
+  },
+  {
+    "name": "cherry_repeater",
+    "width": 1.35,
+    "height": 1.0448,
+    "floor": 0.0
+  },
+  {
+    "name": "fireshooter",
+    "width": 1.35,
+    "height": 1.3081,
+    "floor": 0.0
+  },
+  {
+    "name": "fire_gatling",
+    "width": 1.3349,
+    "height": 1.35,
+    "floor": -1e-06
+  },
+  {
+    "name": "frostfire_pea",
+    "width": 1.35,
+    "height": 1.3207,
+    "floor": -0.0
+  },
+  {
+    "name": "goo_peashooter",
+    "width": 1.35,
+    "height": 1.3115,
+    "floor": 0.0
+  },
+  {
+    "name": "ice_gatling",
+    "width": 1.3494,
+    "height": 1.35,
+    "floor": 0.0
+  },
+  {
+    "name": "kernel_pult",
+    "width": 1.35,
+    "height": 1.2674,
+    "floor": 0.0
+  },
+  {
+    "name": "melon_pult",
+    "width": 1.35,
+    "height": 1.3267,
+    "floor": 0.0
+  },
+  {
+    "name": "peashooter",
+    "width": 1.35,
+    "height": 1.2706,
+    "floor": -0.0
+  },
+  {
+    "name": "pea_vine",
+    "width": 1.35,
+    "height": 0.8709,
+    "floor": 0.0
+  },
+  {
+    "name": "pepperpult",
+    "width": 1.3453,
+    "height": 1.35,
+    "floor": 1e-06
+  },
+  {
+    "name": "repeater",
+    "width": 1.35,
+    "height": 1.2739,
+    "floor": 0.0
+  },
+  {
+    "name": "snowpea",
+    "width": 1.35,
+    "height": 1.3189,
+    "floor": 0.0
+  },
+  {
+    "name": "splitpea",
+    "width": 1.35,
+    "height": 0.9717,
+    "floor": 0.0
+  },
+  {
+    "name": "wintermelon",
+    "width": 1.35,
+    "height": 1.3027,
+    "floor": 0.0
+  }
+]

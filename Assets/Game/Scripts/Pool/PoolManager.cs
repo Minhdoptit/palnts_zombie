@@ -53,13 +53,28 @@ public class PoolManager : Singleton<PoolManager>
 
     private void RegisterCherryFusionRuntimePools()
     {
-        if (!pools.ContainsKey(PoolKey.CherryPeaProjectile))
+        RegisterCherryProjectilePool(PoolKey.CherryPeashooterProjectile);
+        RegisterCherryProjectilePool(PoolKey.CherryPeaProjectile);
+        RegisterCherryProjectilePool(PoolKey.CherryGatlingProjectile);
+
+        RegisterCherryShooterPool(PoolKey.CherryPeashooter, "RuntimeTemplate_CherryPeashooter", 1, 0.14f, PoolKey.CherryPeashooterProjectile);
+        RegisterCherryShooterPool(PoolKey.CherryRepeater, "RuntimeTemplate_CherryRepeater", 2, 0.16f, PoolKey.CherryPeaProjectile);
+        RegisterCherryShooterPool(PoolKey.CherryGatling, "RuntimeTemplate_CherryGatling", 4, 0.10f, PoolKey.CherryGatlingProjectile);
+        RegisterCherryShooterPool(PoolKey.FireGatling, "RuntimeTemplate_FireGatling", 4, 0.10f, PoolKey.FirepeaProjectile);
+        RegisterCherryShooterPool(PoolKey.IceGatling, "RuntimeTemplate_IceGatling", 4, 0.10f, PoolKey.SnowpeaProjectile);
+        RegisterCherryShooterPool(PoolKey.FrostfirePea, "RuntimeTemplate_FrostfirePea", 2, 0.14f, PoolKey.FirepeaProjectile, PoolKey.SnowpeaProjectile);
+        RegisterCherrySunflowerPool();
+    }
+
+    private void RegisterCherryProjectilePool(PoolKey key)
+    {
+        if (!pools.ContainsKey(key))
         {
             var baseProjPrefab = FindPrefab(projectileEntries, PoolKey.PeaProjectile);
             if (baseProjPrefab != null)
             {
                 var template = Instantiate(baseProjPrefab, transform);
-                template.name = "RuntimeTemplate_CherryPeaProjectile";
+                template.name = "RuntimeTemplate_" + key;
                 template.SetActive(false);
 
                 var oldPea = template.GetComponent<PeaProjectile>();
@@ -74,20 +89,13 @@ public class PoolManager : Singleton<PoolManager>
                 runtimeData.linearSpeed = 8f;
                 runtimeData.hasEffect = true;
 
-                cherryProj.ConfigureRuntime(PoolKey.CherryPeaProjectile, runtimeData, PoolKey.SplatFirepea);
+                cherryProj.ConfigureRuntime(key, runtimeData, PoolKey.SplatFirepea);
                 if (oldPea != null) DestroyImmediate(oldPea);
 
-                pools[PoolKey.CherryPeaProjectile] = new ObjectPool<MonoBehaviour>(template, transform, 0);
+                pools[key] = new ObjectPool<MonoBehaviour>(template, transform, 0);
             }
         }
 
-        RegisterCherryShooterPool(PoolKey.CherryPeashooter, "RuntimeTemplate_CherryPeashooter", 1, 0.14f, PoolKey.CherryPeaProjectile);
-        RegisterCherryShooterPool(PoolKey.CherryRepeater, "RuntimeTemplate_CherryRepeater", 2, 0.16f, PoolKey.CherryPeaProjectile);
-        RegisterCherryShooterPool(PoolKey.CherryGatling, "RuntimeTemplate_CherryGatling", 4, 0.10f, PoolKey.CherryPeaProjectile);
-        RegisterCherryShooterPool(PoolKey.FireGatling, "RuntimeTemplate_FireGatling", 4, 0.10f, PoolKey.FirepeaProjectile);
-        RegisterCherryShooterPool(PoolKey.IceGatling, "RuntimeTemplate_IceGatling", 4, 0.10f, PoolKey.SnowpeaProjectile);
-        RegisterCherryShooterPool(PoolKey.FrostfirePea, "RuntimeTemplate_FrostfirePea", 2, 0.14f, PoolKey.FirepeaProjectile, PoolKey.SnowpeaProjectile);
-        RegisterCherrySunflowerPool();
     }
 
     private void RegisterCherrySunflowerPool()
@@ -237,6 +245,8 @@ public enum PoolKey
     WintermelonProjectile = 8,
     PepperProjectile = 9,
     CherryPeaProjectile = 10,
+    CherryPeashooterProjectile = 11,
+    CherryGatlingProjectile = 12,
 
     //Splat VFX
     SplatPea = 100,

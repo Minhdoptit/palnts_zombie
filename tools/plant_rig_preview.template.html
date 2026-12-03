@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vườn chuyển động · Plant rigs</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101e24;color:#eef5e9;font:15px system-ui,sans-serif}main{max-width:1500px;margin:auto;padding:28px}small{color:#a3c3b7;letter-spacing:2px}h1{font-size:30px;font-weight:600;margin:10px 0}p{color:#afc6bc;margin:8px 0 22px}nav{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:22px 0}button,select{font:inherit;color:#edf5ed;background:#263c41;border:1px solid #46625b;border-radius:8px;padding:10px 16px}button{cursor:pointer}button.primary{background:#b8ec6f;color:#163b22;border-color:#b8ec6f;font-weight:600}label{display:flex;align-items:center;gap:6px;color:#c4d8cf}input{accent-color:#b8ec6f}canvas{display:block;width:100%;border:1px solid #344e50;border-radius:16px;background:radial-gradient(ellipse at top,#2b484d,#13252c)}footer{margin-top:15px;color:#8daaa0;font-size:13px}kbd{border:1px solid #537368;border-radius:4px;padding:1px 5px}a{color:#b8ec6f}
+</style>
+<main><small>PLANTS · CUTOUT ANIMATION LAB</small><h1>Vườn chuyển động</h1>
+<p>Đầu, nòng, thân và lá chuyển động độc lập. Chọn một cây để xem gần, hoặc xem cả vườn.</p>
+<nav><select id="pick"><option value="all">Cả 18 cây</option></select><button class="primary" id="attack">Tấn công · Space</button><button id="rear">Bắn phía sau</button><label><input id="idle" type="checkbox" checked>Chuyển động chờ</label><label><input id="aura" type="checkbox" checked>Hiệu ứng riêng</label><label><input id="auto" type="checkbox" checked>Tự diễn</label><label>Tốc độ <input id="speed" type="range" min="0.2" max="1.5" step="0.1" value="1"></label></nav>
+<canvas id="view" width="1440" height="840"></canvas>
+<footer>Bản xem trước bộ phận và nhịp chuyển động. Thời điểm bắn trong game vẫn do animation Spine quyết định. <kbd>Space</kbd> tấn công · Bản ghép: <a href="assembled_review.png">xem ảnh tổng hợp</a></footer>
+</main>
+<script>
+const configs=/*RIG_DATA*/;
+const canvas=document.querySelector('#view'),ctx=canvas.getContext('2d'),pick=document.querySelector('#pick');
+const images=new Map();
+const imageFor=path=>{if(!images.has(path)){let im=new Image();im.src='../../Assets/Resources/'+path+'.png';images.set(path,im)}return images.get(path)};
+configs.forEach(c=>{let o=document.createElement('option');o.value=c.name;o.textContent=c.name+' · '+c.signature;pick.append(o);c.parts.forEach(p=>imageFor(p.sprite));imageFor(c.accent)});
+let time=0,previous=performance.now(),shot=-100,windup=-100,rear=false,shots=0,autoAt=2;
+const clamp=x=>Math.max(0,Math.min(1,x));
+function attack(back=false){rear=back;shot=time;shots++;windup=-100}
+document.querySelector('#attack').onclick=()=>attack();document.querySelector('#rear').onclick=()=>attack(true);
+document.addEventListener('keydown',e=>{if(e.code==='Space'&&!['SELECT','INPUT'].includes(document.activeElement.tagName)){e.preventDefault();attack()}});
+pick.onchange=()=>{shot=-100;rear=false};
+function pose(c,phase){
+ const age=time-shot,wave=document.querySelector('#idle').checked?Math.sin(time*c.tempo+phase):0;
+ const kick=age<.34?Math.sin(clamp(age/.34)*Math.PI):0,bounce=Math.sin(clamp(age/.4)*Math.PI*2)*Math.exp(-age*7);
+ let charge=clamp((time-windup)/.28);if(time-windup>.8)charge=0;
+ const ns=c.parts.map(p=>({x:p.anchor.x,y:p.anchor.y,r:0,sx:1,sy:1}));
+ const pult=c.kind==='pult';
+ if(pult){ns[0].sx=1+kick*.075;ns[0].sy=1-kick*.06;ns[1].r=wave*c.sway+charge*(14+c.recoil*2)-kick*(28+c.recoil*7);ns[2].r=wave*-5}
+ else{
+ ns[0].x-=kick*.055*c.recoil;ns[0].y+=wave*.018;ns[0].r=wave*c.sway+bounce*5*c.recoil;
+ ns[1].x-=kick*.06*c.recoil;ns[1].sx=1-kick*.22;ns[1].sy=1+kick*.12;
+ if(c.kind==='gatling'){ns[1].r=Math.sin(time*90)*kick*3+wave*.6;ns[1].y+=Math.sin(time*110)*kick*.012}
+ if(c.name==='goo_peashooter'){ns[0].sx=1+wave*.035+kick*.05;ns[0].sy=1-wave*.025-kick*.05}
+ if(c.name==='repeater'||c.name==='cherry_repeater')ns[1].x-=Math.abs(bounce)*.035;
+ if(c.name==='cherry_peashooter'||c.name==='cherry_repeater'){let heart=document.querySelector('#idle').checked?Math.pow(Math.max(0,Math.sin(time*4+phase)),8):0;ns[0].sx=1+heart*.018;ns[0].sy=1-heart*.012}
+ if(c.name==='splitpea')ns[4].r=-wave*3-(rear?kick*9:0);
+ if(c.name==='pea_vine'){ns[0].sx=1+kick*.07;ns[0].sy=1-kick*.06}
+ ns[2].r=wave*1.8+kick*2;
+ }
+ ns[3].r=wave*3-kick*5;if(c.name!=='splitpea')ns[4].r=-wave*3.8+kick*5;
+ return ns;
+}
+function drawPlant(c,x,y,scale,index){
+ ctx.save();ctx.translate(x,y);ctx.scale(scale,-scale);const ns=pose(c,index*.61),age=time-shot;
+ function apply(i){let p=c.parts[i],n=ns[i];if(p.parent>=0)apply(p.parent);ctx.translate(n.x,n.y);ctx.rotate(n.r*Math.PI/180);ctx.scale(n.sx,n.sy)}
+ function part(i){let p=c.parts[i],im=imageFor(p.sprite);if(!im.complete||!im.naturalWidth)return;ctx.save();apply(i);let f=Math.min(p.size.x/im.naturalWidth,p.size.y/im.naturalHeight);ctx.translate(p.center.x,p.center.y);ctx.scale(1,-1);ctx.drawImage(im,-im.naturalWidth*f/2,-im.naturalHeight*f/2,im.naturalWidth*f,im.naturalHeight*f);ctx.restore()}
+ [...c.parts.keys()].sort((a,b)=>c.parts[a].order-c.parts[b].order).forEach(i=>{if(!(c.kind==='pult'&&i===2&&age<=.48))part(i)});
+ if(document.querySelector('#aura').checked){let im=imageFor(c.accent);if(im.complete&&im.naturalWidth){let burst=age<.5,progress=clamp(age/.5),count=burst?8:3;for(let i=0;i<count;i++){
+ let spin=time*.9+i*Math.PI*2/8+index*.61,alpha,size,px,py;
+ if(burst){let spread=progress*(.32+i%3*.09),dir=rear?-1:1;
+ if(c.kind==='pult'){px=-.52+dir*progress*(.25+i*.045);py=1.05+Math.sin(progress*Math.PI)*.28-progress*progress*i*.018}
+ else{px=(rear?-.78:.65)+dir*(.05+spread);py=.87+Math.sin(i*Math.PI/4+(c.name==='pea_vine'||c.name==='goo_peashooter'?progress*7:0))*spread*.6}
+ alpha=.85*(1-progress);size=.11+(.035-.11)*progress;
+ }else{let cycle=(time*.33+i/3+index*.61)%1;px=Math.cos(spin)*.42;py=.75+Math.sin(spin)*.22;
+ if(['fireshooter','fire_gatling','pepperpult'].includes(c.name)){px=Math.sin(spin)*.28;py=.6+cycle*.6}
+ if(c.name==='goo_peashooter')py=.8-cycle*.55;
+ if(c.name==='pea_vine')py=.22+Math.sin(spin)*.12;
+ alpha=Math.sin(cycle*Math.PI)*.35;size=.065;}
+ ctx.save();ctx.globalAlpha=alpha;ctx.translate(px,py);ctx.rotate(spin);ctx.scale(1,-1);let f=size/Math.max(im.naturalWidth,im.naturalHeight);ctx.drawImage(im,-im.naturalWidth*f/2,-im.naturalHeight*f/2,im.naturalWidth*f,im.naturalHeight*f);ctx.restore();
+ }}}
+ ctx.restore();
+}
+function frame(now){let dt=Math.min(.05,(now-previous)/1000);previous=now;time+=dt*Number(document.querySelector('#speed').value);
+ if(document.querySelector('#auto').checked){if(time>autoAt-.28&&windup<autoAt-.5)windup=time;if(time>=autoAt){attack(shots%3===2);autoAt=time+2.5}}else autoAt=time+2.5;
+ ctx.clearRect(0,0,canvas.width,canvas.height);let list=pick.value==='all'?configs:configs.filter(c=>c.name===pick.value);
+ list.forEach((c,i)=>{let all=list.length>1,x=all?i%6*240+120:720,y=all?Math.floor(i/6)*280+245:710,s=all?138:410;
+ ctx.fillStyle='#dcefdc';ctx.font=all?'15px system-ui':'26px system-ui';ctx.fillText(c.name,all?i%6*240+14:40,all?Math.floor(i/6)*280+24:50);
+ ctx.fillStyle='#9dbcaa';ctx.font=all?'12px system-ui':'18px system-ui';ctx.fillText(c.signature,all?i%6*240+14:40,all?Math.floor(i/6)*280+44:80);
+ ctx.save();ctx.fillStyle='#081d1a88';ctx.beginPath();ctx.ellipse(x,y+2,s*.5,s*.065,0,0,Math.PI*2);ctx.fill();ctx.restore();drawPlant(c,x,y,s,i);
+ });requestAnimationFrame(frame)}requestAnimationFrame(frame);
+</script>
+</html>

@@ -1,0 +1,101 @@
+{
+  "name": "cherry_gatling",
+  "kind": "gatling",
+  "signature": "Scarlet rotor",
+  "tempo": 3.7,
+  "recoil": 1.1,
+  "sway": 1.4,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/cherry_gatling/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.456618
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.218382
+      },
+      "size": {
+        "x": 1.091912,
+        "y": 0.913235
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/cherry_gatling/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.446691,
+        "y": 0.178676
+      },
+      "center": {
+        "x": 0.138971,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.516176,
+        "y": 0.615441
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/cherry_gatling/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.218383
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.238235
+      },
+      "size": {
+        "x": 0.228309,
+        "y": 0.565809
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/cherry_gatling/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.218383
+      },
+      "center": {
+        "x": -0.198529,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.575735,
+        "y": 0.436765
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/cherry_gatling/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.218383
+      },
+      "center": {
+        "x": 0.198529,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.575735,
+        "y": 0.436765
+      }
+    }
+  ],
+  "accent": "PlantRigs/cherry_gatling/accent"
+}

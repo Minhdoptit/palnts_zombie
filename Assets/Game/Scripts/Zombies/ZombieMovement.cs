@@ -57,6 +57,7 @@ public class ZombieMovement : MonoBehaviour
     {
         if (e.Data.Name != AnimEvents.EVENT_MOVE) return;
         if (!canMove) return;
+        GetComponent<ZombieVisualHandler>().OnStep();
 
         float stepDistance = e.Float * baseSpeedMultiplier * speedMultiplier;
         targetPosition = transform.position + Vector3.left * stepDistance;

@@ -1,0 +1,548 @@
+[
+  {
+    "id": 1,
+    "name": "Đậu thường / Pea",
+    "visual": "green pea, small green pulp splat and pea skin chips",
+    "impact": "Đậu bẹt tại điểm chạm, bung dịch xanh và vài mảnh vỏ nhỏ; hạt bắn tản rồi tan. Không nổ lửa."
+  },
+  {
+    "id": 2,
+    "name": "Đậu băng / Frozen pea",
+    "visual": "icy cyan pea, cold blue flash ice chips frost mist",
+    "impact": "Chớp lạnh xanh, mảnh băng nhỏ văng quanh tâm; sương trắng tan sau cùng."
+  },
+  {
+    "id": 3,
+    "name": "Bào tử / Spore",
+    "visual": "purple mushroom puff spore, soft violet powder cloud",
+    "impact": "Bào tử phồng nhẹ rồi tản thành bụi tím mềm, không tạo mảnh cứng hay cầu lửa."
+  },
+  {
+    "id": 4,
+    "name": "Đậu lửa / Fireball",
+    "visual": "orange fire pea, brief flame bloom and ember scatter",
+    "impact": "Đậu lửa bùng thành chớp vàng cam, lưỡi lửa tỏa ngắn; kết thúc bằng tàn lửa."
+  },
+  {
+    "id": 5,
+    "name": "Gai xương rồng / Spike",
+    "visual": "slender cactus spike, hard white contact spark and broken green tip",
+    "impact": "Gai chạm bằng tia lóe trắng nhỏ; đầu gai gãy, vài vụn xanh rơi xuống, không nổ diện rộng."
+  },
+  {
+    "id": 6,
+    "name": "Ngôi sao / Star",
+    "visual": "yellow five pointed star, sharp golden contact flash then star glitter",
+    "impact": "Ngôi sao lóe vàng tại điểm trúng, vỡ thành hạt sáng hình sao rồi tắt."
+  },
+  {
+    "id": 7,
+    "name": "Bắp cải / Cabbage",
+    "visual": "green cabbage, torn broad leaves and pale core pieces",
+    "impact": "Bắp cải dập lõi, các lớp lá xanh bung thành mảnh lớn và vụn lá rơi thấp."
+  },
+  {
+    "id": 8,
+    "name": "Hạt ngô / Kernel",
+    "visual": "gold corn kernel, squash and small yellow kernel fragments",
+    "impact": "Hạt ngô nứt và dẹt, bung vụn vàng nhỏ; không có vụ nổ lửa."
+  },
+  {
+    "id": 9,
+    "name": "Bơ / Butter",
+    "visual": "yellow butter pat, sticky flattened yellow smear and soft drops",
+    "impact": "Bơ ép bẹt thành mảng dính màu vàng, giọt bơ văng ngắn rồi chảy; không vỡ giòn."
+  },
+  {
+    "id": 10,
+    "name": "Dưa hấu / Melon",
+    "visual": "striped green watermelon, big red flesh splash rind arcs black seeds",
+    "impact": "Dưa vỡ thành miếng vỏ cong, thịt đỏ và hạt đen phóng ra; vòng nước ép lan tại tâm."
+  },
+  {
+    "id": 11,
+    "name": "Dưa hấu băng / Frozen melon",
+    "visual": "icy blue watermelon, blue rind shards red flesh snow mist",
+    "impact": "Dưa băng bung vỏ xanh lam, thịt quả và tuyết vụn; màn sương lạnh mỏng tan sau mảnh lớn."
+  },
+  {
+    "id": 12,
+    "name": "Bắp ngô pháo / Corn cob",
+    "visual": "huge corn cob missile, large yellow white explosion corn kernels husk debris",
+    "impact": "Bắp ngô phát nổ bằng chớp trắng vàng lớn, lõi và hạt ngô văng mạnh qua vòng xung bụi."
+  },
+  {
+    "id": 13,
+    "name": "Cầu lửa Zomboss / Dr. Zomboss's fireball",
+    "visual": "huge orange boss fireball, massive orange flame impact dark smoke",
+    "impact": "Cầu lửa boss bùng lửa cam rộng, vành lửa nhọn mở nhanh; khói tối và tàn đỏ theo sau."
+  },
+  {
+    "id": 14,
+    "name": "Cầu băng Zomboss / Dr. Zomboss's iceball",
+    "visual": "huge cyan boss iceball, violent blue ice shatter low cold fog",
+    "impact": "Cầu băng boss vỡ thành tảng băng xanh lớn, chớp lạnh và vòng sương trắng thấp."
+  },
+  {
+    "id": 15,
+    "name": "Bóng rổ zombie / Catapult Zombie's basketball",
+    "visual": "orange basketball, contact squash bounce with dust no explosion",
+    "impact": "Bóng rổ ép dẹt lúc chạm rồi nảy tiếp; vệt bụi và đường đàn hồi thể hiện lực, không vẽ nổ lửa."
+  },
+  {
+    "id": 16,
+    "name": "Boomerang / Boomerang",
+    "visual": "wooden green edged boomerang, white slash contact then return arc intact",
+    "impact": "Boomerang lướt cắt bằng vệt trắng, tiếp tục vòng quay còn nguyên; vài vụn va chạm nhỏ tan phía sau."
+  },
+  {
+    "id": 17,
+    "name": "Bắp cải lớn / Big cabbage",
+    "visual": "giant cabbage, very large green leaf burst pale core debris",
+    "impact": "Bắp cải lớn bung nhiều lớp lá và mảnh lõi to hơn bản thường; quầng bụi xanh rộng rồi lắng."
+  },
+  {
+    "id": 18,
+    "name": "Đậu lớn / Big pea",
+    "visual": "large green pea, enlarged green pulp splash and skin fragments",
+    "impact": "Đậu lớn dập mạnh thành dịch xanh và vỏ đậu dày, hạt bắn xa hơn đậu thường."
+  },
+  {
+    "id": 19,
+    "name": "Dừa / Coconut",
+    "visual": "brown coconut cannonball, bright impact burst thick shell white flesh",
+    "impact": "Dừa nứt mạnh với chớp vàng trắng; mảng vỏ nâu và cơm trắng tách khỏi vòng bụi."
+  },
+  {
+    "id": 20,
+    "name": "Dừa khổng lồ / Giant coconut",
+    "visual": "giant coconut, huge shock ring oversized shell slabs white flesh",
+    "impact": "Dừa khổng lồ bung mảng vỏ lớn, vòng xung rộng; mảnh nặng rơi trước, bụi và cơm dừa theo sau."
+  },
+  {
+    "id": 21,
+    "name": "Đậu khổng lồ / Giant pea",
+    "visual": "giant green pea, powerful green white flash wide pulp shock splash",
+    "impact": "Đậu khổng lồ tạo tâm chớp trắng xanh và vòng dịch đậu lớn, mảnh vỏ bật mạnh rồi rơi."
+  },
+  {
+    "id": 22,
+    "name": "Cầu plasma / Plasma",
+    "visual": "orange glowing plasma orb, white energy bloom orange rings sparks",
+    "impact": "Plasma bung quầng năng lượng trắng cam và vòng sáng; tan thành tia điện nhỏ, không có vỏ quả."
+  },
+  {
+    "id": 23,
+    "name": "Cầu plasma lớn / Big plasma",
+    "visual": "giant orange plasma orb, enormous white hot energy bloom concentric rings",
+    "impact": "Plasma lớn mở nhiều vòng xung đồng tâm quanh lõi trắng, tia cam kéo dài rồi tắt."
+  },
+  {
+    "id": 24,
+    "name": "Củ bowling xanh ngọc / Aquamarine Bowling Bulb",
+    "visual": "aquamarine bowling bulb, impact flash cyan bounce trail bulb remains intact",
+    "impact": "Củ xanh ngọc nén nhẹ tại va chạm, lóe sáng lam rồi nảy theo hướng mới; củ còn nguyên."
+  },
+  {
+    "id": 25,
+    "name": "Củ bowling xanh dương / Blue Bowling Bulb",
+    "visual": "blue bowling bulb, blue impact streak bounce trail bulb remains intact",
+    "impact": "Củ xanh dương chạm bằng vệt lực xanh đậm và hạt sáng; chuyển hướng nảy, không nổ tung."
+  },
+  {
+    "id": 26,
+    "name": "Củ bowling cam / Orange Bowling Bulb",
+    "visual": "orange bowling bulb, strong orange contact flash bounce bulb intact",
+    "impact": "Củ cam tạo chớp va chạm vàng cam mạnh, bật nảy tiếp với vệt cong; giữ nguyên thân củ."
+  },
+  {
+    "id": 27,
+    "name": "Hạt quả / Pit",
+    "visual": "brown avocado pit seed, small hard shell crack pale chips dust",
+    "impact": "Hạt quả nứt vỏ cứng, vài mảnh nâu và bụi nhạt bắn ra; không nổ cháy."
+  },
+  {
+    "id": 28,
+    "name": "Tên lửa chuối / Banana",
+    "visual": "banana rocket, explosive golden flash banana peel strips smoke",
+    "impact": "Tên lửa chuối bùng chớp vàng, vỏ chuối xé thành dải và vòng khói bụi lan rộng."
+  },
+  {
+    "id": 29,
+    "name": "Kim dẫn đường / Needle",
+    "visual": "green homing needle, precise white sparkle snapped needle tip",
+    "impact": "Kim dẫn đường tạo tia chạm trắng sắc; mũi gãy và hạt sáng tắt nhanh, không bùng diện rộng."
+  },
+  {
+    "id": 30,
+    "name": "Ớt cháy / Flaming pepper",
+    "visual": "flaming red pepper, hot orange flare red skin bits embers",
+    "impact": "Ớt cháy phụt lửa đỏ cam khi vỡ, vỏ ớt bật khỏi tâm; tàn lửa tản thấp."
+  },
+  {
+    "id": 31,
+    "name": "Củ cải Thụy Điển / Rutabaga",
+    "visual": "purple white rutabaga, split vegetable flesh purple peel arcs",
+    "impact": "Củ cải tách thịt trắng và vỏ tím thành mảng, bụi thực vật và giọt nhựa bắn ngắn."
+  },
+  {
+    "id": 32,
+    "name": "Hạt nổ / Explosive seed",
+    "visual": "dandelion explosive seed, bright golden burst fine seeds and fluff",
+    "impact": "Hạt nổ bồ công anh bung chớp vàng với hạt và tơ trắng, sau đó thành đám bụi tơi nhẹ."
+  },
+  {
+    "id": 33,
+    "name": "Ngòi chích / Stinger",
+    "visual": "slender yellow orange stinger, narrow piercing flash insectlike tip fragments",
+    "impact": "Ngòi chích tạo tia đâm hẹp, đầu ngòi gãy và vài hạt vàng rơi; tránh vẽ như lựu đạn."
+  },
+  {
+    "id": 34,
+    "name": "Hạt A.K.E.E. / A.K.E.E. seed",
+    "visual": "orange akee seed, bounce contact spark intact seed curved trail",
+    "impact": "Hạt A.K.E.E. chạm lóe vàng rồi nảy tiếp, giữ thân hạt; đường cong cho thấy hướng bật mới."
+  },
+  {
+    "id": 35,
+    "name": "Dâu tây bay / Flying Strawburst",
+    "visual": "giant red strawberry, juicy red splash green calyx chunks seeds",
+    "impact": "Dâu tây bung dịch đỏ và mảng thịt quả, đài xanh văng theo; vòng nước ép lan khỏi tâm."
+  },
+  {
+    "id": 36,
+    "name": "Bào tử Spore-shroom / Spore-shroom's spore",
+    "visual": "glowing purple spore shroom spore, violet contact puff small sprout silhouette",
+    "impact": "Bào tử tím mở thành mây bụi phát sáng; mầm nấm được dùng như dấu hiệu gợi hình, không phải mảnh nổ cứng."
+  },
+  {
+    "id": 37,
+    "name": "Đậu đá nguyên thủy / Pea boulder",
+    "visual": "rough primal stone pea, hard rocky crack grey stone chips brown dust",
+    "impact": "Đậu đá chạm mạnh bằng chớp ngắn, mảnh đá xám bật ra và bụi nâu lắng thấp."
+  },
+  {
+    "id": 38,
+    "name": "Cánh Nightshade / Nightshade's petal",
+    "visual": "small purple nightshade petal blade, violet slash dissipating petals",
+    "impact": "Cánh Nightshade cắt qua bằng vệt tím hẹp, cánh vụn và bụi tối tan nhanh."
+  },
+  {
+    "id": 39,
+    "name": "Cánh Nightshade cường hóa / Powered Nightshade's petal",
+    "visual": "large empowered purple nightshade petal, bright sweeping violet slash",
+    "impact": "Cánh cường hóa tạo vệt chém tím sáng và mảnh cánh lớn hơn, đuôi ánh sáng kéo dài."
+  },
+  {
+    "id": 40,
+    "name": "Trái tim nở / A blooming heart",
+    "visual": "pink heart projectile, rosy contact bloom heart shaped particles",
+    "impact": "Trái tim nở thành quầng hồng, cánh hoa và hạt sáng hình tim tản ra; không có khói cháy đen."
+  },
+  {
+    "id": 41,
+    "name": "Đậu napalm / Napalm pea",
+    "visual": "napalm fire pea, wide orange red fireball burning droplets smoke",
+    "impact": "Đậu napalm bung khối lửa đỏ cam lớn, giọt cháy tản và khói sẫm kéo theo."
+  },
+  {
+    "id": 42,
+    "name": "Nụ Dusk Lobber thường / Dusk Lobber Bud (normal level)",
+    "visual": "small purple dusk lobber bud, small violet petal blast purple dust",
+    "impact": "Nụ Dusk thường nổ ngắn thành cánh tím và bụi tối; tâm sáng nhỏ, vành bung gọn."
+  },
+  {
+    "id": 43,
+    "name": "Nụ Dusk Lobber cấp 3 / Dusk Lobber Bud (level 3)",
+    "visual": "medium purple dusk bud, stronger magenta petal burst wider ring",
+    "impact": "Nụ cấp 3 bung chớp hồng tím rõ hơn, cánh hoa tỏa rộng và vòng bụi tăng kích thước."
+  },
+  {
+    "id": 44,
+    "name": "Nụ Dusk Lobber cấp 7–10 / Dusk Lobber Bud (level 7-10)",
+    "visual": "large purple dusk bud, strong magenta explosion layered petals",
+    "impact": "Nụ cấp cao mở nhiều lớp cánh tím với tâm chớp mạnh; hạt sáng và bụi bay xa hơn."
+  },
+  {
+    "id": 45,
+    "name": "Nụ Dusk Lobber khổng lồ / Giant Dusk Lobber Buds",
+    "visual": "giant purple dusk bud, massive violet petal explosion bright central flash",
+    "impact": "Nụ khổng lồ bung vòng cánh lớn, lõi trắng tím và màn bụi tối; tách lớp mảnh to rồi hạt nhỏ."
+  },
+  {
+    "id": 46,
+    "name": "Đậu điện / Electric Pea",
+    "visual": "cyan electric pea, thin contact lightning continuous orb passing onward",
+    "impact": "Đậu điện lướt qua với hồ quang lam phân nhánh và vệt sáng tiếp diễn; không mặc định phá hủy viên đạn tại mục tiêu đầu."
+  },
+  {
+    "id": 47,
+    "name": "Lõi táo / Apple Core",
+    "visual": "red apple core, impact squash apple flesh chunks brief daze stars",
+    "impact": "Lõi táo dập thành vụn thịt trắng và vỏ đỏ; ngôi sao va chạm nhỏ nhấn lực đập."
+  },
+  {
+    "id": 48,
+    "name": "Siêu táo / Super Apple",
+    "visual": "giant red super apple, heavy apple fragmentation wide pale pulp splash",
+    "impact": "Siêu táo vỡ mảng thịt lớn, vỏ đỏ bật mạnh qua vòng dịch nhạt; bụi và hạt rơi sau."
+  },
+  {
+    "id": 49,
+    "name": "Đậu bóng tối / Shadowy Pea",
+    "visual": "small dark violet shadow pea, black purple contact puff violet sparks",
+    "impact": "Đậu bóng tối tản thành chớp tím và mây tối cô đặc, điểm sáng nhỏ rời tâm rồi tắt."
+  },
+  {
+    "id": 50,
+    "name": "Đậu bóng tối Plant Food chưa cường hóa / Shadowy Pea (Plant Food, unpowered)",
+    "visual": "unpowered plant food shadow pea, dense purple energy impact cloud ring",
+    "impact": "Đậu bóng tối Plant Food chưa cường hóa mở quầng tím đậm, vòng xung mỏng và bụi tối lan quanh."
+  },
+  {
+    "id": 51,
+    "name": "Đậu bóng tối Plant Food cường hóa / Shadowy Pea (Plant Food, powered) (AKA Spirit Bomb)",
+    "visual": "empowered shadow spirit bomb, huge dark purple sphere violet ring implosion",
+    "impact": "Cầu bóng tối cường hóa nén lõi đen rồi bung vòng tím lớn; hạt tối bị hút vào và tia sáng tỏa ra."
+  },
+  {
+    "id": 52,
+    "name": "Đạn vàng / Yellow Bullets",
+    "visual": "yellow bullet, tiny white yellow hit spark small yellow chips",
+    "impact": "Đạn vàng chạm bằng tia lóe vàng trắng rất gọn, vài vụn nhỏ bay thẳng rồi tắt."
+  },
+  {
+    "id": 53,
+    "name": "Đạn đỏ / Red Bullets",
+    "visual": "red bullet, small red white contact flash red fragments",
+    "impact": "Đạn đỏ tạo chớp trắng viền đỏ và vụn đỏ gọn; không tự thêm vụ nổ lớn nếu chưa có cơ chế tương ứng."
+  },
+  {
+    "id": 54,
+    "name": "Luồng lạnh / Cold Blast",
+    "visual": "cold blue blast, expanding pale blue frost fan snow particles",
+    "impact": "Luồng lạnh trải quạt băng xanh nhạt, tuyết mịn và sương trắng; tan mềm thay vì vỡ như quả đặc."
+  },
+  {
+    "id": 55,
+    "name": "Đậu tụ điện",
+    "visual": "cyan capacitor pea three electric rings, third hit chain yellow lightning",
+    "impact": "Chạm lóe xanh; ở nhịp kích hoạt, ba vòng điện co rồi phóng tia vàng sang mục tiêu gần, để lại hồ quang tan nhanh."
+  },
+  {
+    "id": 56,
+    "name": "Mật ong níu chân",
+    "visual": "amber honey blob, sticky golden splash strings and lingering puddle",
+    "impact": "Mật ép thành giọt vàng kéo sợi, rơi tạo vũng hổ phách; không nổ hoặc tạo mảnh giòn."
+  },
+  {
+    "id": 57,
+    "name": "Hạt gai xuyên giáp",
+    "visual": "silver armor piercing thorn seed, hard white slash intact piercing dart",
+    "impact": "Mũi gai xuyên bằng vệt trắng sắc, vụn giáp nhỏ văng ở hai bên; đạn giữ hướng bay đến giới hạn xuyên."
+  },
+  {
+    "id": 58,
+    "name": "Lá hồi quy",
+    "visual": "green crescent leaf boomerang, mint slash and intact return arc",
+    "impact": "Lá chém bằng cung xanh sáng rồi quay về còn nguyên; chỉ vụn lá nhỏ tản nhẹ, không vỡ thân đạn sớm."
+  },
+  {
+    "id": 59,
+    "name": "Quả trọng lực",
+    "visual": "purple gravity berry, inward violet implosion and orbital dust ring",
+    "impact": "Quả trọng lực co lõi tím, hút hạt bụi về tâm rồi mở vòng quỹ đạo thấp; mảnh chuyển hướng vào trong."
+  },
+  {
+    "id": 60,
+    "name": "Hạt lăng kính",
+    "visual": "pink crystal seed, sharp prism fracture three forward shards",
+    "impact": "Tinh thể lóe trắng hồng, tách đúng ba mảnh chính về phía trước; vụn sáng nhỏ tan, không chia tiếp vô hạn."
+  },
+  {
+    "id": 61,
+    "name": "Bong bóng thủy áp",
+    "visual": "blue bubble with white seed, watery pop radial droplets blue splash",
+    "impact": "Bong bóng căng rồi bục thành giọt nước xanh và hạt trắng; vòng nước mỏng tắt nhanh, không nổ lửa."
+  },
+  {
+    "id": 62,
+    "name": "Sồi dung nham",
+    "visual": "cracked magma acorn, lava explosion dark shell chunks ember puddle",
+    "impact": "Vỏ sồi bật mạnh, dung nham cam và mảnh tối phóng ra; đốm nóng cùng tàn lửa lưu ở điểm chạm."
+  },
+  {
+    "id": 63,
+    "name": "Bồ công anh lốc",
+    "visual": "white dandelion puff, spiral wind impact feather seeds pushed outward",
+    "impact": "Tơ trắng bị cuốn thành vòng gió, hạt bay theo đường xoắn; hiệu ứng nhấn lực đẩy thay vì mảnh nổ cứng."
+  },
+  {
+    "id": 64,
+    "name": "Nang bào tử ký sinh",
+    "visual": "green spore capsule, attached glowing pod delayed green powder burst",
+    "impact": "Nang bám trước rồi mới bung mây bào tử xanh, vỏ nang mở và bụi phát sáng tản; phân biệt rõ pha chờ và pha nổ."
+  },
+  {
+    "id": 65,
+    "name": "Hạt nhật quang",
+    "visual": "gold sunflower seed, sunburst mark fine golden rays",
+    "impact": "Hạt tạo hoa sáng vàng nhỏ và dấu mặt trời tại mục tiêu; tia vàng tắt dần, không vẽ nổ gây hại diện rộng."
+  },
+  {
+    "id": 66,
+    "name": "Đậu nhật thực",
+    "visual": "black violet eclipse pea gold crescent, triggered violet ring gold fragments",
+    "impact": "Khi gặp dấu sáng, lõi tối nén rồi bung vòng tím viền vàng; nếu không kích combo chỉ là chớp tím nhỏ."
+  },
+  {
+    "id": 67,
+    "name": "Hạt từ cực",
+    "visual": "red blue magnet seed, metal armor chips drawn toward magnetic pulse",
+    "impact": "Hạt bám giáp rồi phát vòng từ đỏ lam, vụn kim loại bị kéo về tâm; không dùng khói lửa."
+  },
+  {
+    "id": 68,
+    "name": "Giọt cam ăn mòn",
+    "visual": "orange corrosive citrus drop, sizzling green orange liquid armor etching",
+    "impact": "Giọt cam bẹt thành chất lỏng sủi xanh vàng trên giáp; bọt nhỏ và vệt ăn mòn thay cho mảnh nổ."
+  },
+  {
+    "id": 69,
+    "name": "Hạch khoan",
+    "visual": "walnut drill projectile, grinding sparks shell debris repeated contact",
+    "impact": "Mũi khoan tì vào mục tiêu với tia ma sát và vụn vỏ theo nhịp; khi kết thúc mới rơi các mảnh nhỏ."
+  },
+  {
+    "id": 70,
+    "name": "Dừa giáp bật",
+    "visual": "armored coconut, shell crack white flesh debris then smaller intact bounce",
+    "impact": "Dừa nứt vỏ một phần với cơm trắng và bụi bắn ra, phần lõi còn lại bật nảy cho lượt thứ hai."
+  },
+  {
+    "id": 71,
+    "name": "Quạt gai xương rồng",
+    "visual": "fan of five cactus needles, several tiny sharp white impact stars",
+    "impact": "Các kim tạo nhiều điểm chạm trắng sắc rải hẹp, đầu kim gãy nhỏ; không gom thành một quả nổ tròn."
+  },
+  {
+    "id": 72,
+    "name": "Sao sương vỡ",
+    "visual": "blue frost star, three cold marks then ice shatter frost lock ring",
+    "impact": "Mỗi chạm thêm dấu lạnh; đủ ba dấu mới bung sao băng và vòng khóa lạnh, mảnh băng sắc tan trong sương."
+  },
+  {
+    "id": 73,
+    "name": "Lựu hẹn giờ",
+    "visual": "red pomegranate grenade, delayed huge red juice seed explosion",
+    "impact": "Quả nằm chờ rồi chớp trắng đỏ, vỏ lựu vỡ thành mảng và hạt đỏ phóng mạnh; sóng dịch lan khỏi tâm."
+  },
+  {
+    "id": 74,
+    "name": "Nho chuyền cụm",
+    "visual": "purple grape, purple bounce splash tiny droplets intact smaller grape",
+    "impact": "Nho bật bằng vệt dịch tím gọn và vòng lực, hạt chính tiếp tục nảy giữa các mục tiêu; không vỡ hết ngay lần đầu."
+  },
+  {
+    "id": 75,
+    "name": "Bắp bung hạt",
+    "visual": "popcorn kernel, attached gold seed second hit white popcorn pop",
+    "impact": "Hạt vàng gắn trước, phát sau làm bung bắp trắng; vụn ngô và sóng bụp nhỏ tỏa ngắn."
+  },
+  {
+    "id": 76,
+    "name": "Phi tiêu tre xoắn",
+    "visual": "green corkscrew bamboo dart, piercing spiral green slash bamboo chips",
+    "impact": "Mũi tre chạm bằng xoắn sáng xanh và mảnh tre mỏng; vệt dài tăng theo quãng bay để gợi lực tích lũy."
+  },
+  {
+    "id": 77,
+    "name": "Hạt cộng hưởng",
+    "visual": "bronze sound seed blue sound rings, third resonance concentric pulse",
+    "impact": "Va chạm phát vòng âm xanh; đủ dấu cộng hưởng thì các vòng đồng tâm chồng sáng rồi giãn ra, không dùng mảnh quả."
+  },
+  {
+    "id": 78,
+    "name": "Hạt đồng hồ",
+    "visual": "bronze clock seed blue face, soft blue temporal ripple clock motes",
+    "impact": "Hạt mở trường nhịp chậm thành vòng xanh mềm, vệt kim đồng hồ và bụi đồng trôi chậm; không nổ cháy."
+  },
+  {
+    "id": 79,
+    "name": "Hạt dây leo trói",
+    "visual": "green vine seed tendril, shell opens sprouting binding root coils",
+    "impact": "Vỏ hạt hé mở tại chạm, tua xanh bật ra quấn chân; mảnh vỏ rơi nhẹ dưới vòng lá."
+  },
+  {
+    "id": 80,
+    "name": "Mũi rễ xuyên đất",
+    "visual": "brown burrowing root spear, upward dirt burst root tip splinters",
+    "impact": "Rễ trồi lên tạo cột đất ngắn, mảnh đất và đầu rễ bật lên rồi rơi xuống; lực đi từ dưới lên."
+  },
+  {
+    "id": 81,
+    "name": "Đĩa cánh hồng",
+    "visual": "ruby rose petal disc, red slicing flash torn petal scatter",
+    "impact": "Đĩa cánh hồng cắt thành vệt đỏ sáng, cánh rách tản chéo và bụi hồng tan sau đường chém."
+  },
+  {
+    "id": 82,
+    "name": "Chuối vòng cung",
+    "visual": "yellow banana boomerang, yellow contact slash intact curved return",
+    "impact": "Chuối chạm bằng cung vàng và vụn vỏ rất nhỏ, vẫn giữ hình để lượn sang hàng rồi quay lại."
+  },
+  {
+    "id": 83,
+    "name": "Đèn bí ma trơi",
+    "visual": "orange pumpkin spirit orb, purple orange pulse shell scraps spectral wisps",
+    "impact": "Đèn bí phát xung cam tím, vụn vỏ và khói ma trơi cuộn sang bên; vệt ngang gợi việc đổi hàng."
+  },
+  {
+    "id": 84,
+    "name": "Giọt mực che mắt",
+    "visual": "purple ink drop, opaque sticky ink splat dark droplets",
+    "impact": "Mực bẹt thành mảng tím đậm trên vùng va chạm, giọt văng ngắn và vệt chảy; không tạo cầu lửa hoặc mảnh sắc."
+  },
+  {
+    "id": 85,
+    "name": "Chùm muối kết tinh",
+    "visual": "white salt crystal cluster, angular white shards brittle surface coating",
+    "impact": "Muối rạn thành mảnh góc cạnh trắng lam, bột trắng bám mục tiêu và bụi mịn lắng; biểu thị lớp giòn chờ đòn sau."
+  },
+  {
+    "id": 86,
+    "name": "Viên bạc hà đảo nhịp",
+    "visual": "striped peppermint bead, alternating sharp white flash and mint cold puff",
+    "impact": "Phát lẻ vỡ bằng chớp trắng đỏ sắc; phát chẵn tan thành quầng bạc hà xanh mát, khác nhau rõ về màu và nhịp."
+  },
+  {
+    "id": 87,
+    "name": "Hạt phong lượn",
+    "visual": "winged maple seed glider, angled leaf impact wing splinters",
+    "impact": "Hạt phong lượn chéo rồi va bằng vệt lá đỏ, cánh mỏng gãy và hạt nâu rơi theo quỹ đạo ngắn."
+  },
+  {
+    "id": 88,
+    "name": "Nang nhựa xanh",
+    "visual": "blue resin capsule, elastic blue splash stretching tether snapping later",
+    "impact": "Nhựa vỡ mềm thành giọt lam rồi kéo dây dính; dây căng sau bước đi mới đứt, tạo tia bật nhỏ thay vì nổ ngay."
+  },
+  {
+    "id": 89,
+    "name": "Hạt đom đóm",
+    "visual": "firefly gold seed, yellow green light motes bright target marker",
+    "impact": "Hạt lóe vàng xanh, ba đốm sáng bay quanh dấu soi; không cần vỏ nổ lớn vì vai trò chính là đánh dấu mục tiêu."
+  },
+  {
+    "id": 90,
+    "name": "Hạt cà phê tăng áp",
+    "visual": "fast brown coffee bean, compressed white gold impact coffee flakes",
+    "impact": "Cà phê va với chớp vàng trắng hẹp, vỏ nâu tách và vụn cà phê văng theo hướng bay nhanh."
+  },
+  {
+    "id": 91,
+    "name": "Thiên thạch thanh long",
+    "visual": "purple dragonfruit meteor lime scales, magenta central blast two side chunks",
+    "impact": "Thiên thạch nổ tâm tím hồng, vảy xanh bật ra; hai mảnh chính rơi sang hai ô kề, hạt nhỏ tắt sau cùng."
+  }
+]

@@ -8,6 +8,8 @@ public static class RuntimeVisualLibrary
 
     public static Sprite GetPlantSprite(PlantType plantType)
     {
+        var wordSprite = WordShooterVisuals.Plant(plantType);
+        if (wordSprite != null) return wordSprite;
         string resourceName = plantType switch
         {
             PlantType.Peashooter => "FusionSprites/peashooter",
@@ -70,6 +72,23 @@ public static class RuntimeVisualLibrary
         if (projectileFallbackCache.TryGetValue(projectileKey, out var cached) && cached != null)
             return cached;
 
+        string resourcePath = projectileKey switch
+        {
+            PoolKey.CherryPeashooterProjectile => "Projectiles/cherry_bullet",
+            PoolKey.CherryPeaProjectile => "Projectiles/cherry_repeater_bullet",
+            PoolKey.CherryGatlingProjectile => "Projectiles/cherry_gatling_bullet",
+            _ => null
+        };
+        if (resourcePath != null)
+        {
+            var customSprite = Resources.Load<Sprite>(resourcePath);
+            if (customSprite != null)
+            {
+                projectileFallbackCache[projectileKey] = customSprite;
+                return customSprite;
+            }
+        }
+
         Color coreColor;
         Color rimColor;
         Color highlightColor;
@@ -78,6 +97,8 @@ public static class RuntimeVisualLibrary
         switch (projectileKey)
         {
             case PoolKey.CherryPeaProjectile:
+            case PoolKey.CherryPeashooterProjectile:
+            case PoolKey.CherryGatlingProjectile:
                 coreColor = new Color(0.92f, 0.12f, 0.16f, 1f);
                 rimColor = new Color(0.45f, 0.02f, 0.05f, 1f);
                 highlightColor = new Color(1f, 0.72f, 0.45f, 1f);

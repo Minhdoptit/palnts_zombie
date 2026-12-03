@@ -16,7 +16,8 @@ public class CherryPeaProjectile : PeaProjectile
     protected override void OnHitZombie(ZombieBase directTarget)
     {
         base.OnHitZombie(directTarget);
-        SpawnMiniExplosion(transform.position, spawnCell != null ? spawnCell.Row : 0);
+        if (!HasWordVisual && ProjectileKey != PoolKey.CherryPeashooterProjectile)
+            SpawnMiniExplosion(transform.position, spawnCell != null ? spawnCell.Row : 0);
 
         if (data == null || data.aoeDamage <= 0 || spawnCell == null) return;
 
@@ -39,6 +40,22 @@ public class CherryPeaProjectile : PeaProjectile
 
             zombie.TakeDamage(data.aoeDamage, data.damageSource);
         }
+    }
+
+    protected override void OnImpact()
+    {
+        if (HasWordVisual)
+        {
+            base.OnImpact();
+            return;
+        }
+        if (ProjectileKey == PoolKey.CherryPeashooterProjectile && spawnCell != null)
+        {
+            CharacterEffects.PlayMelonBurst(transform.position,
+                SortingOrderUtility.GetSortingOrder(LayerType.TopPlantEffect, spawnCell.Row));
+            return;
+        }
+        base.OnImpact();
     }
 
     private static void SpawnMiniExplosion(Vector3 position, int row)

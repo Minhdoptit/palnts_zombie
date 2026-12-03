@@ -1,0 +1,430 @@
+{
+  "scene": "Assets/Game/Scenes/Scene_Game.unity",
+  "original_count": 58,
+  "entries": [
+    {
+      "source": "Assets/Game/Art/Backgrounds/DelayLoad_Background_FrontLawn_1536_00.png",
+      "image": "images/Assets/Game/Art/Backgrounds/DelayLoad_Background_FrontLawn_1536_00.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/Other/shadow.png",
+      "image": "images/Assets/Game/Art/Other/shadow.png",
+      "groups": [
+        "Nhân vật cây — tài nguyên prefab/Spine",
+        "Nhân vật zombie — tài nguyên prefab/Spine",
+        "Đạn",
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/DangerRoom_1536_00.png",
+      "image": "images/Assets/Game/Art/UI/DangerRoom_1536_00.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/UI_AlwaysLoaded_1536_01.png",
+      "image": "images/Assets/Game/Art/UI/UI_AlwaysLoaded_1536_01.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/UI_AlwaysLoaded_Uncompressed_1536_00 1.png",
+      "image": "images/Assets/Game/Art/UI/UI_AlwaysLoaded_Uncompressed_1536_00 1.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/UI_AlwaysLoaded_Uncompressed_1536_00.png",
+      "image": "images/Assets/Game/Art/UI/UI_AlwaysLoaded_Uncompressed_1536_00.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/UI_DisplayCoinFinal.png",
+      "image": "images/Assets/Game/Art/UI/UI_DisplayCoinFinal.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/UI_GameOver_1536_00.png",
+      "image": "images/Assets/Game/Art/UI/UI_GameOver_1536_00.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/UI_PauseMenu_1536_00.png",
+      "image": "images/Assets/Game/Art/UI/UI_PauseMenu_1536_00.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/UI_PausePanel.png",
+      "image": "images/Assets/Game/Art/UI/UI_PausePanel.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/UI_SeedPackets_1536_00.png",
+      "image": "images/Assets/Game/Art/UI/UI_SeedPackets_1536_00.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Art/UI/UI_Win_1536.png",
+      "image": "images/Assets/Game/Art/UI/UI_Win_1536.png",
+      "groups": [
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/boo_shroom.png",
+      "image": "images/Assets/Resources/FusionSprites/boo_shroom.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/cabbage_pult.png",
+      "image": "images/Assets/Resources/FusionSprites/cabbage_pult.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/cherry_bomb.png",
+      "image": "images/Assets/Resources/FusionSprites/cherry_bomb.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/cherry_gatling.png",
+      "image": "images/Assets/Resources/FusionSprites/cherry_gatling.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/cherry_peashooter.png",
+      "image": "images/Assets/Resources/FusionSprites/cherry_peashooter.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/cherry_peashooter_parts.png",
+      "image": "images/Assets/Resources/FusionSprites/cherry_peashooter_parts.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/cherry_repeater.png",
+      "image": "images/Assets/Resources/FusionSprites/cherry_repeater.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/cherry_sunflower.png",
+      "image": "images/Assets/Resources/FusionSprites/cherry_sunflower.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/exonut.png",
+      "image": "images/Assets/Resources/FusionSprites/exonut.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/fire_gatling.png",
+      "image": "images/Assets/Resources/FusionSprites/fire_gatling.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/fireshooter.png",
+      "image": "images/Assets/Resources/FusionSprites/fireshooter.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/frostfire_pea.png",
+      "image": "images/Assets/Resources/FusionSprites/frostfire_pea.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/garlic.png",
+      "image": "images/Assets/Resources/FusionSprites/garlic.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/goo_peashooter.png",
+      "image": "images/Assets/Resources/FusionSprites/goo_peashooter.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/ice_gatling.png",
+      "image": "images/Assets/Resources/FusionSprites/ice_gatling.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/iceberg.png",
+      "image": "images/Assets/Resources/FusionSprites/iceberg.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/icestorm.png",
+      "image": "images/Assets/Resources/FusionSprites/icestorm.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/jalapeno.png",
+      "image": "images/Assets/Resources/FusionSprites/jalapeno.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/kernel_pult.png",
+      "image": "images/Assets/Resources/FusionSprites/kernel_pult.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/melon_pult.png",
+      "image": "images/Assets/Resources/FusionSprites/melon_pult.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/pea_vine.png",
+      "image": "images/Assets/Resources/FusionSprites/pea_vine.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/peashooter.png",
+      "image": "images/Assets/Resources/FusionSprites/peashooter.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/pepperpult.png",
+      "image": "images/Assets/Resources/FusionSprites/pepperpult.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/potato_mine.png",
+      "image": "images/Assets/Resources/FusionSprites/potato_mine.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/pumpkin.png",
+      "image": "images/Assets/Resources/FusionSprites/pumpkin.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/repeater.png",
+      "image": "images/Assets/Resources/FusionSprites/repeater.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/snowpea.png",
+      "image": "images/Assets/Resources/FusionSprites/snowpea.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/spikeweed.png",
+      "image": "images/Assets/Resources/FusionSprites/spikeweed.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/splitpea.png",
+      "image": "images/Assets/Resources/FusionSprites/splitpea.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/sunflower.png",
+      "image": "images/Assets/Resources/FusionSprites/sunflower.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/tallnut.png",
+      "image": "images/Assets/Resources/FusionSprites/tallnut.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/twinflower.png",
+      "image": "images/Assets/Resources/FusionSprites/twinflower.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/wallnut.png",
+      "image": "images/Assets/Resources/FusionSprites/wallnut.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/FusionSprites/wintermelon.png",
+      "image": "images/Assets/Resources/FusionSprites/wintermelon.png",
+      "groups": [
+        "Nhân vật cây — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/Projectiles/cherry_bullet.png",
+      "image": "images/Assets/Resources/Projectiles/cherry_bullet.png",
+      "groups": [
+        "Đạn — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/Projectiles/melon_particles.png",
+      "image": "images/Assets/Resources/Projectiles/melon_particles.png",
+      "groups": [
+        "Hiệu ứng đạn: mảnh dưa"
+      ]
+    },
+    {
+      "source": "Assets/Resources/ZombiePreviews/0000_NormalZombie.png",
+      "image": "images/Assets/Resources/ZombiePreviews/0000_NormalZombie.png",
+      "groups": [
+        "Nhân vật zombie — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/ZombiePreviews/0002_ConeZombie.png",
+      "image": "images/Assets/Resources/ZombiePreviews/0002_ConeZombie.png",
+      "groups": [
+        "Nhân vật zombie — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/ZombiePreviews/0004_BucketZombie.png",
+      "image": "images/Assets/Resources/ZombiePreviews/0004_BucketZombie.png",
+      "groups": [
+        "Nhân vật zombie — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/ZombiePreviews/0035_Gargantuar.png",
+      "image": "images/Assets/Resources/ZombiePreviews/0035_Gargantuar.png",
+      "groups": [
+        "Nhân vật zombie — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/ZombiePreviews/0037_ImpZombie.png",
+      "image": "images/Assets/Resources/ZombiePreviews/0037_ImpZombie.png",
+      "groups": [
+        "Nhân vật zombie — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/Resources/ZombiePreviews/0087_IronConeZombie.png",
+      "image": "images/Assets/Resources/ZombiePreviews/0087_IronConeZombie.png",
+      "groups": [
+        "Nhân vật zombie — ảnh Resources"
+      ]
+    },
+    {
+      "source": "Assets/SpineAssets/Effects/c5_stormfreeze_export/c5_stormfreeze_atlas.png",
+      "image": "images/Assets/SpineAssets/Effects/c5_stormfreeze_export/c5_stormfreeze_atlas.png",
+      "groups": [
+        "Hiệu ứng nhân vật cây",
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/SpineAssets/Entities/g1_sun_export/g1_sun_atlas.png",
+      "image": "images/Assets/SpineAssets/Entities/g1_sun_export/g1_sun_atlas.png",
+      "groups": [
+        "Vật phẩm mặt trời",
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/SpineAssets/Plants/a1_peashooter_export/a1_peashooter_atlas.png",
+      "image": "images/Assets/SpineAssets/Plants/a1_peashooter_export/a1_peashooter_atlas.png",
+      "groups": [
+        "Nhân vật cây — tài nguyên prefab/Spine",
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/SpineAssets/Zombies/b1_basiczombie_export/b1_basiczombie_atlas.png",
+      "image": "images/Assets/SpineAssets/Zombies/b1_basiczombie_export/b1_basiczombie_atlas.png",
+      "groups": [
+        "Nhân vật zombie — tài nguyên prefab/Spine",
+        "Ảnh khác trong scene: nền, UI, vật phẩm và tài nguyên liên quan"
+      ]
+    },
+    {
+      "source": "Assets/Game/Scripts/VFX/CharacterEffects.cs: MakeDiamond",
+      "image": "images/runtime/diamond.png",
+      "groups": [
+        "Hiệu ứng tạo bằng code — texture xuất lại"
+      ]
+    }
+  ],
+  "missing_resources": [
+    "Projectiles/cherry_gatling_bullet",
+    "Projectiles/cherry_repeater_bullet"
+  ]
+}

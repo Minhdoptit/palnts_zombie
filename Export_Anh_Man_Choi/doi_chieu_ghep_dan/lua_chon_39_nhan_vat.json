@@ -1,0 +1,356 @@
+{
+  "boo_shroom": {
+    "ids": [
+      3
+    ],
+    "role": "Bắn bào tử",
+    "why": "Mũ nấm tím, thân nhạt và miệng phun nhỏ hợp đám bào tử tím mềm; tránh dùng mảnh kim loại hay lửa che mất vẻ nấm.",
+    "mode": "Phun từng cụm ngắn, tâm va chạm nhỏ; bụi tím tan nhẹ quanh mục tiêu.",
+    "palette": "Tím nho – tím nhạt – trắng kem"
+  },
+  "cabbage_pult": {
+    "ids": [
+      7
+    ],
+    "role": "Đạn ném cầu vồng",
+    "why": "Quả bắp cải nằm sẵn trong giỏ phóng; đạn lá xanh và lõi trắng nối tiếp trực tiếp ngoại hình nhân vật.",
+    "mode": "Ném bắp cải theo cung; lúc chạm bung lớp lá lớn, sau đó mới đến vụn nhỏ.",
+    "palette": "Xanh lá non – xanh đậm – trắng ngà"
+  },
+  "cherry_bomb": {
+    "ids": [
+      73
+    ],
+    "role": "Nổ tại chỗ",
+    "why": "Cặp quả đỏ, lá xanh và gương mặt dữ hợp mẫu quả đỏ nổ bung hạt. Mẫu lựu được chọn làm tham chiếu hiệu ứng trái cây cho cherry.",
+    "mode": "Kích nổ ngay tại vị trí cây; dùng dịch đỏ và mảnh vỏ quả, không biến cây thành một khẩu súng. Khi dựng asset, thay họa tiết lựu bằng cherry.",
+    "palette": "Đỏ cherry – xanh lá – chớp trắng hồng"
+  },
+  "cherry_gatling": {
+    "ids": [
+      53
+    ],
+    "role": "Bắn liên thanh",
+    "why": "Mũ lính tối, cụm nhiều nòng và thân xanh đỏ hợp viên đạn đỏ nhỏ, gọn. Chớp va chạm đỏ trắng dễ đọc khi nhiều viên cùng xuất hiện.",
+    "mode": "Bắn loạt viên nhỏ; chớp va chạm ngắn, hạn chế khói và kích thước nổ để không che mục tiêu.",
+    "palette": "Đỏ sẫm – trắng – xanh lá – xám nòng"
+  },
+  "cherry_peashooter": {
+    "ids": [
+      35
+    ],
+    "role": "Bắn quả đỏ mềm",
+    "why": "Đầu cây có gradient vàng xanh chuyển đỏ và chùm lá lớn; chất liệu quả mọng đỏ hợp hơn viên kim loại. Chọn mẫu dâu làm tham chiếu nước quả và mảnh thịt mềm.",
+    "mode": "Bắn một viên quả đỏ tròn; mượn cách vỡ mềm của mẫu 35. Asset cuối cần bỏ hình dáng dâu/đài dâu, chuyển thành quả cherry theo nhân vật.",
+    "palette": "Đỏ quả chín – vàng xanh – trắng hồng"
+  },
+  "cherry_repeater": {
+    "ids": [
+      73
+    ],
+    "role": "Bắn đôi đạn quả nổ",
+    "why": "Đầu cherry đỏ đậm, miệng nòng đỏ và quả thứ hai phía sau hợp đạn quả đỏ có lõi sáng; hiệu ứng mạnh hơn cherry_peashooter nhưng cùng họ trái cây.",
+    "mode": "Bắn hai viên đỏ nhỏ liên tiếp; mỗi viên bung hạt và dịch ngắn. Mẫu 73 là tham chiếu nổ; asset cuối dùng vỏ/hạt cherry, không giữ vỏ lựu.",
+    "palette": "Đỏ cherry – trắng hồng – xanh lá"
+  },
+  "cherry_sunflower": {
+    "ids": [
+      65,
+      73
+    ],
+    "role": "Hỗ trợ nắng và nổ cherry",
+    "why": "Hai mặt hoa vàng nâu nằm dưới lá/cuống cherry nên cần hai ngôn ngữ: tia nắng vàng cho hỗ trợ và quả đỏ cho pha bùng nổ.",
+    "mode": "Hạt nhật quang là hiệu ứng hỗ trợ chính; mẫu 73 chỉ dùng cho pha cherry kích hoạt hoặc kết thúc. Không biến toàn bộ nhịp tạo nắng thành đạn gây nổ.",
+    "palette": "Vàng nắng – nâu hoa – đỏ cherry"
+  },
+  "exonut": {
+    "ids": [
+      73
+    ],
+    "role": "Phản kích nổ quả",
+    "why": "Thân hạt đỏ nâu lớn, lá cherry trên đỉnh và vai trò chắn đòn hợp một pha nổ quả đỏ dày, nặng hơn cherry shooter.",
+    "mode": "Đề xuất phản kích khi vỏ chịu đủ lực; nổ từ thân cây, dùng mảnh vỏ đỏ nâu lớn. Không cần bắn liên tục; đổi họa tiết lựu thành vỏ Exonut khi dựng asset.",
+    "palette": "Đỏ nâu – xanh lá – trắng vàng"
+  },
+  "fire_gatling": {
+    "ids": [
+      41
+    ],
+    "role": "Liên thanh hệ lửa",
+    "why": "Mũ và mặt cam, nòng đỏ sẫm hợp lõi napalm đỏ cam và tàn lửa; mẫu này phân biệt được với đậu lửa đơn của Fireshooter.",
+    "mode": "Bắn loạt viên napalm nhỏ; giảm kích thước khói và vòng lửa mỗi viên, chỉ nhấn rõ phát cuối loạt.",
+    "palette": "Cam cháy – đỏ – vàng trắng – khói nâu"
+  },
+  "fireshooter": {
+    "ids": [
+      4
+    ],
+    "role": "Đậu lửa đơn",
+    "why": "Đầu cam sáng, miệng nòng cam nâu và đuôi nhỏ tạo một khối lửa tròn rõ ràng; đậu lửa giữ đúng silhouette họ pea.",
+    "mode": "Bắn đậu lửa đơn, nổ thành lưỡi lửa ngắn và tàn cam; không cần lớp khói đen dày.",
+    "palette": "Cam – vàng – đỏ nâu"
+  },
+  "frostfire_pea": {
+    "ids": [
+      4,
+      2
+    ],
+    "role": "Luân phiên lửa và băng",
+    "why": "Cơ thể chia đôi cam và xanh lam nên ghép hai đạn pea cùng hình tròn, khác nguyên tố; tránh một viên màu tím pha trộn làm mất đặc điểm hai nửa.",
+    "mode": "Luân phiên đậu lửa 04 và đậu băng 02. Giữ hai hiệu ứng độc lập: lửa bùng/tàn cam và băng vỡ/sương lam, không tô chung thành một vụ nổ.",
+    "palette": "Cam lửa – xanh băng – trắng sáng"
+  },
+  "garlic": {
+    "ids": [
+      63
+    ],
+    "role": "Phụt khí đẩy/đổi hướng",
+    "why": "Củ tỏi trắng kem, cuống rủ và biểu cảm ngộ nghĩnh hợp luồng khí trắng nhạt. Vòng gió của mẫu 63 diễn tả mùi xộc tốt hơn cầu lửa.",
+    "mode": "Dùng mẫu 63 làm hiệu ứng phụt khí tại chỗ khi bị cắn hoặc phản kích; asset cuối bỏ tơ/hạt bồ công anh, thay bằng vệt khí cong. Đây không phải cây bắn bom.",
+    "palette": "Trắng kem – xanh xám rất nhạt – nâu đất"
+  },
+  "goo_peashooter": {
+    "ids": [
+      84
+    ],
+    "role": "Đạn dịch tím/độc",
+    "why": "Thân tím hồng óng, mắt xoáy và nòng hồng hợp chất lỏng tím có độ dính. Giọt mực cho cảm giác goo rõ hơn tinh thể cứng.",
+    "mode": "Bắn giọt tím hồng, chạm thì bẹt thành mảng dính và giọt văng ngắn. Chỉ mượn hình/chất liệu mẫu 84; không tự đổi hiệu ứng độc của cây thành cơ chế che mắt.",
+    "palette": "Tím hồng – tím đậm – chớp trắng"
+  },
+  "ice_gatling": {
+    "ids": [
+      72
+    ],
+    "role": "Liên thanh băng",
+    "why": "Mũ lam và cụm nòng băng cần mảnh băng sắc, lóe trắng rõ. Sao sương tạo biến thể nhìn mạnh hơn Snowpea mà vẫn cùng bảng màu.",
+    "mode": "Bắn các tinh thể nhỏ theo loạt, giữ đường bay gọn; vòng khóa băng chỉ xuất hiện ở nhịp kích hoạt, không phủ cả màn sau từng viên.",
+    "palette": "Lam băng – xanh ngọc – trắng"
+  },
+  "iceberg": {
+    "ids": [
+      72
+    ],
+    "role": "Bùng lạnh tại chỗ",
+    "why": "Khối cây lam có nhiều gai tinh thể trùng chất liệu với sao sương vỡ; dùng mảnh sắc và sương, không dùng viên quả mềm.",
+    "mode": "Kích hoạt tỏa lạnh quanh thân hoặc phản kích gần; mảnh băng nhỏ đi thấp, vòng lạnh ngắn để giữ cảm giác cây băng gọn.",
+    "palette": "Lam đậm – xanh ngọc – trắng lạnh"
+  },
+  "icestorm": {
+    "ids": [
+      14
+    ],
+    "role": "Bùng băng diện rộng",
+    "why": "Vương miện tinh thể rộng và thân xanh phát sáng cần khối băng cùng lực bung lớn hơn Iceberg. Cầu băng lớn cho nhiều lớp mảnh và sương.",
+    "mode": "Dùng mẫu 14 làm đỉnh cơn băng tại chỗ: chớp trắng, tảng băng lớn rồi sương thấp. Đây là tham chiếu mỹ thuật, không gán vai trò boss cho cây.",
+    "palette": "Lam băng – xanh lơ – trắng"
+  },
+  "jalapeno": {
+    "ids": [
+      30
+    ],
+    "role": "Bùng lửa theo hàng",
+    "why": "Thân quả ớt đỏ, cuống xanh và biểu cảm nóng khớp trực tiếp với quả ớt đang cháy.",
+    "mode": "Kích hoạt lửa dọc hàng; kéo giãn vệt lửa theo mặt đất và dùng mảnh vỏ ớt/tàn lửa, không biến kỹ năng tức thời thành viên bắn chậm.",
+    "palette": "Đỏ ớt – cam – vàng trắng – xanh cuống"
+  },
+  "kernel_pult": {
+    "ids": [
+      8,
+      9
+    ],
+    "role": "Ngô thường và bơ đặc biệt",
+    "why": "Giỏ giữ hạt ngô vàng, thân bắp vàng và lá xanh khớp cả hạt ngô lẫn bơ. Cần giữ hai chất liệu va chạm khác nhau.",
+    "mode": "Ném hạt ngô thường: nứt/vụn vàng. Pha bơ: mảng dính vàng bẹt, không vỡ giòn. Giữ hai kiểu rõ để nhận biết hiệu ứng khống chế.",
+    "palette": "Vàng ngô – vàng bơ – xanh lá"
+  },
+  "melon_pult": {
+    "ids": [
+      10
+    ],
+    "role": "Ném dưa gây vỡ mạnh",
+    "why": "Quả dưa sọc xanh nằm trên giỏ và đầu dưa xanh cùng vật liệu; vỏ cong, thịt đỏ, hạt đen là bộ hiệu ứng đúng nhất.",
+    "mode": "Ném quả theo cung; tạo một tâm dịch đỏ, mảnh vỏ lớn đi trước rồi đến hạt/giọt nhỏ.",
+    "palette": "Xanh dưa – đỏ thịt – đen hạt"
+  },
+  "pea_vine": {
+    "ids": [
+      79
+    ],
+    "role": "Hỗ trợ bằng đạn dây leo",
+    "why": "Thân dạng vòng dây xanh với gai nhỏ hợp hạt có tua hơn quả kim loại. Tua xanh giúp phân biệt với Peashooter đứng riêng.",
+    "mode": "Đề xuất biến thể bắn hạt dây leo: hạt mở, tua bật ra trói ngắn. Đây là cơ chế hỗ trợ mới; không mặc định đã có trong game hiện tại.",
+    "palette": "Xanh lá non – xanh đậm – trắng ngà"
+  },
+  "peashooter": {
+    "ids": [
+      1
+    ],
+    "role": "Đậu xanh chuẩn",
+    "why": "Đầu xanh tròn, nòng xanh đậm và thân lá mềm khớp viên đậu thường xanh bóng; hiệu ứng dịch/vỏ nhỏ giữ vẻ đơn giản dễ đọc.",
+    "mode": "Bắn từng viên xanh, chạm tạo splat nhỏ; không thêm lửa, băng hoặc khói nổ lớn.",
+    "palette": "Xanh lá – xanh đậm – trắng highlight"
+  },
+  "pepperpult": {
+    "ids": [
+      30
+    ],
+    "role": "Ném ớt lửa",
+    "why": "Đầu và giỏ cam cháy, lá chuyển cam nâu thể hiện hệ lửa; ớt cháy giữ đúng nhóm nguyên liệu và màu nóng.",
+    "mode": "Ném ớt cháy theo cung. Chạm thì phụt lửa ngắn cùng vỏ ớt đỏ cam; giữ nhịp nổ từng quả, khác vệt lửa liên tục của Jalapeno.",
+    "palette": "Cam cháy – vàng – đỏ ớt"
+  },
+  "potato_mine": {
+    "ids": [
+      80
+    ],
+    "role": "Bật nổ đất tại chỗ",
+    "why": "Thân khoai vàng nâu sát đất và kíp xám hợp lớp đất/rễ văng từ dưới lên; tránh quả plasma lơ lửng lệch chất liệu.",
+    "mode": "Dùng mẫu 80 làm tham chiếu hướng bật: nổ ngay dưới chân, đất và mảnh rễ/khoai văng lên. Asset cuối thay mũi giáo rễ bằng mảnh khoai, không thêm đạn bay thường xuyên.",
+    "palette": "Nâu đất – vàng khoai – chớp trắng vàng"
+  },
+  "pumpkin": {
+    "ids": [
+      83
+    ],
+    "role": "Lớp giáp phản kích bí",
+    "why": "Vỏ bí cam có mặt đèn lồng khớp trực tiếp mẫu đèn bí ma trơi; mảnh vỏ cam và khói tím làm hiệu ứng nhận diện rõ.",
+    "mode": "Đề xuất một xung phản kích khi lớp giáp vỡ hoặc kích kỹ năng; không bắn liên tục. Dùng mảnh vỏ bí và một vòng ma trơi ngắn.",
+    "palette": "Cam bí – vàng sáng – tím khói nhấn nhẹ"
+  },
+  "repeater": {
+    "ids": [
+      18
+    ],
+    "role": "Bắn đôi đậu lớn",
+    "why": "Cùng thân xanh nhưng đầu lớn, lông mày mạnh hơn Peashooter; đậu lớn cho cảm giác nâng cấp mà không lệch nguyên tố.",
+    "mode": "Bắn hai viên xanh; giữ tâm splat gọn. Kích thước lớn hơn mẫu thường vừa phải để nhịp đôi không che hình zombie.",
+    "palette": "Xanh lá sáng – xanh đậm – trắng"
+  },
+  "snowpea": {
+    "ids": [
+      2
+    ],
+    "role": "Đậu băng chuẩn",
+    "why": "Đầu xanh lơ và các phiến băng sau gáy khớp viên đậu băng tròn, sương và mảnh băng nhỏ.",
+    "mode": "Bắn từng viên lam; chạm lóe trắng xanh, vụn băng nhỏ rồi sương tan. Giữ nhẹ hơn cơn băng của IceStorm.",
+    "palette": "Xanh lơ – xanh ngọc – trắng lạnh"
+  },
+  "spikeweed": {
+    "ids": [
+      71
+    ],
+    "role": "Gai sát mặt đất",
+    "why": "Bụi gai thấp, nền nâu và hàng gai dày hợp một quạt kim sát đất hơn một quả cầu bay ngang.",
+    "mode": "Dùng mẫu 71 làm nhịp châm gần: các điểm lóe trắng nhỏ dọc vùng gai. Khi dựng asset đổi kim xanh thành vàng ngà giống gai nhân vật; không tạo vụ nổ lớn.",
+    "palette": "Nâu đất – vàng ngà – chớp trắng"
+  },
+  "splitpea": {
+    "ids": [
+      1
+    ],
+    "role": "Đậu hai hướng",
+    "why": "Hai đầu nòng xanh đối nghịch là điểm nhận diện chính; cùng một viên đậu xanh giúp người xem chú ý hướng bắn thay vì một nguyên tố mới.",
+    "mode": "Dùng đậu 01 cho cả trước và sau; phản chiếu hướng bay/va chạm ở nòng sau, không đổi thành hai loại không liên quan.",
+    "palette": "Xanh lá – xanh đậm – trắng"
+  },
+  "sunflower": {
+    "ids": [
+      65
+    ],
+    "role": "Hạt sáng hỗ trợ",
+    "why": "Cánh hoa vàng và mặt nâu tròn hợp hạt hướng dương vàng có tia nắng. Hiệu ứng sáng mềm giữ vai trò hỗ trợ.",
+    "mode": "Dùng hạt nhật quang như hiệu ứng tạo/trao nắng hoặc đánh dấu hỗ trợ. Không mặc định biến Sunflower thành cây gây sát thương.",
+    "palette": "Vàng nắng – nâu hạt – xanh lá"
+  },
+  "tallnut": {
+    "ids": [
+      70
+    ],
+    "role": "Giáp phản kích nặng",
+    "why": "Ảnh thực tế là khối đỏ mang mặt nạ giáp xám kiểu bóng bầu dục. Đạn dừa có đai giáp cho đúng cảm giác nặng và bền, hợp hơn đậu xanh.",
+    "mode": "Đề xuất phản kích bằng hạch bọc giáp hoặc dùng pha vỡ làm hiệu ứng giáp nứt. Khi dựng asset đổi vỏ nâu sang đỏ nâu theo thân, giữ mảnh giáp xám; không biến thành cây bắn nhanh.",
+    "palette": "Đỏ nâu – xám giáp – vàng trắng"
+  },
+  "twinflower": {
+    "ids": [
+      65
+    ],
+    "role": "Hỗ trợ nắng đôi",
+    "why": "Hai mặt hoa vàng nâu cùng thân xanh cần hai nhịp hạt nhật quang đồng nhất, không cần pha thêm lửa hay mực.",
+    "mode": "Mỗi đầu hoa tạo một hạt/quầng sáng vàng, lệch nhịp nhẹ để đọc được hai nguồn. Giữ hiệu ứng hỗ trợ của họ sunflower.",
+    "palette": "Vàng nắng – nâu hạt – xanh lá"
+  },
+  "wallnut": {
+    "ids": [
+      27
+    ],
+    "role": "Vỏ hạt cứng/phản đòn nhẹ",
+    "why": "Vỏ hạt vàng nâu, thân bầu tròn và biểu cảm hiền hợp hạt cứng nâu tự nhiên; không có chi tiết nào gợi hệ lửa hoặc điện.",
+    "mode": "Ưu tiên dùng pha nứt của mẫu 27 khi chịu đòn; nếu làm biến thể phản kích thì chỉ ném hạt nâu chậm. Giữ cây là vật chắn chủ yếu.",
+    "palette": "Vàng nâu – nâu vỏ – bụi ngà"
+  },
+  "wintermelon": {
+    "ids": [
+      11
+    ],
+    "role": "Ném dưa băng",
+    "why": "Giỏ chứa dưa lam đóng băng, đầu dưa xanh lạnh và viền tinh thể khớp hoàn toàn dưa băng vỡ.",
+    "mode": "Ném cầu vồng; vỏ lam và thịt quả bật ra, tuyết vụn theo sau, sương lạnh tản thấp quanh tâm.",
+    "palette": "Lam băng – xanh ngọc – trắng – đỏ thịt nhẹ"
+  },
+  "0000_NormalZombie": {
+    "ids": [
+      27
+    ],
+    "role": "Biến thể ném vật thô",
+    "why": "Áo nâu rách, da xanh xám và dáng nghèo trang bị hợp hạt/quả nâu thô, không hợp plasma sáng hoặc đạn quân sự sạch.",
+    "mode": "Đề xuất biến thể ném hạt cứng nhặt được bằng tay; va chạm nứt và bụi nhỏ. Zombie gốc vẫn là cận chiến nếu không triển khai biến thể.",
+    "palette": "Nâu áo – nâu hạt – xanh xám"
+  },
+  "0002_ConeZombie": {
+    "ids": [
+      15
+    ],
+    "role": "Biến thể ném bóng",
+    "why": "Nón giao thông cam là điểm nổi bật; bóng rổ cam có vạch tối cùng sắc độ, tạo một vật ném đơn giản dễ đọc.",
+    "mode": "Đề xuất zombie ném bóng theo cung thấp; bóng ép rồi nảy, không nổ. Giữ nón trên đầu làm giáp và nhận diện.",
+    "palette": "Cam nón/bóng – nâu áo – xanh xám"
+  },
+  "0004_BucketZombie": {
+    "ids": [
+      67
+    ],
+    "role": "Biến thể tương tác kim loại",
+    "why": "Xô xám bạc gợi rõ chất liệu kim loại. Mẫu từ cực có vụn giáp bạc giúp đồng bộ xô và hiệu ứng, dù lõi có đỏ lam làm điểm nhấn.",
+    "mode": "Đề xuất biến thể bắn/ném hạt từ hoặc phát xung kim loại; mảnh bạc bị hút về tâm. Không tự coi đây là kỹ năng của zombie gốc.",
+    "palette": "Xám thép – xanh xám – đỏ/lam nhấn nhỏ"
+  },
+  "0035_Gargantuar": {
+    "ids": [
+      20
+    ],
+    "role": "Biến thể ném khối nặng",
+    "why": "Thân khổng lồ, đai nâu và chùy gỗ cần đạn to, nặng, chất liệu thô. Dừa khổng lồ có mảnh vỏ lớn và vòng lực hợp hơn đậu nhỏ.",
+    "mode": "Đề xuất ném dừa nặng theo cung chậm hoặc dùng cùng ngôn ngữ mảnh gỗ khi đập chùy; cho thời gian báo trước, không biến thành súng liên thanh.",
+    "palette": "Nâu gỗ – nâu vỏ – xám xanh – trắng cơm dừa"
+  },
+  "0037_ImpZombie": {
+    "ids": [
+      47
+    ],
+    "role": "Biến thể ném lõi táo",
+    "why": "Thân nhỏ và áo đỏ hợp vật ném đỏ trắng nhỏ, nhẹ. Lõi táo tạo nét nghịch ngợm và khác hẳn khối nặng của Gargantuar.",
+    "mode": "Đề xuất ném lõi táo nhanh, cung ngắn; vỡ thịt trắng và vỏ đỏ gọn. Đây là biến thể tầm xa đề xuất, không thay hành vi Imp mặc định.",
+    "palette": "Đỏ áo/vỏ táo – trắng ngà – nâu hạt"
+  },
+  "0087_IronConeZombie": {
+    "ids": [
+      57
+    ],
+    "role": "Biến thể phi tiêu xuyên giáp",
+    "why": "Mũ nón kim loại bạc nhọn và viền đỏ hợp phi tiêu bạc có đầu sắc; hình tam giác của đạn nhắc lại silhouette nón.",
+    "mode": "Đề xuất phi tiêu kim loại tốc độ vừa: lóe trắng, vụn giáp và đường xuyên rõ. Giữ nón trên đầu, không minh họa zombie tự ném mất phần giáp.",
+    "palette": "Xám bạc – trắng – đỏ viền – xanh xám"
+  }
+}

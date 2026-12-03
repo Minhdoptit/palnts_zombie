@@ -1,0 +1,101 @@
+{
+  "name": "pea_vine",
+  "kind": "vine",
+  "signature": "Living spiral",
+  "tempo": 1.9,
+  "recoil": 0.7,
+  "sway": 1.7,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/pea_vine/body",
+      "parent": -1,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.032933
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.411665
+      },
+      "size": {
+        "x": 1.176184,
+        "y": 1.035042
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/pea_vine/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.399903,
+        "y": 0.470474
+      },
+      "center": {
+        "x": 0.117618,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.411665,
+        "y": 0.493997
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/pea_vine/support",
+      "parent": 0,
+      "order": 0,
+      "anchor": {
+        "x": -0.235237,
+        "y": 0.44695
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.058809
+      },
+      "size": {
+        "x": 0.823329,
+        "y": 0.646901
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/pea_vine/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.103504
+      },
+      "center": {
+        "x": -0.341093,
+        "y": 0.023524
+      },
+      "size": {
+        "x": 0.423426,
+        "y": 0.258761
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/pea_vine/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.103504
+      },
+      "center": {
+        "x": 0.341093,
+        "y": 0.023524
+      },
+      "size": {
+        "x": 0.423426,
+        "y": 0.258761
+      }
+    }
+  ],
+  "accent": "PlantRigs/pea_vine/accent"
+}

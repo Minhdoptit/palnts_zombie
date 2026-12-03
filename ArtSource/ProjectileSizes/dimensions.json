@@ -1,0 +1,342 @@
+[
+  {
+    "profile": "peashooter",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.5
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.15
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.15
+      }
+    }
+  },
+  {
+    "profile": "splitpea",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.5
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.15
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.15
+      }
+    }
+  },
+  {
+    "profile": "repeater",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.575
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.242
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.242
+      }
+    }
+  },
+  {
+    "profile": "pea_vine",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.675
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.288
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.288
+      }
+    }
+  },
+  {
+    "profile": "snowpea",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.56
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.265
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.265
+      }
+    }
+  },
+  {
+    "profile": "fireshooter",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.65
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.38
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.38
+      }
+    }
+  },
+  {
+    "profile": "goo_peashooter",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.65
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.288
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.288
+      }
+    }
+  },
+  {
+    "profile": "cherry_peashooter",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.675
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.357
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.357
+      }
+    }
+  },
+  {
+    "profile": "cherry_repeater",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.675
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.495
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.495
+      }
+    }
+  },
+  {
+    "profile": "cherry_gatling",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.65
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.288
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.288
+      }
+    }
+  },
+  {
+    "profile": "fire_gatling",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.65
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.322
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.323
+      }
+    }
+  },
+  {
+    "profile": "ice_gatling",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.625
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.288
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.288
+      }
+    }
+  },
+  {
+    "profile": "frostfire_pea",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.65
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.38
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.38
+      }
+    }
+  },
+  {
+    "profile": "frostfire_pea_ice",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.5,
+        "after": 0.56
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.265
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.265
+      }
+    }
+  },
+  {
+    "profile": "cabbage_pult",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.7,
+        "after": 0.7
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.265
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.265
+      }
+    }
+  },
+  {
+    "profile": "kernel_pult",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.7,
+        "after": 0.7
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.15
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.15
+      }
+    }
+  },
+  {
+    "profile": "kernel_pult_butter",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.7,
+        "after": 0.784
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.242
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.242
+      }
+    }
+  },
+  {
+    "profile": "melon_pult",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.7,
+        "after": 0.875
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.552
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.552
+      }
+    }
+  },
+  {
+    "profile": "wintermelon",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.7,
+        "after": 0.875
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.552
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.553
+      }
+    }
+  },
+  {
+    "profile": "pepperpult",
+    "dimensions_in_world_units": {
+      "bullet": {
+        "before": 0.7,
+        "after": 0.805
+      },
+      "impact": {
+        "before": 1.15,
+        "after": 1.438
+      },
+      "debris": {
+        "before": 1.15,
+        "after": 1.438
+      }
+    }
+  }
+]

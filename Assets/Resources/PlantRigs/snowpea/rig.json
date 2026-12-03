@@ -1,0 +1,101 @@
+{
+  "name": "snowpea",
+  "kind": "shooter",
+  "signature": "Crystal waltz",
+  "tempo": 1.65,
+  "recoil": 0.75,
+  "sway": 1.5,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/snowpea/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.422049
+      },
+      "center": {
+        "x": -0.042205,
+        "y": 0.232127
+      },
+      "size": {
+        "x": 1.128981,
+        "y": 0.8652
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/snowpea/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.453703,
+        "y": 0.232127
+      },
+      "center": {
+        "x": 0.105512,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.453703,
+        "y": 0.569766
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/snowpea/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.232127
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.253229
+      },
+      "size": {
+        "x": 0.242678,
+        "y": 0.60142
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/snowpea/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.232127
+      },
+      "center": {
+        "x": -0.211024,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.611971,
+        "y": 0.464254
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/snowpea/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.232127
+      },
+      "center": {
+        "x": 0.211024,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.611971,
+        "y": 0.464254
+      }
+    }
+  ],
+  "accent": "PlantRigs/snowpea/accent"
+}

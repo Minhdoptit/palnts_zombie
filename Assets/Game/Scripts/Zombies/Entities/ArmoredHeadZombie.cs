@@ -38,6 +38,7 @@ public class ArmoredHeadZombie : BasicZombie
 
         onPartDropped?.Raise();
 
+        if (VisualHandler.DropArmor()) return;
         if (VisualHandler.UsesCharacterSprite)
             VisualHandler.SetCharacterSprite(RuntimeVisualLibrary.GetZombieSprite(ZombiePoolKey.BasicZombie));
 

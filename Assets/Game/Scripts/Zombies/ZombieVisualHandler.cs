@@ -55,6 +55,8 @@ public class ZombieVisualHandler : MonoBehaviour
     private MeshRenderer meshRenderer;
     private Material glowMaterial;
     private SpriteRenderer characterRenderer;
+    private ArticulatedZombieRig articulatedRig;
+    public bool UsesArticulatedRig => articulatedRig != null && articulatedRig.gameObject.activeSelf;
     public bool UsesCharacterSprite => characterRenderer != null && characterRenderer.enabled;
 
     private GlowType currentGlow = GlowType.None;
@@ -79,12 +81,14 @@ public class ZombieVisualHandler : MonoBehaviour
         meshRenderer.sortingOrder = SortingOrderUtility.GetSortingOrder(LayerType.Zombie, cell.Row);
         if (UsesCharacterSprite)
             characterRenderer.sortingOrder = meshRenderer.sortingOrder;
+        if (UsesArticulatedRig) articulatedRig.SetSorting(meshRenderer.sortingOrder);
         freezeEffect.sortingOrder = SortingOrderUtility.GetSortingOrder(LayerType.ZombieEffect, cell.Row);
     }
 
     public void SetCharacterSprite(Sprite sprite)
     {
         if (sprite == null) return;
+        if (articulatedRig != null) articulatedRig.gameObject.SetActive(false);
         if (characterRenderer == null)
         {
             var art = new GameObject("ZombieSprite").transform;
@@ -101,8 +105,56 @@ public class ZombieVisualHandler : MonoBehaviour
         meshRenderer.enabled = false;
     }
 
+    public void SetCharacter(ZombiePoolKey key)
+    {
+        if (articulatedRig == null)
+        {
+            var child = new GameObject("ArticulatedZombieVisual");
+            child.transform.SetParent(transform, false);
+            articulatedRig = child.AddComponent<ArticulatedZombieRig>();
+        }
+        articulatedRig.gameObject.SetActive(true);
+        articulatedRig.transform.position = shadow.transform.position;
+        if (articulatedRig.Initialize(key, meshRenderer.sortingOrder, meshRenderer.sortingLayerID))
+        {
+            if (characterRenderer != null) characterRenderer.enabled = false;
+            meshRenderer.enabled = false;
+            return;
+        }
+        articulatedRig.gameObject.SetActive(false);
+        SetCharacterSprite(RuntimeVisualLibrary.GetZombieSprite(key));
+    }
+
+    public void SetGhostEffects(bool ghost) { if (UsesArticulatedRig) articulatedRig.SetEffects(!ghost); }
+    public void OnStep() { if (UsesArticulatedRig) articulatedRig.Step(); }
+    public void OnBite() { if (UsesArticulatedRig) articulatedRig.Bite(); }
+    public bool DropArm()
+    {
+        if (!UsesArticulatedRig) return false;
+        articulatedRig.DropArm();
+        return true;
+    }
+    public bool DropHead()
+    {
+        if (!UsesArticulatedRig) return false;
+        articulatedRig.DropHead();
+        return true;
+    }
+    public bool DropArmor() => UsesArticulatedRig && articulatedRig.DropArmor();
+    public bool PlayBurn()
+    {
+        if (!UsesArticulatedRig) return false;
+        articulatedRig.Burn();
+        return true;
+    }
+
     public void UseDeathAnimation()
     {
+        if (UsesArticulatedRig)
+        {
+            articulatedRig.BeginDeath();
+            return;
+        }
         if (characterRenderer != null)
             characterRenderer.enabled = false;
         meshRenderer.enabled = true;
@@ -124,6 +176,11 @@ public class ZombieVisualHandler : MonoBehaviour
     public void ApplyGlowPreset(GlowType glowType)
     {
         GlowPreset glow = GetGlowPreset(glowType);
+        if (UsesArticulatedRig)
+        {
+            articulatedRig.SetTint(Color.Lerp(Color.white, glow.skeletonTint, .55f));
+            return;
+        }
         if (UsesCharacterSprite)
         {
             characterRenderer.color = Color.Lerp(Color.white, glow.skeletonTint, 0.55f);
@@ -141,6 +198,11 @@ public class ZombieVisualHandler : MonoBehaviour
     public void ResetGlowPreset()
     {
         currentGlow = GlowType.None;
+        if (UsesArticulatedRig)
+        {
+            articulatedRig.SetTint(Color.white);
+            return;
+        }
         if (UsesCharacterSprite)
         {
             characterRenderer.color = Color.white;
@@ -175,12 +237,22 @@ public class ZombieVisualHandler : MonoBehaviour
 
     public void FlashHit()
     {
+        if (UsesArticulatedRig) articulatedRig.Hit();
         if (flashCoroutine != null) StopCoroutine(flashCoroutine);
         flashCoroutine = StartCoroutine(FlashRoutine());
     }
 
     private IEnumerator FlashRoutine()
     {
+        if (UsesArticulatedRig)
+        {
+            articulatedRig.SetTint(new Color(1f, .82f, .65f));
+            yield return new WaitForSeconds(flashDuration);
+            if (UsesArticulatedRig) articulatedRig.SetTint(currentGlow == GlowType.None ? Color.white :
+                Color.Lerp(Color.white, GetGlowPreset(currentGlow).skeletonTint, .55f));
+            flashCoroutine = null;
+            yield break;
+        }
         if (UsesCharacterSprite)
         {
             characterRenderer.color = Color.Lerp(characterRenderer.color, new Color(1f, 0.78f, 0.55f), 0.6f);
@@ -215,6 +287,11 @@ public class ZombieVisualHandler : MonoBehaviour
 
     public void ResetAll()
     {
+        if (articulatedRig != null)
+        {
+            articulatedRig.SetTint(Color.white);
+            articulatedRig.gameObject.SetActive(false);
+        }
         if (characterRenderer != null)
         {
             characterRenderer.enabled = false;

@@ -1,0 +1,101 @@
+{
+  "name": "frostfire_pea",
+  "kind": "shooter",
+  "signature": "Solstice orbit",
+  "tempo": 2.3,
+  "recoil": 1.1,
+  "sway": 2.6,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/frostfire_pea/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.425229
+      },
+      "center": {
+        "x": -0.042523,
+        "y": 0.233876
+      },
+      "size": {
+        "x": 1.137488,
+        "y": 0.87172
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/frostfire_pea/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.457121,
+        "y": 0.233876
+      },
+      "center": {
+        "x": 0.106307,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.457121,
+        "y": 0.574059
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/frostfire_pea/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.22578
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.255137
+      },
+      "size": {
+        "x": 0.244507,
+        "y": 0.605951
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/frostfire_pea/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.22578
+      },
+      "center": {
+        "x": -0.212615,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.616582,
+        "y": 0.467752
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/frostfire_pea/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.22578
+      },
+      "center": {
+        "x": 0.212615,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.616582,
+        "y": 0.467752
+      }
+    }
+  ],
+  "accent": "PlantRigs/frostfire_pea/accent"
+}
