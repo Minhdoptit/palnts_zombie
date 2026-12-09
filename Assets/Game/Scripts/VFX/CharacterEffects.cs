@@ -7,6 +7,91 @@ public static class CharacterEffects
     private const float SparkSpeed = 1.35f;
     private const float SparkSize = 0.095f;
     private static Sprite diamond;
+    private static Sprite[] melonFragments;
+
+    public static void PlayMelonBurst(Vector3 position, int order)
+    {
+        if (melonFragments == null)
+        {
+            var texture = Resources.Load<Texture2D>("Projectiles/melon_particles");
+            if (texture == null)
+            {
+                PlayBurst(position, 0, order, new Color(0.9f, 0.25f, 0.25f), 12, 1.55f);
+                return;
+            }
+
+            // The original texture contains nine fragments in one horizontal row.
+            melonFragments = new Sprite[9];
+            float cellWidth = texture.width / 9f;
+            for (int i = 0; i < melonFragments.Length; i++)
+            {
+                float left = Mathf.Round(i * cellWidth);
+                float right = Mathf.Round((i + 1) * cellWidth);
+                melonFragments[i] = Sprite.Create(texture,
+                    new Rect(left, 0, right - left, texture.height),
+                    new Vector2(0.5f, 0.5f), 100f);
+            }
+        }
+
+        const float lifetime = 0.55f;
+        const int count = 14;
+        var burst = new GameObject("MelonImpact");
+        burst.transform.position = position;
+        var fragments = new SpriteRenderer[count];
+        var velocities = new Vector3[count];
+        var spins = new float[count];
+        for (int i = 0; i < count; i++)
+        {
+            var fragment = new GameObject("MelonFragment").AddComponent<SpriteRenderer>();
+            fragment.transform.SetParent(burst.transform, false);
+            fragment.sprite = melonFragments[i % melonFragments.Length];
+            fragment.sortingOrder = order;
+            fragments[i] = fragment;
+            float angle = i * Mathf.PI * 2f / count;
+            velocities[i] = new Vector3(Mathf.Cos(angle) * Random.Range(1f, 2.2f),
+                Mathf.Sin(angle) * 1.3f + 1f, 0f);
+            spins[i] = Random.Range(-300f, 300f);
+        }
+
+        DOVirtual.Float(0f, 1f, lifetime, progress =>
+        {
+            float time = progress * lifetime;
+            for (int i = 0; i < count; i++)
+            {
+                var fragment = fragments[i];
+                fragment.transform.localPosition = velocities[i] * time + Vector3.down * (3f * time * time);
+                fragment.transform.localRotation = Quaternion.Euler(0, 0, spins[i] * time);
+                fragment.color = new Color(1f, 1f, 1f, 1f - Mathf.InverseLerp(0.45f, 1f, progress));
+            }
+        }).SetEase(Ease.Linear).SetLink(burst).OnComplete(() => Object.Destroy(burst));
+    }
+
+    public const float CherryFlameFrameDuration = 0.03f;
+    private static Sprite[] cherryFlameFrames;
+
+    public static Sprite[] GetCherryFlameFrames()
+    {
+        if (cherryFlameFrames == null)
+        {
+            var atlas = Resources.Load<Texture2D>("VFX/cherry_repeater_flame");
+            if (atlas == null) return null;
+
+            const int columns = 5;
+            const int rows = 4;
+            int width = atlas.width / columns;
+            int height = atlas.height / rows;
+            var frames = new Sprite[columns * rows];
+            for (int i = 0; i < frames.Length; i++)
+            {
+                int x = (i % columns) * width;
+                int y = (rows - 1 - i / columns) * height;
+                frames[i] = Sprite.Create(atlas, new Rect(x, y, width, height),
+                    new Vector2(0.5f, 0f), width, 0, SpriteMeshType.FullRect);
+            }
+            cherryFlameFrames = frames;
+        }
+        return cherryFlameFrames;
+    }
 
     public static void PlayFusion(PlantType result, Vector3 position, int row)
     {

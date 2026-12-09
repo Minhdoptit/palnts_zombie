@@ -1,0 +1,298 @@
+{
+  "name": "ironcone",
+  "signature": "Steel metronome",
+  "source": "0087_IronConeZombie",
+  "sourceWidth": 0.9414224365820189,
+  "height": 1.7999996987448201,
+  "armored": true,
+  "heavy": false,
+  "tempo": 2.5,
+  "parts": [
+    {
+      "name": "head",
+      "sprite": "ZombieRigs/ironcone/head",
+      "parent": 2,
+      "order": 5,
+      "anchor": {
+        "x": -0.15269552532545283,
+        "y": 0.3984314447678073
+      },
+      "center": {
+        "x": -0.12574936884628676,
+        "y": 0.1992157223839036
+      },
+      "size": {
+        "x": 0.5479083747939357,
+        "y": 0.5083436004939358
+      },
+      "visible": true
+    },
+    {
+      "name": "jaw",
+      "sprite": "ZombieRigs/ironcone/jaw",
+      "parent": 0,
+      "order": 6,
+      "anchor": {
+        "x": -0.03592852794397733,
+        "y": 0.05495655682069813
+      },
+      "center": {
+        "x": -0.11676699738147553,
+        "y": -0.0412171781367066
+      },
+      "size": {
+        "x": 0.3323381650453394,
+        "y": 0.17860713331555034
+      },
+      "visible": true
+    },
+    {
+      "name": "torso",
+      "sprite": "ZombieRigs/ironcone/torso",
+      "parent": -1,
+      "order": 4,
+      "anchor": {
+        "x": 0.11676699738147553,
+        "y": 0.5909664647150407
+      },
+      "center": {
+        "x": -0.035928527943977315,
+        "y": 0.23356369013624836
+      },
+      "size": {
+        "x": 0.5389260033291243,
+        "y": 0.6319951349040558
+      },
+      "visible": true
+    },
+    {
+      "name": "upper_arm",
+      "sprite": "ZombieRigs/ironcone/upper_arm",
+      "parent": 2,
+      "order": 3,
+      "anchor": {
+        "x": 0.05302332208461378,
+        "y": 0.3498993084155992
+      },
+      "center": {
+        "x": -0.04853261530984199,
+        "y": -0.1850305958687726
+      },
+      "size": {
+        "x": 0.28742726563655085,
+        "y": 0.4671264223572291
+      },
+      "visible": true
+    },
+    {
+      "name": "forearm",
+      "sprite": "ZombieRigs/ironcone/forearm",
+      "parent": 3,
+      "order": 2,
+      "anchor": {
+        "x": -0.08493207679222348,
+        "y": -0.37612776865127545
+      },
+      "center": {
+        "x": -0.05841962980568628,
+        "y": -0.12082241618903306
+      },
+      "size": {
+        "x": 0.28742726563655085,
+        "y": 0.315997088494394
+      },
+      "visible": true
+    },
+    {
+      "name": "back_arm",
+      "sprite": "ZombieRigs/ironcone/back_arm",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": -0.2635417639955783,
+        "y": 0.3765153241666099
+      },
+      "center": {
+        "x": 0.030007769232627247,
+        "y": -0.23912441107249843
+      },
+      "size": {
+        "x": 0.2514987376925735,
+        "y": 0.590777956767349
+      },
+      "visible": true
+    },
+    {
+      "name": "thigh",
+      "sprite": "ZombieRigs/ironcone/thigh",
+      "parent": 2,
+      "order": 1,
+      "anchor": {
+        "x": 0.12751927695582602,
+        "y": 0.04629396940273937
+      },
+      "center": {
+        "x": -0.010752279574350489,
+        "y": -0.14246770436014408
+      },
+      "size": {
+        "x": 0.26946348062219605,
+        "y": 0.3709536453150921
+      },
+      "visible": true
+    },
+    {
+      "name": "shin",
+      "sprite": "ZombieRigs/ironcone/shin",
+      "parent": 6,
+      "order": 0,
+      "anchor": {
+        "x": -0.03942502510595182,
+        "y": -0.2831433621245631
+      },
+      "center": {
+        "x": -0.021975603906410294,
+        "y": -0.08423981497457282
+      },
+      "size": {
+        "x": 0.21557020974859623,
+        "y": 0.27478086827295506
+      },
+      "visible": true
+    },
+    {
+      "name": "back_leg",
+      "sprite": "ZombieRigs/ironcone/back_leg",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": -0.10617540959943042,
+        "y": -0.03066339487230018
+      },
+      "center": {
+        "x": 0.0343183537114758,
+        "y": -0.15481390674287965
+      },
+      "size": {
+        "x": 0.2425163662277623,
+        "y": 0.4259092442205225
+      },
+      "visible": true
+    },
+    {
+      "name": "accessory",
+      "sprite": "ZombieRigs/ironcone/accessory",
+      "parent": 0,
+      "order": 7,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "center": {
+        "x": -0.11676699738147553,
+        "y": 0.4671264223572291
+      },
+      "size": {
+        "x": 0.5119798468499583,
+        "y": 0.6869507338094861
+      },
+      "visible": true
+    },
+    {
+      "name": "secondary",
+      "sprite": "ZombieRigs/ironcone/secondary",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.08982084090230946,
+        "y": 0.1373899551788437
+      },
+      "visible": false
+    },
+    {
+      "name": "front_foot",
+      "sprite": "ZombieRigs/ironcone/front_foot",
+      "parent": 7,
+      "order": 1,
+      "anchor": {
+        "x": -0.008371658631013435,
+        "y": -0.18626940454004923
+      },
+      "center": {
+        "x": -0.030126504414671126,
+        "y": -0.07854410079539262
+      },
+      "size": {
+        "x": 0.4491051624268149,
+        "y": 0.17860713331555034
+      },
+      "visible": true
+    },
+    {
+      "name": "back_foot",
+      "sprite": "ZombieRigs/ironcone/back_foot",
+      "parent": 8,
+      "order": 0,
+      "anchor": {
+        "x": 0.039656764288816475,
+        "y": -0.33098145579512206
+      },
+      "center": {
+        "x": -0.0084476346838436,
+        "y": -0.07964912701909678
+      },
+      "size": {
+        "x": 0.38623047800367155,
+        "y": 0.17860713331555034
+      },
+      "visible": true
+    },
+    {
+      "name": "weapon_mid",
+      "sprite": "ZombieRigs/ironcone/secondary",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.008982371464811243,
+        "y": 0.017173504918538546
+      },
+      "visible": false
+    },
+    {
+      "name": "weapon_tip",
+      "sprite": "ZombieRigs/ironcone/secondary",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.008982371464811243,
+        "y": 0.017173504918538546
+      },
+      "visible": false
+    }
+  ],
+  "accent": "ZombieRigs/ironcone/accent"
+}

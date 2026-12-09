@@ -67,6 +67,7 @@ public class PlantPult : PlantBase
     {
         if (currentLoop == loopCount)
         {
+            VisualHandler?.BeginAttackWindup();
             string anim = projectileEntries.Length <= 1
                 ? AnimEvents.ANIM_ATTACK 
                 : PickAnimation(projectileEntries);
@@ -117,11 +118,16 @@ public class PlantPult : PlantBase
 
     private void SpawnProjectile()
     {
-        if (projectileEntries.Length <= 0) return;
+        if (projectileEntries.Length <= 0 || IsGhost || OccupiedCell == null) return;
 
-        var pult = PoolManager.Instance.Get<PultProjectile>(spawnKey, attackPoint.position, Quaternion.identity);
+        VisualHandler?.PlayAttackRecoil();
+        Vector3 spawnPos = attackPoint != null ? attackPoint.position : transform.position + Vector3.up;
+        if (VisualHandler != null) spawnPos = VisualHandler.GetAttackPosition(spawnPos);
+        var pult = PoolManager.Instance.Get<PultProjectile>(spawnKey, spawnPos, Quaternion.identity);
+        if (pult == null) return;
         var effect = pult.HasEffect ? Data.CreateOnHitEffect() : null;
         pult.Init(GetTargetPosition(), OccupiedCell, effect);
+        pult.SetShooterVisual(PlantType);
     }
 
     private string PickAnimation(ProjectileEntry[] projectileEntries)

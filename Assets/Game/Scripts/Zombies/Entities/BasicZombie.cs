@@ -25,6 +25,7 @@ public class BasicZombie : ZombieBase
     public override void TakeDamage(int amount, DamageSource source = DamageSource.Normal)
     {
         base.TakeDamage(amount, source);
+        if (IsDead) return;
         if (CurrentHP <= Data.maxHP / 2 && !armLost)
         {
             armLost = true;
@@ -39,6 +40,7 @@ public class BasicZombie : ZombieBase
 
         onPartDropped?.Raise();
 
+        if (VisualHandler.DropArm()) return;
         var arm = PoolManager.Instance.GetZombie<BodyPart>(armKey, armSpawnPoint.position, Quaternion.identity);
         arm.Init(GetGroundY(), SortingOrderUtility.GetSortingOrder(LayerType.ZombieEffect, CellTracker.Row)); ;
     }
@@ -49,6 +51,7 @@ public class BasicZombie : ZombieBase
 
         onPartDropped?.Raise();
 
+        if (VisualHandler.DropHead()) return;
         var head = PoolManager.Instance.GetZombie<BodyPart>(headKey, headSpawnPoint.position, Quaternion.identity);
         head.Init(GetGroundY(), SortingOrderUtility.GetSortingOrder(LayerType.ZombieEffect, CellTracker.Row)); ;
     }

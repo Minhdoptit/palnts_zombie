@@ -1,0 +1,78 @@
+{
+  "source": "Export_Anh_Man_Choi\\ANH_NHAN_VAT.docx",
+  "sha256": "a2269684036fcedccd00284e733a751a283345bf6b6c44b360ec1d6a9a974763",
+  "profiles": {
+    "Peashooter": {
+      "art": "peashooter",
+      "variants": 1
+    },
+    "Repeater": {
+      "art": "repeater",
+      "variants": 1
+    },
+    "Splitpea": {
+      "art": "splitpea",
+      "variants": 1
+    },
+    "PeaVine": {
+      "art": "pea_vine",
+      "variants": 1
+    },
+    "Snowpea": {
+      "art": "snowpea",
+      "variants": 1
+    },
+    "Fireshooter": {
+      "art": "fireshooter",
+      "variants": 1
+    },
+    "GooPeashooter": {
+      "art": "goo_peashooter",
+      "variants": 1
+    },
+    "CherryPeashooter": {
+      "art": "cherry_peashooter",
+      "variants": 1
+    },
+    "CherryRepeater": {
+      "art": "cherry_repeater",
+      "variants": 1
+    },
+    "CherryGatling": {
+      "art": "cherry_gatling",
+      "variants": 1
+    },
+    "FireGatling": {
+      "art": "fire_gatling",
+      "variants": 1
+    },
+    "IceGatling": {
+      "art": "ice_gatling",
+      "variants": 1
+    },
+    "FrostfirePea": {
+      "art": "frostfire_pea",
+      "variants": 2
+    },
+    "CabbagePult": {
+      "art": "cabbage_pult",
+      "variants": 1
+    },
+    "KernelPult": {
+      "art": "kernel_pult",
+      "variants": 2
+    },
+    "MelonPult": {
+      "art": "melon_pult",
+      "variants": 1
+    },
+    "WinterMelon": {
+      "art": "wintermelon",
+      "variants": 1
+    },
+    "PepperPult": {
+      "art": "pepperpult",
+      "variants": 1
+    }
+  }
+}

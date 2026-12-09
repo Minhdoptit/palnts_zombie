@@ -1,0 +1,298 @@
+{
+  "name": "imp",
+  "signature": "Mischief skitter",
+  "source": "0037_ImpZombie",
+  "sourceWidth": 0.6597014925373135,
+  "height": 1.0,
+  "armored": false,
+  "heavy": false,
+  "tempo": 5.2,
+  "parts": [
+    {
+      "name": "head",
+      "sprite": "ZombieRigs/imp/head",
+      "parent": 2,
+      "order": 5,
+      "anchor": {
+        "x": -0.04038941516817138,
+        "y": 0.2711372579679285
+      },
+      "center": {
+        "x": -0.05192937929729889,
+        "y": 0.18804639310854085
+      },
+      "size": {
+        "x": 0.6000781347146309,
+        "y": 0.47230263282383855
+      },
+      "visible": true
+    },
+    {
+      "name": "jaw",
+      "sprite": "ZombieRigs/imp/jaw",
+      "parent": 0,
+      "order": 6,
+      "anchor": {
+        "x": -0.011539964129127517,
+        "y": 0.061224364334522635
+      },
+      "center": {
+        "x": -0.09808923581380898,
+        "y": -0.03061218216726127
+      },
+      "size": {
+        "x": 0.28849910322818795,
+        "y": 0.1399419290889373
+      },
+      "visible": true
+    },
+    {
+      "name": "torso",
+      "sprite": "ZombieRigs/imp/torso",
+      "parent": -1,
+      "order": 4,
+      "anchor": {
+        "x": 0.05192937929729889,
+        "y": 0.30883726170158066
+      },
+      "center": {
+        "x": -0.023079928258255035,
+        "y": 0.1399419290889373
+      },
+      "size": {
+        "x": 0.39235878039033567,
+        "y": 0.3498539041547934
+      },
+      "visible": true
+    },
+    {
+      "name": "upper_arm",
+      "sprite": "ZombieRigs/imp/upper_arm",
+      "parent": 2,
+      "order": 3,
+      "anchor": {
+        "x": -0.040091440126452035,
+        "y": 0.23950879834854544
+      },
+      "center": {
+        "x": -0.02337882186752425,
+        "y": -0.08207458740726595
+      },
+      "size": {
+        "x": 0.21925931845342284,
+        "y": 0.20991197506585607
+      },
+      "visible": true
+    },
+    {
+      "name": "forearm",
+      "sprite": "ZombieRigs/imp/forearm",
+      "parent": 3,
+      "order": 2,
+      "anchor": {
+        "x": -0.06764935689326167,
+        "y": -0.15818011391218534
+      },
+      "center": {
+        "x": -0.05784610154236829,
+        "y": -0.07813540581469151
+      },
+      "size": {
+        "x": 0.20194891297595663,
+        "y": 0.2011662934234599
+      },
+      "visible": true
+    },
+    {
+      "name": "back_arm",
+      "sprite": "ZombieRigs/imp/back_arm",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": -0.15758790249169338,
+        "y": 0.25534280615094507
+      },
+      "center": {
+        "x": -0.044361010484263226,
+        "y": -0.10665519541961156
+      },
+      "size": {
+        "x": 0.19617939019516784,
+        "y": 0.2623906577579825
+      },
+      "visible": true
+    },
+    {
+      "name": "thigh",
+      "sprite": "ZombieRigs/imp/thigh",
+      "parent": 2,
+      "order": 1,
+      "anchor": {
+        "x": 0.06463658938437758,
+        "y": 0.020282668345672376
+      },
+      "center": {
+        "x": -0.006936768738739986,
+        "y": -0.08150703268019499
+      },
+      "size": {
+        "x": 0.16155949780778528,
+        "y": 0.2011662934234599
+      },
+      "visible": true
+    },
+    {
+      "name": "shin",
+      "sprite": "ZombieRigs/imp/shin",
+      "parent": 6,
+      "order": 0,
+      "anchor": {
+        "x": -0.016474825754507486,
+        "y": -0.15521020052930745
+      },
+      "center": {
+        "x": -0.012031971265513126,
+        "y": -0.04542069152731208
+      },
+      "size": {
+        "x": 0.09231971303302014,
+        "y": 0.11370212845909915
+      },
+      "visible": true
+    },
+    {
+      "name": "back_leg",
+      "sprite": "ZombieRigs/imp/back_leg",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": -0.05505044711783713,
+        "y": 0.014057954900845323
+      },
+      "center": {
+        "x": -0.014189337656927984,
+        "y": -0.07528231923536793
+      },
+      "size": {
+        "x": 0.14424909233031905,
+        "y": 0.1836730930035678
+      },
+      "visible": true
+    },
+    {
+      "name": "accessory",
+      "sprite": "ZombieRigs/imp/accessory",
+      "parent": 0,
+      "order": 6,
+      "anchor": {
+        "x": -0.05192937929729889,
+        "y": 0.306121821672613
+      },
+      "center": {
+        "x": -0.005769522780788822,
+        "y": 0.039358782377207344
+      },
+      "size": {
+        "x": 0.34619892387382556,
+        "y": 0.11370212845909915
+      },
+      "visible": true
+    },
+    {
+      "name": "secondary",
+      "sprite": "ZombieRigs/imp/secondary",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": -2.5495371088724358e-17
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.05769982064563759,
+        "y": 0.08746324639681087
+      },
+      "visible": false
+    },
+    {
+      "name": "front_foot",
+      "sprite": "ZombieRigs/imp/front_foot",
+      "parent": 7,
+      "order": 1,
+      "anchor": {
+        "x": -0.010828774138961817,
+        "y": -0.09926376294048336
+      },
+      "center": {
+        "x": -0.009500395746222468,
+        "y": -0.03528718420025486
+      },
+      "size": {
+        "x": 0.23079928258255036,
+        "y": 0.07871756475441469
+      },
+      "visible": true
+    },
+    {
+      "name": "back_foot",
+      "sprite": "ZombieRigs/imp/back_foot",
+      "parent": 8,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": -0.14583485925175987
+      },
+      "center": {
+        "x": -0.022490732786975626,
+        "y": -0.02936290113855152
+      },
+      "size": {
+        "x": 0.20771935432429534,
+        "y": 0.07871756475441469
+      },
+      "visible": true
+    },
+    {
+      "name": "weapon_mid",
+      "sprite": "ZombieRigs/imp/secondary",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": -2.5495371088724358e-17
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.00576952278078882,
+        "y": 0.00874660020994605
+      },
+      "visible": false
+    },
+    {
+      "name": "weapon_tip",
+      "sprite": "ZombieRigs/imp/secondary",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": -2.5495371088724358e-17
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.00576952278078882,
+        "y": 0.00874660020994605
+      },
+      "visible": false
+    }
+  ],
+  "accent": "ZombieRigs/imp/accent"
+}

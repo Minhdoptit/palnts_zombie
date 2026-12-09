@@ -9,11 +9,13 @@ public class ZombieData : ScriptableObject
     public ZombieType zombieType;
 
     [Header("Stats")]
+    [Min(1)] public int spawnCost = 1;
     public int maxHP;
     public int armorHP;
     public int attackDamage;
     public float baseSpeedMultiplier;
     public bool isEatAnim;
+    [Min(1f)] public float rageSpeedMultiplier = 1f;
 
     [Header("Resistances")]
     public bool immuneToFreeze;

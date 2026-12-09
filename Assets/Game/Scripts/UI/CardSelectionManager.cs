@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class CardSelectionManager : MonoBehaviour
 {
@@ -42,6 +43,20 @@ public class CardSelectionManager : MonoBehaviour
             ghostCard.Init(data);
             ghostCard.SelectionCard.Init(true);
             ghostCard.transform.SetAsFirstSibling();
+        }
+
+        if (ZodiacBattlefieldBackground.UsesCampaignPresentation &&
+            slotWrapper.TryGetComponent<GridLayoutGroup>(out var grid))
+        {
+            var content = (RectTransform)slotWrapper.transform;
+            LayoutRebuilder.ForceRebuildLayoutImmediate(content);
+            content.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, grid.preferredHeight);
+            var scroll = content.GetComponentInParent<ScrollRect>();
+            if (scroll != null)
+            {
+                Canvas.ForceUpdateCanvases();
+                scroll.verticalNormalizedPosition = 1f;
+            }
         }
     }
 }

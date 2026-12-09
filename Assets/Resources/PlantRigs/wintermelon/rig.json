@@ -1,0 +1,101 @@
+{
+  "name": "wintermelon",
+  "kind": "pult",
+  "signature": "Frozen crescent",
+  "tempo": 1.4,
+  "recoil": 1.1,
+  "sway": 1.5,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/wintermelon/body",
+      "parent": -1,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.207303
+      },
+      "center": {
+        "x": 0.121348,
+        "y": 0.293258
+      },
+      "size": {
+        "x": 0.859551,
+        "y": 0.778652
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/wintermelon/action",
+      "parent": 0,
+      "order": 1,
+      "anchor": {
+        "x": 0.070787,
+        "y": 0.323596
+      },
+      "center": {
+        "x": -0.273034,
+        "y": 0.313483
+      },
+      "size": {
+        "x": 0.960674,
+        "y": 0.606742
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/wintermelon/support",
+      "parent": 1,
+      "order": 2,
+      "anchor": {
+        "x": -0.525843,
+        "y": 0.475281
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.040449
+      },
+      "size": {
+        "x": 0.68764,
+        "y": 0.586517
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/wintermelon/leaf_left",
+      "parent": -1,
+      "order": 3,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.146629
+      },
+      "center": {
+        "x": -0.202247,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.55618,
+        "y": 0.293258
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/wintermelon/leaf_right",
+      "parent": -1,
+      "order": 3,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.146629
+      },
+      "center": {
+        "x": 0.202247,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.55618,
+        "y": 0.293258
+      }
+    }
+  ],
+  "accent": "PlantRigs/wintermelon/accent"
+}

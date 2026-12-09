@@ -8,9 +8,11 @@ public class GridManager : Singleton<GridManager>
     [SerializeField] private Vector2 cellSize = Vector2.one;
     [SerializeField] private float houseDistance = 3f;
     [SerializeField] private float leftScreenDistance = 2f;
+    [SerializeField, Min(0.5f)] private float projectileExitPadding = 2f;
     [SerializeField] private float loseThresholdX = -12f;
 
     public float LoseThresholdX => loseThresholdX;
+    public float ProjectileExitPadding => projectileExitPadding;
     public const int ZombieSpawnCol = 11;
     public Vector2 CellSize => cellSize;
     public int Col => maxCol;

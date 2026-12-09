@@ -48,7 +48,7 @@ public abstract class ZombieBase : MonoBehaviour, IPoolable
     {
         isReturned = false;
         IsDead = false;
-        VisualHandler.SetCharacterSprite(RuntimeVisualLibrary.GetZombieSprite(zombieKey));
+        VisualHandler.SetCharacter(zombieKey);
         SetGhostZombie(false);
         AnimController.PlayWalk();
         SpineController.Init();
@@ -123,13 +123,14 @@ public abstract class ZombieBase : MonoBehaviour, IPoolable
 
     private void Ash()
     {
+        if (VisualHandler.TryPlayRigBurn()) return;
         var ash = PoolManager.Instance.GetZombie<ZombieAsh>(ashKey, ashPoint.position, Quaternion.identity);
         ash.Init(SortingOrderUtility.GetSortingOrder(LayerType.Zombie, CellTracker.Row));
     }
 
     public void SetGhostZombie(bool isGhost)
     {
-
+        VisualHandler.SetGhostEffects(isGhost);
         if (isGhost) { SpineController.Init(); OnInit(); }
         if (Movement.enabled == isGhost) Movement.enabled = !isGhost;
         if (EffectController.enabled == isGhost) EffectController.enabled = !isGhost;
@@ -139,6 +140,7 @@ public abstract class ZombieBase : MonoBehaviour, IPoolable
     public void OnAttackAnimFinished(PlantBase targetPlant)
     {
         if (targetPlant == null) return;
+        VisualHandler.OnBite();
         targetPlant.TakeDamage(this, Data.attackDamage);
     }
 

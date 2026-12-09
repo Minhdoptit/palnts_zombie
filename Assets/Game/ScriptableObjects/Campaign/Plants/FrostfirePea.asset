@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d27666c192d84014da6824c179c69631, type: 3}
+  m_Name: FrostfirePea
+  m_EditorClassIdentifier: 
+  plantName: Frostfire Pea
+  plantID: 35
+  plantType: 34
+  tier: 3
+  description: Alternates fire and ice. Fire removes cold effects and ice slows its target.
+  maxHP: 370
+  sunCost: 400
+  firstcooldown: 0
+  cooldown: 4
+  isInvincible: 0
+  cardSprite: {fileID: 0}
+  effectHitType: 5
+  effectDuration: 0
+  expireEffectDuration: 0
+  effectDieDuration: 0
+  damagePerTick: 0
+  damageSource: 1
+  rangeRow: 0
+  aoeDamage: 0
+  notBeEaten: 0

@@ -44,6 +44,16 @@ public class CherryPeashooter : Peashooter
         burstCoroutine = StartCoroutine(FireBurstRoutine());
     }
 
+    protected override IEffect CreateProjectileEffect()
+    {
+        if (PlantType == PlantType.FrostfirePea && projectileKey == PoolKey.SnowpeaProjectile)
+        {
+            var snowpea = PlantManager.Instance.TryGetPlantData(PlantType.Snowpea);
+            return snowpea?.CreateOnHitEffect();
+        }
+        return base.CreateProjectileEffect();
+    }
+
     private IEnumerator FireBurstRoutine()
     {
         PoolKey primaryKey = projectileKey;

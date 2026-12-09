@@ -1,0 +1,101 @@
+{
+  "name": "splitpea",
+  "kind": "shooter",
+  "signature": "Counterpoint",
+  "tempo": 2.4,
+  "recoil": 0.9,
+  "sway": 3.0,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/splitpea/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.318584
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.175221
+      },
+      "size": {
+        "x": 0.748673,
+        "y": 0.621239
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/splitpea/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.342478,
+        "y": 0.175221
+      },
+      "center": {
+        "x": 0.079646,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.342478,
+        "y": 0.430088
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/splitpea/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.167257
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.19115
+      },
+      "size": {
+        "x": 0.183186,
+        "y": 0.453982
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/splitpea/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.167257
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.79646,
+        "y": 0.334513
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/splitpea/leaf_right",
+      "parent": 0,
+      "order": 1,
+      "anchor": {
+        "x": -0.254867,
+        "y": 0.175221
+      },
+      "center": {
+        "x": -0.143363,
+        "y": 0.015929
+      },
+      "size": {
+        "x": 0.716814,
+        "y": 0.557522
+      }
+    }
+  ],
+  "accent": "PlantRigs/splitpea/accent"
+}

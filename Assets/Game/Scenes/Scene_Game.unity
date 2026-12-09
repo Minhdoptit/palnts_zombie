@@ -1287,7 +1287,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   bgmFadeDuration: 0.5
   camShiftRightX: 2
-  camShiftLeftX: -2
+  camShiftLeftX: 1.32
   camDuration: 0.6
   camEase: 4
   selectionPanel: {fileID: 1043517678}
@@ -2797,7 +2797,7 @@ MonoBehaviour:
   plantDescription: {fileID: 2633229756527210633}
   spawnPoint: {fileID: 4292029904629341633}
   template: 200
-  templateData: {fileID: 11400000, guid: 5d590f6a49e22d6448f65eb91f337ea5, type: 2}
+  templateData: {fileID: 11400000, guid: 338c0d68e9a843c3b31035e3e8741be2, type: 2}
 --- !u!1 &854098781
 GameObject:
   m_ObjectHideFlags: 0
@@ -3601,8 +3601,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cardPrefab: {fileID: 6612785385696020788, guid: 2168805e59aef3d4c8825571e07787cb, type: 3}
-  enableTiers: 0100000002000000
-  bannedPlants: 18000000
+  enableTiers: 010000000200000003000000
+  bannedPlants:
   rootCanvas: {fileID: 783798222}
   deck: {fileID: 159123533}
   slotWrapper: {fileID: 1316964847736877718}
@@ -4329,7 +4329,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 5.6
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -4574,7 +4574,7 @@ MonoBehaviour:
     volume: 1
     pitch: 1
     pitchVariance: 0
-  poolSize: 15
+  poolSize: 28
 --- !u!1 &1287672713
 GameObject:
   m_ObjectHideFlags: 0
@@ -4990,6 +4990,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1382457698}
   - component: {fileID: 1382457697}
+  - component: {fileID: 713040520260001}
   m_Layer: 0
   m_Name: Background
   m_TagString: Untagged
@@ -5038,7 +5039,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: -1
-  m_Sprite: {fileID: 21300000, guid: a1325cf2b5adc8e40ae25c2521e1eff0, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 12b3ef659d5c43c9b60ae61edda81d38, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -5049,6 +5050,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &713040520260001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382457696}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0977384cb6b2440b98cea70b6c4264b2, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
 --- !u!4 &1382457698
 Transform:
   m_ObjectHideFlags: 0
@@ -5058,9 +5071,9 @@ Transform:
   m_GameObject: {fileID: 1382457696}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.24, y: 0.97, z: 0}
-  m_LocalScale: {x: 0.83, y: 0.83, z: 0.83}
-  m_ConstrainProportionsScale: 1
+  m_LocalPosition: {x: 1.83005759, y: -0.19424536, z: 0}
+  m_LocalScale: {x: 1.43679905, y: 1.60754781, z: 1}
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -5567,14 +5580,24 @@ MonoBehaviour:
   onZombieDied: {fileID: 11400000, guid: 6ba5282296502f046b3fa5cc342aa85b, type: 2}
   onLevelCleared: {fileID: 11400000, guid: 228b18637f90a9f46a8771b0f3725bb1, type: 2}
   zombieEntries:
-  - data: {fileID: 11400000, guid: 71cc6271476798d4298083acaec5514b, type: 2}
+  - data: {fileID: 11400000, guid: d8eef549245e41e99609a6e18cb7fc7e, type: 2}
     zombieKey: 0
-  - data: {fileID: 11400000, guid: e381b9656e1bff04fa35fa9587b8e976, type: 2}
+  - data: {fileID: 11400000, guid: 897cdee1cf9f426dad66c5ec88e74c99, type: 2}
     zombieKey: 2
-  - data: {fileID: 11400000, guid: 4229c98258996d14f8f8b0cc17f26a7c, type: 2}
+  - data: {fileID: 11400000, guid: b3934906f6ce4cee91ac8f884d8bd202, type: 2}
     zombieKey: 1
-  - data: {fileID: 11400000, guid: 57a61117542b1b44e88863ba859129cd, type: 2}
+  - data: {fileID: 11400000, guid: d1b0237cc28e4c018251c2cc941b3749, type: 2}
     zombieKey: 3
+  - data: {fileID: 11400000, guid: 8acdeece79b042079aa30e66a82f50d0, type: 2}
+    zombieKey: 4
+  - data: {fileID: 11400000, guid: c6f1a681f9ed48538e86093792da2bfd, type: 2}
+    zombieKey: 5
+  - data: {fileID: 11400000, guid: f97adda70d7448e88d5fd118cc2dbb06, type: 2}
+    zombieKey: 3
+  - data: {fileID: 11400000, guid: 68324ec3746e4c60a01640e4c55c7864, type: 2}
+    zombieKey: 2
+  - data: {fileID: 11400000, guid: c39f26695520490da99c74780e707077, type: 2}
+    zombieKey: 4
   distanceSpawn: 1
 --- !u!1 &1507986422
 GameObject:
@@ -5831,34 +5854,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   projectileEntries:
   - key: 0
-    prefab: {fileID: 9012971272597210008, guid: fef3b8ec0c9b7114095d2815d0666a40, type: 3}
+    prefab: {fileID: 9012971272597210008, guid: a2bb5ed14d804bb28f194097b66d453f, type: 3}
     initialCapacity: 0
   - key: 1
-    prefab: {fileID: 1618332888913085276, guid: ebdaf57ae19e2314f93b1aead0659b24, type: 3}
+    prefab: {fileID: 1618332888913085276, guid: 09fe6a93ca9a4430a3405e0beed0b182, type: 3}
     initialCapacity: 0
   - key: 2
-    prefab: {fileID: 6147004195317603788, guid: 73173cc14da3cc643b60eccefcce1adb, type: 3}
+    prefab: {fileID: 6147004195317603788, guid: d3c5b85ccd3d49da9a6bb3181c803d3d, type: 3}
     initialCapacity: 0
   - key: 3
-    prefab: {fileID: 4139255175163655048, guid: 900550568daf49a449c28061473df9ff, type: 3}
+    prefab: {fileID: 4139255175163655048, guid: 031c5ee238f3402bb4cfa964ef404aa9, type: 3}
     initialCapacity: 0
   - key: 4
-    prefab: {fileID: 3353447991046119583, guid: 08be00bb759373541a63627a8da85e22, type: 3}
+    prefab: {fileID: 3353447991046119583, guid: 2d93265da4234118acbc3105f309262d, type: 3}
     initialCapacity: 0
   - key: 5
-    prefab: {fileID: 3837096511883118760, guid: 2b5c78acda24ba948aa77e86bdce414d, type: 3}
+    prefab: {fileID: 3837096511883118760, guid: f292bcf5363944e29fb319e7395da747, type: 3}
     initialCapacity: 0
   - key: 6
-    prefab: {fileID: 3327766145767858886, guid: 458e389799939f14a85e94547c610868, type: 3}
+    prefab: {fileID: 3327766145767858886, guid: 826e74df5f164c6d8282d5f249822c32, type: 3}
     initialCapacity: 0
   - key: 7
-    prefab: {fileID: 3327766145767858886, guid: 572503c7d89c6534c9053c587cae02bf, type: 3}
+    prefab: {fileID: 3327766145767858886, guid: 4ee5b3c2abd7461d99f922212896b76b, type: 3}
     initialCapacity: 0
   - key: 8
-    prefab: {fileID: 3327766145767858886, guid: 6c3a7dcaed421d348af33546398530c4, type: 3}
+    prefab: {fileID: 3327766145767858886, guid: b0590fcfa4f94231b625138543ca8ad8, type: 3}
     initialCapacity: 0
   - key: 9
-    prefab: {fileID: 8982790583922764752, guid: 115d9ae45b424c743a8923e939874a25, type: 3}
+    prefab: {fileID: 8982790583922764752, guid: 382e68eb1eb341eeb78a3c816e256dd1, type: 3}
     initialCapacity: 0
   splatEntries:
   - key: 100
@@ -6006,6 +6029,12 @@ MonoBehaviour:
   - key: 3
     prefab: {fileID: 8116654779533721438, guid: a223e7db3ebbc7744a76ebed1ba40375, type: 3}
     initialCapacity: 0
+  - key: 4
+    prefab: {fileID: 3373892769120426749, guid: 78c5169141f54ea2848fa3f00c828fdd, type: 3}
+    initialCapacity: 0
+  - key: 5
+    prefab: {fileID: 3373892769120426749, guid: e229edeafcd042c78fad5e2609cdbff1, type: 3}
+    initialCapacity: 0
   vfxEntries:
   - key: 200
     prefab: {fileID: 2619449527047706411, guid: f1faa14931f94e74b9ff04c92f7224cf, type: 3}
@@ -6123,8 +6152,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   waveDatas:
-  - {fileID: 11400000, guid: bb6969d69db89414d9f5987743d00d66, type: 2}
-  - {fileID: 11400000, guid: 956542e9b01e7c04fbd2f4a74f56e02a, type: 2}
+  - {fileID: 11400000, guid: bd9ae1d31108481aa0460cf3a1a2fced, type: 2}
+  - {fileID: 11400000, guid: aeff3b07ed82464da5460773f88ad1ca, type: 2}
+  - {fileID: 11400000, guid: d067bdf108004b2caf0c49ae1c5415e7, type: 2}
+  - {fileID: 11400000, guid: 8533d69c34e749e58d48ea9b35b46b63, type: 2}
   recentRowMemorySize: 3
   progressSize: 1.1
 --- !u!4 &1668378041
@@ -6848,57 +6879,71 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   plantEntries:
-  - data: {fileID: 11400000, guid: 5d590f6a49e22d6448f65eb91f337ea5, type: 2}
+  - data: {fileID: 11400000, guid: 82ed8ea3b5ec4c38a5fb4d763ad2b3e6, type: 2}
+    plantKey: 228
+  - data: {fileID: 11400000, guid: 8d41e27629de40bd80694ca713766342, type: 2}
+    plantKey: 229
+  - data: {fileID: 11400000, guid: c49b283d023b48399667a14e16291977, type: 2}
+    plantKey: 230
+  - data: {fileID: 11400000, guid: 3ccc32608e05464292f0e427127c1415, type: 2}
+    plantKey: 231
+  - data: {fileID: 11400000, guid: 11bb15752868488495a9e74bef7b91b6, type: 2}
+    plantKey: 232
+  - data: {fileID: 11400000, guid: 1b208281f91f4e15b1a2d53314a59a63, type: 2}
+    plantKey: 233
+  - data: {fileID: 11400000, guid: 8d3923d617a1409d811058de430ea56a, type: 2}
+    plantKey: 234
+  - data: {fileID: 11400000, guid: 338c0d68e9a843c3b31035e3e8741be2, type: 2}
     plantKey: 200
-  - data: {fileID: 11400000, guid: a9e692e021b489e4f88bccb31166aa94, type: 2}
+  - data: {fileID: 11400000, guid: c56e75ffc277422aa6b4fa86bd6a8618, type: 2}
     plantKey: 201
-  - data: {fileID: 11400000, guid: 1713b7d6e58a86d438cc29693cb4a0f4, type: 2}
+  - data: {fileID: 11400000, guid: 4cee0a6a991a4c5ebdeaba184005d11b, type: 2}
     plantKey: 202
-  - data: {fileID: 11400000, guid: 5ca5da60599a74242b600f06b3bcd547, type: 2}
+  - data: {fileID: 11400000, guid: dd72c907241349d4b9f35954f7f27a7f, type: 2}
     plantKey: 203
-  - data: {fileID: 11400000, guid: 170a172f7aa9c974bb212be93a782b71, type: 2}
+  - data: {fileID: 11400000, guid: 9b6cf9a5dcba4b3fb98a2167eb39e163, type: 2}
     plantKey: 205
-  - data: {fileID: 11400000, guid: f0116e67e4a20d74d868fe71dfc4f89c, type: 2}
+  - data: {fileID: 11400000, guid: 20d335cb9f154545b897482ee2332d53, type: 2}
     plantKey: 206
-  - data: {fileID: 11400000, guid: 3a10bcb1142be9b4c9cbfc7c89a8f53a, type: 2}
+  - data: {fileID: 11400000, guid: e864eea522e7450e82b73927135dd12c, type: 2}
     plantKey: 207
-  - data: {fileID: 11400000, guid: 8d3676e745564444c9ee2bff56d31b7d, type: 2}
+  - data: {fileID: 11400000, guid: 095f15ef440542d996e0412fba52cb0e, type: 2}
     plantKey: 208
-  - data: {fileID: 11400000, guid: 09cb0d859f26c664fa86359d95e44797, type: 2}
+  - data: {fileID: 11400000, guid: 703216c1191a46bb98cc1a1ea2a356b4, type: 2}
     plantKey: 209
-  - data: {fileID: 11400000, guid: 331095502ded18c48b45f890f2c440ba, type: 2}
+  - data: {fileID: 11400000, guid: ca2dd6a2635543c28bf678b0d639f310, type: 2}
     plantKey: 210
-  - data: {fileID: 11400000, guid: 2c716659995f7854cae1e8befd3fa4c8, type: 2}
+  - data: {fileID: 11400000, guid: afd8f717ac4a4b07bd272e8038129638, type: 2}
     plantKey: 211
-  - data: {fileID: 11400000, guid: 6c05c26e0b1af764faca3e3dbc2c1196, type: 2}
+  - data: {fileID: 11400000, guid: 8de2e9ef32dc4ad99edcd84dad4cca27, type: 2}
     plantKey: 212
-  - data: {fileID: 11400000, guid: 0c35856eaff7f5f409466a528dfc893f, type: 2}
+  - data: {fileID: 11400000, guid: 19ce2a75e4e64aff834bb80790684520, type: 2}
     plantKey: 213
-  - data: {fileID: 11400000, guid: 6caac3dbdb2c56345ba5dcb78a451dbf, type: 2}
+  - data: {fileID: 11400000, guid: bc880c416f894019ae85c5ce213a61d3, type: 2}
     plantKey: 214
-  - data: {fileID: 11400000, guid: b9fe5319f994d5c4385da053a0039ad2, type: 2}
+  - data: {fileID: 11400000, guid: d9162f077e34467a9938d28d9799b424, type: 2}
     plantKey: 215
-  - data: {fileID: 11400000, guid: 11c8ea147154eb44d9a830fc961852fb, type: 2}
+  - data: {fileID: 11400000, guid: 83c79ef428f246e38338d7c4cda7e2ca, type: 2}
     plantKey: 216
-  - data: {fileID: 11400000, guid: e9d86c42612213d48bd587b1de7f6ff4, type: 2}
+  - data: {fileID: 11400000, guid: 98e590806614478190a9948c2042e0f1, type: 2}
     plantKey: 217
-  - data: {fileID: 11400000, guid: a057da7757a790f4d88ddb1dcd185824, type: 2}
+  - data: {fileID: 11400000, guid: 7966b2203c6c4ba68d811444e17d9665, type: 2}
     plantKey: 218
-  - data: {fileID: 11400000, guid: 70dc6ecaa7157ae47b97ec53081ed15c, type: 2}
+  - data: {fileID: 11400000, guid: 6b0a9961446b45af81bf8e92912f8821, type: 2}
     plantKey: 219
-  - data: {fileID: 11400000, guid: 53f2966aab14fed45b1701f26bf377c6, type: 2}
+  - data: {fileID: 11400000, guid: 5c61d6d8ba404180a1c7d2023f6d5ded, type: 2}
     plantKey: 220
-  - data: {fileID: 11400000, guid: 3c6533a3b309e1449b12c4771b253cdc, type: 2}
+  - data: {fileID: 11400000, guid: 8a80c2855df7429f9010ef11df08a700, type: 2}
     plantKey: 221
-  - data: {fileID: 11400000, guid: 51e2e9a56395bf94284f7f230677818f, type: 2}
+  - data: {fileID: 11400000, guid: b061c8947dd946ba801e3a3ab45c34df, type: 2}
     plantKey: 222
-  - data: {fileID: 11400000, guid: 6203811226458104abbcd65a7d292b9a, type: 2}
+  - data: {fileID: 11400000, guid: 804669267fe8470e88c27d56dc7a4550, type: 2}
     plantKey: 223
-  - data: {fileID: 11400000, guid: bd336562c037d4642ad026b2d3599388, type: 2}
+  - data: {fileID: 11400000, guid: 8130cdbf7d6044fd9b0ff142c3a24782, type: 2}
     plantKey: 224
-  - data: {fileID: 11400000, guid: d8906cc0b44527a4193ebd3ec86e64cf, type: 2}
+  - data: {fileID: 11400000, guid: 6f4d823237044addaa18b040a6fb1d49, type: 2}
     plantKey: 225
-  - data: {fileID: 11400000, guid: 0cf5cd88e386813488d132395f3a4192, type: 2}
+  - data: {fileID: 11400000, guid: 8fc2b28bba1a414b9e17a06a8a4f7c2b, type: 2}
     plantKey: 227
   onSunCollected: {fileID: 11400000, guid: 5cef3788d7b5d4a47b8b3138404623df, type: 2}
   OnPlantPlaced: {fileID: 11400000, guid: 8080b2d285f429a44b972a549c587091, type: 2}
@@ -7341,8 +7386,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   sunKey: 400
   sunDatas:
-  - {fileID: 11400000, guid: a3b85fd84e1f8924d8456cfb71b236cd, type: 2}
-  - {fileID: 11400000, guid: a3b85fd84e1f8924d8456cfb71b236cd, type: 2}
+  - {fileID: 11400000, guid: fdd578f68a28446497c5d217ba8b232a, type: 2}
+  - {fileID: 11400000, guid: 77d204374681415cbdb05b7d59a25ba1, type: 2}
+  - {fileID: 11400000, guid: 542c402dbde64ef096563db09f7b70b2, type: 2}
+  - {fileID: 11400000, guid: 6771f1269a6c44589be996ea11c73f28, type: 2}
   spawnHeight: 3
 --- !u!4 &2031765674
 Transform:

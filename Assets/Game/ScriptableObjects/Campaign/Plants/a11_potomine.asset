@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d27666c192d84014da6824c179c69631, type: 3}
+  m_Name: a11_potomine
+  m_EditorClassIdentifier: 
+  plantName: PotatoMine
+  plantID: 1
+  plantType: 10
+  tier: 1
+  description: Potato Mines explode on contact, but they take time to arm. Plant
+    them ahead of zombies.
+  maxHP: 180
+  sunCost: 25
+  firstcooldown: 5
+  cooldown: 18
+  isInvincible: 0
+  cardSprite: {fileID: -1045848907, guid: 3b8e5b83bffc86945b48e15902695d6c, type: 3}
+  effectHitType: 0
+  effectDuration: 0
+  expireEffectDuration: 0
+  effectDieDuration: 0
+  damagePerTick: 0
+  damageSource: 0
+  rangeRow: 0
+  aoeDamage: 420
+  notBeEaten: 0

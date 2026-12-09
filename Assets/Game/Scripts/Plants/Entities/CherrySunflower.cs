@@ -41,7 +41,7 @@ public class CherrySunflower : PlantBase
     protected override void Die(ZombieBase zombie = null)
     {
         if (!IsGhost && OccupiedCell != null)
-            PlantActivator.Instance?.Activate(PlantType.CherryBomb, OccupiedCell);
+            PlantActivator.Instance?.ActivateCherrySunflower(OccupiedCell);
         base.Die(zombie);
     }
 }

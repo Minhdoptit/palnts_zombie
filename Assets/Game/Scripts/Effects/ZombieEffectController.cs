@@ -25,6 +25,8 @@ public class ZombieEffectController : MonoBehaviour
     public void ApplyEffect(IEffect newEffect)
     {
         if (context.Zombie.IsDead) return;
+        if (newEffect is FreezeEffect && context.Zombie.Data != null && context.Zombie.Data.immuneToFreeze)
+            return;
         if (!ResolveInteraction(newEffect)) return;
         if (TryHandleInstant(newEffect)) return;
 

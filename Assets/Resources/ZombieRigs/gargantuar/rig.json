@@ -1,0 +1,298 @@
+{
+  "name": "gargantuar",
+  "signature": "Earthshaker",
+  "source": "0035_Gargantuar",
+  "sourceWidth": 2.0511082428501193,
+  "height": 2.349999684655818,
+  "armored": false,
+  "heavy": true,
+  "tempo": 1.4,
+  "parts": [
+    {
+      "name": "head",
+      "sprite": "ZombieRigs/gargantuar/head",
+      "parent": 2,
+      "order": 4,
+      "anchor": {
+        "x": -0.41503744974284734,
+        "y": 0.5187471830879761
+      },
+      "center": {
+        "x": -0.18865346681345432,
+        "y": 0.2701807691353775
+      },
+      "size": {
+        "x": 0.7168833511378785,
+        "y": 0.691662910783968
+      },
+      "visible": true
+    },
+    {
+      "name": "jaw",
+      "sprite": "ZombieRigs/gargantuar/jaw",
+      "parent": 0,
+      "order": 5,
+      "anchor": {
+        "x": -0.037730516115938875,
+        "y": 0.04322871036555788
+      },
+      "center": {
+        "x": -0.1697882087554849,
+        "y": -0.07565068625660647
+      },
+      "size": {
+        "x": 0.5282298843244241,
+        "y": 0.2485664139525985
+      },
+      "visible": true
+    },
+    {
+      "name": "torso",
+      "sprite": "ZombieRigs/gargantuar/torso",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.03773051611593878,
+        "y": 1.0454705821153545
+      },
+      "center": {
+        "x": -0.05659577417390817,
+        "y": 0.5295539175624852
+      },
+      "size": {
+        "x": 1.1130564290565168,
+        "y": 1.1239517869070679
+      },
+      "visible": true
+    },
+    {
+      "name": "upper_arm",
+      "sprite": "ZombieRigs/gargantuar/upper_arm",
+      "parent": 2,
+      "order": 4,
+      "anchor": {
+        "x": 0.2808238035738556,
+        "y": 0.8285970413877901
+      },
+      "center": {
+        "x": -0.016709304528523778,
+        "y": -0.2882355031170353
+      },
+      "size": {
+        "x": 0.5848256584983323,
+        "y": 0.7781203315150838
+      },
+      "visible": true
+    },
+    {
+      "name": "forearm",
+      "sprite": "ZombieRigs/gargantuar/forearm",
+      "parent": 3,
+      "order": 3,
+      "anchor": {
+        "x": -0.11139536352349186,
+        "y": -0.5709012380578959
+      },
+      "center": {
+        "x": -0.07309797010572885,
+        "y": -0.2970330213820092
+      },
+      "size": {
+        "x": 0.6036918027900621,
+        "y": 0.7565059763323048
+      },
+      "visible": true
+    },
+    {
+      "name": "back_arm",
+      "sprite": "ZombieRigs/gargantuar/back_arm",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": -0.5524133264651492,
+        "y": 0.46452370855940933
+      },
+      "center": {
+        "x": -0.013547960208974119,
+        "y": -0.24837927049785952
+      },
+      "size": {
+        "x": 0.4527688520925466,
+        "y": 0.6268189590018707
+      },
+      "visible": true
+    },
+    {
+      "name": "thigh",
+      "sprite": "ZombieRigs/gargantuar/thigh",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.17241173892249603,
+        "y": 0.04699926403455264
+      },
+      "center": {
+        "x": -0.0214887882249805,
+        "y": -0.2307217262050539
+      },
+      "size": {
+        "x": 0.5848256584983323,
+        "y": 0.5835902486363128
+      },
+      "visible": true
+    },
+    {
+      "name": "shin",
+      "sprite": "ZombieRigs/gargantuar/shin",
+      "parent": 6,
+      "order": 3,
+      "anchor": {
+        "x": -0.004523955415785362,
+        "y": -0.4456096084548591
+      },
+      "center": {
+        "x": -0.047281595825964036,
+        "y": -0.16210832854616242
+      },
+      "size": {
+        "x": 0.49049936820848533,
+        "y": 0.43228887612309974
+      },
+      "visible": true
+    },
+    {
+      "name": "back_leg",
+      "sprite": "ZombieRigs/gargantuar/back_leg",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": -0.23094328174686424,
+        "y": -0.0314082075535481
+      },
+      "center": {
+        "x": 0.004559298817471188,
+        "y": -0.22796494087355965
+      },
+      "size": {
+        "x": 0.5282298843244241,
+        "y": 0.5835902486363128
+      },
+      "visible": true
+    },
+    {
+      "name": "accessory",
+      "sprite": "ZombieRigs/gargantuar/accessory",
+      "parent": 4,
+      "order": 4,
+      "anchor": {
+        "x": -0.03737163364457809,
+        "y": -0.3657675792437889
+      },
+      "center": {
+        "x": -0.8300757857194553,
+        "y": -0.12968701733043408
+      },
+      "size": {
+        "x": 0.5659604004403629,
+        "y": 0.6484333141846497
+      },
+      "visible": true
+    },
+    {
+      "name": "secondary",
+      "sprite": "ZombieRigs/gargantuar/secondary",
+      "parent": 2,
+      "order": 0,
+      "anchor": {
+        "x": 0.30184590139503104,
+        "y": 0.7348916211495259
+      },
+      "center": {
+        "x": 0.05659577417390817,
+        "y": 0.19453008287877102
+      },
+      "size": {
+        "x": 0.6414223189060009,
+        "y": 0.9294217040282967
+      },
+      "visible": true
+    },
+    {
+      "name": "front_foot",
+      "sprite": "ZombieRigs/gargantuar/front_foot",
+      "parent": 7,
+      "order": 2,
+      "anchor": {
+        "x": -0.03666736002829865,
+        "y": -0.36088401712062346
+      },
+      "center": {
+        "x": -0.011638567116401,
+        "y": -0.1346748480612116
+      },
+      "size": {
+        "x": 0.7923452696035165,
+        "y": 0.30260274502642603
+      },
+      "visible": true
+    },
+    {
+      "name": "back_foot",
+      "sprite": "ZombieRigs/gargantuar/back_foot",
+      "parent": 8,
+      "order": 0,
+      "anchor": {
+        "x": 0.004559298817471188,
+        "y": -0.4901246228781532
+      },
+      "center": {
+        "x": 0.003475197773494572,
+        "y": -0.12163192207231031
+      },
+      "size": {
+        "x": 0.6602875769639702,
+        "y": 0.30260274502642603
+      },
+      "visible": true
+    },
+    {
+      "name": "weapon_mid",
+      "sprite": "ZombieRigs/gargantuar/weapon_tail",
+      "parent": 9,
+      "order": 3,
+      "anchor": {
+        "x": 2.459792815034162e-17,
+        "y": 0.0
+      },
+      "center": {
+        "x": -0.2641153852790923,
+        "y": -0.12968701733043408
+      },
+      "size": {
+        "x": 0.943268220301032,
+        "y": 0.21614443806154987
+      },
+      "visible": true
+    },
+    {
+      "name": "weapon_tip",
+      "sprite": "ZombieRigs/gargantuar/weapon_tail",
+      "parent": 9,
+      "order": 3,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "center": {
+        "x": 0.35844167556893924,
+        "y": -0.12968701733043408
+      },
+      "size": {
+        "x": 0.943268220301032,
+        "y": 0.21614443806154987
+      },
+      "visible": true
+    }
+  ],
+  "accent": "ZombieRigs/gargantuar/accent"
+}

@@ -1,0 +1,101 @@
+{
+  "name": "cherry_peashooter",
+  "kind": "shooter",
+  "signature": "Cherry blossom",
+  "tempo": 2.5,
+  "recoil": 1.05,
+  "sway": 2.7,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/cherry_peashooter/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.400171
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.220094
+      },
+      "size": {
+        "x": 1.080462,
+        "y": 0.900385
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/cherry_peashooter/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.500214,
+        "y": 0.220094
+      },
+      "center": {
+        "x": 0.100043,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.430184,
+        "y": 0.540231
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/cherry_peashooter/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.199863
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.240103
+      },
+      "size": {
+        "x": 0.230098,
+        "y": 0.570244
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/cherry_peashooter/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.199863
+      },
+      "center": {
+        "x": -0.200086,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.580248,
+        "y": 0.440188
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/cherry_peashooter/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.199863
+      },
+      "center": {
+        "x": 0.200086,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.580248,
+        "y": 0.440188
+      }
+    }
+  ],
+  "accent": "PlantRigs/cherry_peashooter/accent"
+}

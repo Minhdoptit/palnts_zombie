@@ -1,0 +1,101 @@
+{
+  "name": "cherry_repeater",
+  "kind": "shooter",
+  "signature": "Crimson pulse",
+  "tempo": 3.3,
+  "recoil": 1.35,
+  "sway": 2.0,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/cherry_repeater/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.350649
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.192857
+      },
+      "size": {
+        "x": 0.964286,
+        "y": 0.701299
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/cherry_repeater/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.490909,
+        "y": 0.192857
+      },
+      "center": {
+        "x": 0.087662,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.578571,
+        "y": 0.569805
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/cherry_repeater/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.181949
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.227922
+      },
+      "size": {
+        "x": 0.394481,
+        "y": 0.613636
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/cherry_repeater/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.181949
+      },
+      "center": {
+        "x": -0.175325,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.508442,
+        "y": 0.385714
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/cherry_repeater/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.181949
+      },
+      "center": {
+        "x": 0.175325,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.508442,
+        "y": 0.385714
+      }
+    }
+  ],
+  "accent": "PlantRigs/cherry_repeater/accent"
+}

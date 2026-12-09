@@ -1,0 +1,104 @@
+{
+  "entries": [
+    {
+      "profile": "peashooter",
+      "projectile": 1,
+      "impact": 1
+    },
+    {
+      "profile": "splitpea",
+      "projectile": 1,
+      "impact": 1
+    },
+    {
+      "profile": "repeater",
+      "projectile": 1.15,
+      "impact": 1.08
+    },
+    {
+      "profile": "pea_vine",
+      "projectile": 1.35,
+      "impact": 1.12
+    },
+    {
+      "profile": "snowpea",
+      "projectile": 1.12,
+      "impact": 1.1
+    },
+    {
+      "profile": "fireshooter",
+      "projectile": 1.3,
+      "impact": 1.2
+    },
+    {
+      "profile": "goo_peashooter",
+      "projectile": 1.3,
+      "impact": 1.12
+    },
+    {
+      "profile": "cherry_peashooter",
+      "projectile": 1.35,
+      "impact": 1.18
+    },
+    {
+      "profile": "cherry_repeater",
+      "projectile": 1.35,
+      "impact": 1.3
+    },
+    {
+      "profile": "cherry_gatling",
+      "projectile": 1.3,
+      "impact": 1.12
+    },
+    {
+      "profile": "fire_gatling",
+      "projectile": 1.3,
+      "impact": 1.15
+    },
+    {
+      "profile": "ice_gatling",
+      "projectile": 1.25,
+      "impact": 1.12
+    },
+    {
+      "profile": "frostfire_pea",
+      "projectile": 1.3,
+      "impact": 1.2
+    },
+    {
+      "profile": "frostfire_pea_ice",
+      "projectile": 1.12,
+      "impact": 1.1
+    },
+    {
+      "profile": "cabbage_pult",
+      "projectile": 1,
+      "impact": 1.1
+    },
+    {
+      "profile": "kernel_pult",
+      "projectile": 1,
+      "impact": 1
+    },
+    {
+      "profile": "kernel_pult_butter",
+      "projectile": 1.12,
+      "impact": 1.08
+    },
+    {
+      "profile": "melon_pult",
+      "projectile": 1.25,
+      "impact": 1.35
+    },
+    {
+      "profile": "wintermelon",
+      "projectile": 1.25,
+      "impact": 1.35
+    },
+    {
+      "profile": "pepperpult",
+      "projectile": 1.15,
+      "impact": 1.25
+    }
+  ]
+}
