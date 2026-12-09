@@ -111,9 +111,13 @@ public class Peashooter : PlantBase
         VisualHandler?.PlayAttackRecoil();
         onPlantAttack?.Raise(attackType);
         Vector3 spawnPos = attackPoint != null ? attackPoint.position : transform.position + new Vector3(0.4f, 0.3f, 0f);
+        if (VisualHandler != null) spawnPos = VisualHandler.GetAttackPosition(spawnPos);
         var pea = PoolManager.Instance.Get<PeaProjectile>(projectileKey, spawnPos, Quaternion.identity);
         if (pea == null) return;
-        var effect = pea.HasEffect ? Data.CreateOnHitEffect() : null;
+        var effect = pea.HasEffect ? CreateProjectileEffect() : null;
         pea.Init(Vector3.right, OccupiedCell, effect);
+        pea.SetShooterVisual(PlantType);
     }
+
+    protected virtual IEffect CreateProjectileEffect() => Data.CreateOnHitEffect();
 }

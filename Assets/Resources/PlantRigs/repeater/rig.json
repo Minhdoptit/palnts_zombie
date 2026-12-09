@@ -1,0 +1,101 @@
+{
+  "name": "repeater",
+  "kind": "shooter",
+  "signature": "Double heartbeat",
+  "tempo": 3.5,
+  "recoil": 1.2,
+  "sway": 2.2,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/repeater/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.421875
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.232031
+      },
+      "size": {
+        "x": 1.128516,
+        "y": 0.864844
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/repeater/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.453516,
+        "y": 0.232031
+      },
+      "center": {
+        "x": 0.105469,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.453516,
+        "y": 0.569531
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/repeater/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.232031
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.253125
+      },
+      "size": {
+        "x": 0.242578,
+        "y": 0.601172
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/repeater/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.232031
+      },
+      "center": {
+        "x": -0.210938,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.611719,
+        "y": 0.464062
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/repeater/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.232031
+      },
+      "center": {
+        "x": 0.210938,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.611719,
+        "y": 0.464062
+      }
+    }
+  ],
+  "accent": "PlantRigs/repeater/accent"
+}

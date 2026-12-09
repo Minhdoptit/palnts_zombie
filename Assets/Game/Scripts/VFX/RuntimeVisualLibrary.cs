@@ -8,41 +8,43 @@ public static class RuntimeVisualLibrary
 
     public static Sprite GetPlantSprite(PlantType plantType)
     {
+        var wordSprite = WordShooterVisuals.Plant(plantType);
+        if (wordSprite != null) return wordSprite;
         string resourceName = plantType switch
         {
-            PlantType.Peashooter => "FusionSprites/peashooter",
-            PlantType.Sunflower => "FusionSprites/sunflower",
-            PlantType.Twinflower => "FusionSprites/twinflower",
-            PlantType.Wallnut => "FusionSprites/wallnut",
-            PlantType.Tallnut => "FusionSprites/tallnut",
-            PlantType.CherryBomb => "FusionSprites/cherry_bomb",
-            PlantType.PotatoMine => "FusionSprites/potato_mine",
-            PlantType.Pumpkin => "FusionSprites/pumpkin",
-            PlantType.BooShroom => "FusionSprites/boo_shroom",
-            PlantType.CabbagePult => "FusionSprites/cabbage_pult",
-            PlantType.KernelPult => "FusionSprites/kernel_pult",
-            PlantType.MelonPult => "FusionSprites/melon_pult",
-            PlantType.Spikeweed => "FusionSprites/spikeweed",
-            PlantType.Glaric => "FusionSprites/garlic",
-            PlantType.CherryPeashooter => "FusionSprites/cherry_peashooter",
-            PlantType.CherryRepeater => "FusionSprites/cherry_repeater",
-            PlantType.CherryGatling => "FusionSprites/cherry_gatling",
-            PlantType.CherrySunflower => "FusionSprites/cherry_sunflower",
-            PlantType.Exonut => "FusionSprites/exonut",
-            PlantType.Repeater => "FusionSprites/repeater",
-            PlantType.Splitpea => "FusionSprites/splitpea",
-            PlantType.GooPeashooter => "FusionSprites/goo_peashooter",
-            PlantType.PeaVine => "FusionSprites/pea_vine",
-            PlantType.Fireshooter => "FusionSprites/fireshooter",
-            PlantType.Jalapeno => "FusionSprites/jalapeno",
-            PlantType.PepperPult => "FusionSprites/pepperpult",
-            PlantType.FireGatling => "FusionSprites/fire_gatling",
-            PlantType.Snowpea => "FusionSprites/snowpea",
-            PlantType.Iceberg => "FusionSprites/iceberg",
-            PlantType.IceStorm => "FusionSprites/icestorm",
-            PlantType.WinterMelon => "FusionSprites/wintermelon",
-            PlantType.IceGatling => "FusionSprites/ice_gatling",
-            PlantType.FrostfirePea => "FusionSprites/frostfire_pea",
+            PlantType.Peashooter => "Plants/peashooter",
+            PlantType.Sunflower => "Plants/sunflower",
+            PlantType.Twinflower => "Plants/twinflower",
+            PlantType.Wallnut => "Plants/wallnut",
+            PlantType.Tallnut => "Plants/tallnut",
+            PlantType.CherryBomb => "Plants/cherry_bomb",
+            PlantType.PotatoMine => "Plants/potato_mine",
+            PlantType.Pumpkin => "Plants/pumpkin",
+            PlantType.BooShroom => "Plants/boo_shroom",
+            PlantType.CabbagePult => "Plants/cabbage_pult",
+            PlantType.KernelPult => "Plants/kernel_pult",
+            PlantType.MelonPult => "Plants/melon_pult",
+            PlantType.Spikeweed => "Plants/spikeweed",
+            PlantType.Glaric => "Plants/garlic",
+            PlantType.CherryPeashooter => "Plants/cherry_peashooter",
+            PlantType.CherryRepeater => "Plants/cherry_repeater",
+            PlantType.CherryGatling => "Plants/cherry_gatling",
+            PlantType.CherrySunflower => "Plants/cherry_sunflower",
+            PlantType.Exonut => "Plants/exonut",
+            PlantType.Repeater => "Plants/repeater",
+            PlantType.Splitpea => "Plants/splitpea",
+            PlantType.GooPeashooter => "Plants/goo_peashooter",
+            PlantType.PeaVine => "Plants/pea_vine",
+            PlantType.Fireshooter => "Plants/fireshooter",
+            PlantType.Jalapeno => "Plants/jalapeno",
+            PlantType.PepperPult => "Plants/pepperpult",
+            PlantType.FireGatling => "Plants/fire_gatling",
+            PlantType.Snowpea => "Plants/snowpea",
+            PlantType.Iceberg => "Plants/iceberg",
+            PlantType.IceStorm => "Plants/icestorm",
+            PlantType.WinterMelon => "Plants/wintermelon",
+            PlantType.IceGatling => "Plants/ice_gatling",
+            PlantType.FrostfirePea => "Plants/frostfire_pea",
             _ => null
         };
 
@@ -62,13 +64,30 @@ public static class RuntimeVisualLibrary
             ZombiePoolKey.Imp => "0037_ImpZombie",
             _ => null
         };
-        return name == null ? null : LoadSprite("ZombiePreviews/" + name, 100f);
+        return name == null ? null : LoadSprite("Zombies/" + name, 100f);
     }
 
     public static Sprite GetProjectileSprite(PoolKey projectileKey)
     {
         if (projectileFallbackCache.TryGetValue(projectileKey, out var cached) && cached != null)
             return cached;
+
+        string resourcePath = projectileKey switch
+        {
+            PoolKey.CherryPeashooterProjectile => "Projectiles/cherry_bullet",
+            PoolKey.CherryPeaProjectile => "Projectiles/cherry_repeater_bullet",
+            PoolKey.CherryGatlingProjectile => "Projectiles/cherry_gatling_bullet",
+            _ => null
+        };
+        if (ZodiacBattlefieldBackground.UsesCampaignPresentation && resourcePath != null)
+        {
+            var customSprite = Resources.Load<Sprite>(resourcePath);
+            if (customSprite != null)
+            {
+                projectileFallbackCache[projectileKey] = customSprite;
+                return customSprite;
+            }
+        }
 
         Color coreColor;
         Color rimColor;
@@ -78,6 +97,8 @@ public static class RuntimeVisualLibrary
         switch (projectileKey)
         {
             case PoolKey.CherryPeaProjectile:
+            case PoolKey.CherryPeashooterProjectile:
+            case PoolKey.CherryGatlingProjectile:
                 coreColor = new Color(0.92f, 0.12f, 0.16f, 1f);
                 rimColor = new Color(0.45f, 0.02f, 0.05f, 1f);
                 highlightColor = new Color(1f, 0.72f, 0.45f, 1f);

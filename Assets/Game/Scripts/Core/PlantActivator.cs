@@ -48,10 +48,7 @@ public class PlantActivator : Singleton<PlantActivator>
         switch (plantType)
         {
             case PlantType.CherryBomb:
-                EffectPlantResolver.DamageRadius(plantType, cell, entry.targetingHelper);
-                CharacterEffects.PlayBurst(cell.transform.position + Vector3.up * 0.5f, 0,
-                    SortingOrderUtility.GetSortingOrder(LayerType.TopPlantEffect, cell.Row),
-                    new Color(1f, 0.31f, 0.27f), 15, 3.2f);
+                CherryBurst(plantType, cell, entry.targetingHelper);
                 break;
             case PlantType.Jalapeno:
                 EffectPlantResolver.DamageRow(plantType, cell.Row);
@@ -66,6 +63,26 @@ public class PlantActivator : Singleton<PlantActivator>
                 SpawnAt(effectLookup[VisualEffectType.Storm],cell, LayerType.TopPlantEffect);
                 break;
         }
+    }
+
+    public void ActivateCherrySunflower(Cell cell)
+    {
+        if (!ZodiacBattlefieldBackground.UsesCampaignPresentation)
+        {
+            Activate(PlantType.CherryBomb, cell);
+            return;
+        }
+        if (cell == null || !actLookup.TryGetValue(PlantType.CherryBomb, out var entry)) return;
+        onEffectActivate?.Raise(entry.effectType);
+        CherryBurst(PlantType.CherrySunflower, cell, entry.targetingHelper);
+    }
+
+    private static void CherryBurst(PlantType plantType, Cell cell, TargetingHelper targetingHelper)
+    {
+        EffectPlantResolver.DamageRadius(plantType, cell, targetingHelper);
+        CharacterEffects.PlayBurst(cell.transform.position + Vector3.up * 0.5f, 0,
+            SortingOrderUtility.GetSortingOrder(LayerType.TopPlantEffect, cell.Row),
+            new Color(1f, 0.31f, 0.27f), 15, 3.2f);
     }
 
     private void SpawnAt(EffectEntry entry, Cell cell, LayerType layerType)

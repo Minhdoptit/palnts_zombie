@@ -93,4 +93,7 @@ public enum ZombieType
     Gargantuar,
     Imp,
     Brickhead,
+    ZodiacGuardian,
+    ElementalWarden,
+    EclipseColossus,
 }

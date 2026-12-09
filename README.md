@@ -72,7 +72,29 @@ Zombies can carry multiple effects simultaneously. Effects interact via `EffectI
 ## Architecture
 
 ```
-Scripts/
+Assets/
+├── Game/
+│   ├── Animations/         # UI clips and reusable animation assets
+│   ├── Art/                # Backgrounds, UI art, additional zombie sprites, shaders
+│   ├── Audio/
+│   ├── Prefabs/            # Reusable scene objects and gameplay components
+│   ├── Resources/
+│   │   ├── Plants/         # Plant sprites loaded during play
+│   │   ├── VFX/            # Sprite sheets loaded by visual effects
+│   │   └── Zombies/        # Zombie sprites loaded during play
+│   ├── Scenes/
+│   ├── ScriptableObjects/  # Plant, zombie, projectile, wave and event assets
+│   └── Scripts/
+├── SpineAssets/            # Imported Spine export data
+└── Tests/
+```
+
+For example, the Iceberg prefab lives under `Assets/Game/Prefabs/Plants`, its sprite is `Assets/Game/Resources/Plants/iceberg.png`, and its gameplay data lives under `Assets/Game/ScriptableObjects/Plants`. Runtime resource keys are relative to a `Resources` folder. The Iceberg sprite key is `Plants/iceberg`.
+
+The original character images and the Lane Defense demo package are stored outside `Assets`.
+
+```
+Assets/Game/Scripts/
 ├── Core/           # Singletons, scene loading, drag, sorting, time
 ├── Data/           # ScriptableObject-style data (PlantData, ZombieData, WaveData…)
 ├── Effects/        # IEffect, all effect types, ZombieEffectController, EffectInteractionTable
@@ -121,7 +143,7 @@ Run via **Window → General → Test Runner → EditMode** in the Unity Editor.
 
 ## Tech Stack
 
-- **Unity 2022.3.32f1** (2D, Android)
+- **Unity 6000.6.7f1** (2D, Android)
 - **C#**
 - **Spine-Unity 4.2** — skeletal animation
 - **DOTween** — tweening & camera animations
@@ -133,13 +155,13 @@ Run via **Window → General → Test Runner → EditMode** in the Unity Editor.
 ## Getting Started
 
 **Requirements:**
-- Unity **2022.3.32f1**
+- Unity **6000.6.7f1**
 - Spine-Unity package **4.2** — import via Unity Package Manager or from [esotericsoftware.com](http://esotericsoftware.com/spine-unity-download)
 - Android Build Support module (nếu build cho Android)
 
 **Run in Editor:**
-1. Clone repo và mở bằng Unity Hub, chọn đúng version `2022.3.32f1`.
-2. Mở scene chính trong `Assets/Scenes/`.
+1. Clone repo và mở bằng Unity Hub, chọn đúng version `6000.6.7f1`.
+2. Mở `Assets/Game/Scenes/Scene_LoadingMain.unity`.
 3. Nhấn **Play**.
 
 **Build Android:**

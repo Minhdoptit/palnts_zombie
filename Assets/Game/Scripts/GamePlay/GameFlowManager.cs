@@ -2,15 +2,18 @@ using System.Collections;
 using DG.Tweening;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public enum GameState { Idle, CardSelection, BattleIntro, Playing, Paused, Win, Lose }
 
 public class GameFlowManager : Singleton<GameFlowManager>
 {
     public GameState CurrentState { get; private set; } = GameState.Idle;
+    public bool UseVolleyTrial { get; private set; }
+    private static bool restartVolleyTrial;
     public event System.Action<GameState> OnStateChanged;
 
-    [Header("BGM – Transition")]
+    [Header("BGM ï¿½ Transition")]
     [SerializeField] private float bgmFadeDuration = 1.0f;
 
 
@@ -79,6 +82,12 @@ public class GameFlowManager : Singleton<GameFlowManager>
 
     private void Start()
     {
+        if (ZodiacBattlefieldBackground.UsesCampaignPresentation)
+        {
+            UseVolleyTrial = restartVolleyTrial;
+            restartVolleyTrial = false;
+            gameObject.AddComponent<BalanceCombatHUD>();
+        }
         camOriginalPos = cameraTransform.position;
         SetActive(hudRoot, false);
         SetActive(pausePanel, false);
@@ -96,6 +105,12 @@ public class GameFlowManager : Singleton<GameFlowManager>
         StartCoroutine(BattleIntroSequence());
     }
 
+    public void ToggleVolleyTrial()
+    {
+        if (ZodiacBattlefieldBackground.UsesCampaignPresentation && CurrentState == GameState.CardSelection)
+            UseVolleyTrial = !UseVolleyTrial;
+    }
+
     public void OnPauseButtonClicked()
     {
         if (CurrentState == GameState.Playing) EnterPause();
@@ -105,13 +120,31 @@ public class GameFlowManager : Singleton<GameFlowManager>
     public void OnRestartClicked()
     {
         Time.timeScale = 1f;
-        SceneLoader.Instance.GoToLevel(GameSettings.SelectedLevel);
+        restartVolleyTrial = UseVolleyTrial;
+#if UNITY_EDITOR
+        if (ZodiacBattlefieldBackground.IsBalanceTest)
+        {
+            UnityEditor.SceneManagement.EditorSceneManager.LoadSceneInPlayMode(
+                gameObject.scene.path, new UnityEngine.SceneManagement.LoadSceneParameters());
+            return;
+        }
+#endif
+        if (SceneLoader.Instance != null) SceneLoader.Instance.GoToLevel(GameSettings.SelectedLevel);
+        else SceneManager.LoadScene(gameObject.scene.name);
     }
 
     public void OnExitToMenuClicked()
     {
         Time.timeScale = 1f;
-        SceneLoader.Instance.GoTo("Scene_LevelSelect");
+#if UNITY_EDITOR
+        if (ZodiacBattlefieldBackground.IsBalanceTest)
+        {
+            UnityEditor.EditorApplication.isPlaying = false;
+            return;
+        }
+#endif
+        if (SceneLoader.Instance != null) SceneLoader.Instance.GoTo("Scene_LevelSelect");
+        else SceneManager.LoadScene("Scene_LevelSelect");
     }
     public void ShowExitToMenuConfirmation(bool isShow) => SetActive(exitPanel, isShow);
     public void ShowQuitGameConfirmation(bool isShow) => SetActive(quitPanel, isShow);
@@ -120,7 +153,14 @@ public class GameFlowManager : Singleton<GameFlowManager>
     public void OnWinChanged()
     {
         if (CurrentState != GameState.Win) return;
-        SceneLoader.Instance.GoTo("Scene_LevelSelect");
+        if (ZodiacBattlefieldBackground.UsesCampaignPresentation &&
+            !UseVolleyTrial && ZodiacBattlefieldBackground.HasNextStage)
+        {
+            ZodiacBattlefieldBackground.AdvanceStage();
+            OnRestartClicked();
+            return;
+        }
+        OnExitToMenuClicked();
     }
 
     private void EnterCardSelection()
@@ -164,7 +204,10 @@ public class GameFlowManager : Singleton<GameFlowManager>
         if (WaveManager.Instance != null)
             WaveManager.Instance.OnWaveChanged += OnWaveChanged;
 
-        WaveManager.Instance?.StartLevel();
+        if (UseVolleyTrial)
+            WaveManager.Instance.StartVolleyTrial();
+        else
+            WaveManager.Instance?.StartLevel();
         SunSpawner.Instance.StartSpawning();
     }
 
@@ -203,7 +246,7 @@ public class GameFlowManager : Singleton<GameFlowManager>
 
         BGMManager.Instance?.StopAll();
 
-        SetActive(cupObject, true);
+        SetActive(cupObject, !ZodiacBattlefieldBackground.UsesCampaignPresentation);
         yield return null;
     }
 

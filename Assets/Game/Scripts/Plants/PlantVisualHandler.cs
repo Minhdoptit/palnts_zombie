@@ -8,6 +8,12 @@ public class PlantVisualHandler : MonoBehaviour
     private SkeletonAnimation skeletonAnim;
     private MeshRenderer meshRenderer;
     private SpriteRenderer customSpriteRenderer;
+    private SpriteRenderer cherryFlameRenderer;
+    private Coroutine cherryFlameLoop;
+    private CherryPlantRig cherryRig;
+    private ArticulatedPlantRig articulatedRig;
+    private bool UsingParts => articulatedRig != null && articulatedRig.gameObject.activeSelf;
+    private bool UsingCherryRig => cherryRig != null && cherryRig.gameObject.activeSelf;
     private Material glowMaterial;
     private GameObject shadow;
     private Vector3 baseScale;
@@ -21,6 +27,8 @@ public class PlantVisualHandler : MonoBehaviour
     private const float flashIntensity = 1f;
 
     private static readonly int PropGlowIntensity = Shader.PropertyToID("_GlowIntensity");
+
+    private void OnDisable() => StopCherryFlame();
 
     private void Awake()
     {
@@ -53,6 +61,46 @@ public class PlantVisualHandler : MonoBehaviour
 
     private bool ApplyCustomSpriteIfAvailable(PlantType? plantType, int sortingOrder)
     {
+        if (cherryRig != null) cherryRig.gameObject.SetActive(false);
+        if (articulatedRig != null) articulatedRig.gameObject.SetActive(false);
+        if (plantType.HasValue && WordShooterVisuals.Profile(plantType.Value, PoolKey.PeaProjectile) != null)
+        {
+            if (articulatedRig == null)
+            {
+                var rigObject = new GameObject("ArticulatedPlantVisual");
+                rigObject.transform.SetParent(transform, false);
+                rigObject.transform.localPosition = new Vector3(0, -0.35f, 0);
+                articulatedRig = rigObject.AddComponent<ArticulatedPlantRig>();
+            }
+            articulatedRig.gameObject.SetActive(true);
+            if (articulatedRig.Initialize(plantType.Value, sortingOrder))
+            {
+                usingCustomSprite = true;
+                if (meshRenderer != null) meshRenderer.enabled = false;
+                if (customSpriteRenderer != null) customSpriteRenderer.enabled = false;
+                return true;
+            }
+            articulatedRig.gameObject.SetActive(false);
+        }
+        if (plantType == PlantType.CherryPeashooter)
+        {
+            if (cherryRig == null)
+            {
+                var rigObject = new GameObject("CherryArticulatedVisual");
+                rigObject.transform.SetParent(transform, false);
+                rigObject.transform.localPosition = new Vector3(0, -0.35f, 0);
+                cherryRig = rigObject.AddComponent<CherryPlantRig>();
+            }
+            cherryRig.gameObject.SetActive(true);
+            if (cherryRig.Initialize(sortingOrder))
+            {
+                usingCustomSprite = true;
+                if (meshRenderer != null) meshRenderer.enabled = false;
+                if (customSpriteRenderer != null) customSpriteRenderer.enabled = false;
+                return true;
+            }
+            cherryRig.gameObject.SetActive(false);
+        }
         Sprite customSprite = plantType.HasValue ? RuntimeVisualLibrary.GetPlantSprite(plantType.Value) : null;
         if (customSprite != null)
         {
@@ -107,8 +155,26 @@ public class PlantVisualHandler : MonoBehaviour
             .OnComplete(StartIdleBobIfCustom);
     }
 
-    public void PlayAttackRecoil()
+    public Vector3 GetAttackPosition(Vector3 fallback, bool facingLeft = false)
+        => UsingParts ? articulatedRig.GetEmissionPosition(facingLeft) : fallback;
+
+    public void BeginAttackWindup()
     {
+        if (UsingParts) articulatedRig.Windup();
+    }
+
+    public void PlayAttackRecoil(bool facingLeft = false)
+    {
+        if (UsingParts)
+        {
+            articulatedRig.PlayAttack(facingLeft);
+            return;
+        }
+        if (UsingCherryRig)
+        {
+            cherryRig.PlayAttack();
+            return;
+        }
         if (!usingCustomSprite || customSpriteRenderer == null) return;
         recoilTween?.Kill();
         customSpriteRenderer.transform.localScale = new Vector3(1.16f, 0.88f, 1f);
@@ -118,6 +184,16 @@ public class PlantVisualHandler : MonoBehaviour
     private void StartIdleBobIfCustom()
     {
         idleBobTween?.Kill();
+        if (UsingParts)
+        {
+            articulatedRig.SetIdle(true, true);
+            return;
+        }
+        if (UsingCherryRig)
+        {
+            cherryRig.SetIdle(true);
+            return;
+        }
         if (!usingCustomSprite || customSpriteRenderer == null) return;
         customSpriteRenderer.transform.localScale = Vector3.one;
         idleBobTween = customSpriteRenderer.transform
@@ -128,6 +204,22 @@ public class PlantVisualHandler : MonoBehaviour
 
     private IEnumerator FlashRoutine()
     {
+        if (UsingParts)
+        {
+            articulatedRig.SetColor(new Color(1f, 0.95f, 0.55f));
+            yield return new WaitForSeconds(flashDuration);
+            if (UsingParts) articulatedRig.SetColor(Color.white);
+            flashCoroutine = null;
+            yield break;
+        }
+        if (UsingCherryRig)
+        {
+            cherryRig.SetColor(new Color(1f, 0.95f, 0.55f));
+            yield return new WaitForSeconds(flashDuration);
+            if (UsingCherryRig) cherryRig.SetColor(Color.white);
+            flashCoroutine = null;
+            yield break;
+        }
         if (usingCustomSprite && customSpriteRenderer != null)
         {
             var prev = customSpriteRenderer.color;
@@ -158,6 +250,7 @@ public class PlantVisualHandler : MonoBehaviour
 
     public void SetGhostVisual(PlantType? plantType = null)
     {
+        StopCherryFlame();
         if (shadow != null) shadow.SetActive(false);
         int order = SortingOrderUtility.GetSortingOrder(LayerType.GhostPlant);
         idleBobTween?.Kill();
@@ -167,6 +260,7 @@ public class PlantVisualHandler : MonoBehaviour
 
     public void SetRealVisual(PlantType plantType, int row)
     {
+        StopCherryFlame();
         if (shadow != null) shadow.SetActive(true);
         var layerSorting = plantType.GetFieldType() == FieldType.Normal
                          ? LayerType.NormalPlant : LayerType.SupportPlant;
@@ -174,22 +268,80 @@ public class PlantVisualHandler : MonoBehaviour
         if (!ApplyCustomSpriteIfAvailable(plantType, order))
             ApplyPlantTint(plantType);
         else
+        {
             StartIdleBobIfCustom();
+            if (plantType == PlantType.CherryRepeater) StartCherryFlame();
+        }
         SetAlpha(1f);
     }
 
     public void SetDisplayVisual(PlantType? plantType = null)
     {
+        StopCherryFlame();
         if (shadow != null) shadow.SetActive(false);
         int order = SortingOrderUtility.GetSortingOrder(LayerType.DisplayPlant);
         idleBobTween?.Kill();
         if (!ApplyCustomSpriteIfAvailable(plantType, order) && plantType.HasValue)
             ApplyPlantTint(plantType.Value);
+        if (UsingParts) articulatedRig.SetIdle(true);
         SetAlpha(1f);
+    }
+
+    private void StartCherryFlame()
+    {
+        var frames = CharacterEffects.GetCherryFlameFrames();
+        if (frames == null) return;
+
+        if (cherryFlameRenderer == null)
+        {
+            var flame = new GameObject("CherryRepeaterFlame");
+            flame.transform.SetParent(customSpriteRenderer.transform, false);
+            cherryFlameRenderer = flame.AddComponent<SpriteRenderer>();
+        }
+
+        var bounds = customSpriteRenderer.sprite.bounds;
+        cherryFlameRenderer.transform.localPosition = new Vector3(
+            bounds.min.x + bounds.size.x * 0.53f, bounds.min.y + bounds.size.y * 0.69f, 0f);
+        cherryFlameRenderer.transform.localScale = Vector3.one * (bounds.size.x * 0.80f);
+        cherryFlameRenderer.sortingLayerID = customSpriteRenderer.sortingLayerID;
+        cherryFlameRenderer.sortingOrder = customSpriteRenderer.sortingOrder - 1;
+        cherryFlameRenderer.enabled = true;
+        cherryFlameLoop = StartCoroutine(AnimateCherryFlame(frames));
+    }
+
+    private IEnumerator AnimateCherryFlame(Sprite[] frames)
+    {
+        float startedAt = Time.time;
+        while (true)
+        {
+            int frame = Mathf.FloorToInt((Time.time - startedAt) / CharacterEffects.CherryFlameFrameDuration) % frames.Length;
+            cherryFlameRenderer.sprite = frames[frame];
+            yield return null;
+        }
+    }
+
+    private void StopCherryFlame()
+    {
+        if (cherryFlameLoop != null)
+        {
+            StopCoroutine(cherryFlameLoop);
+            cherryFlameLoop = null;
+        }
+        if (cherryFlameRenderer != null) cherryFlameRenderer.enabled = false;
     }
 
     public void SetAlpha(float alpha)
     {
+        if (UsingParts)
+        {
+            articulatedRig.SetAlpha(alpha);
+            return;
+        }
+        if (UsingCherryRig)
+        {
+            cherryRig.SetAlpha(alpha);
+            return;
+        }
         if (usingCustomSprite && customSpriteRenderer != null)
         {
             var c = customSpriteRenderer.color;
@@ -241,6 +393,14 @@ public class PlantVisualHandler : MonoBehaviour
 
     public void ResetAll()
     {
+        StopCherryFlame();
+        if (flashCoroutine != null)
+        {
+            StopCoroutine(flashCoroutine);
+            flashCoroutine = null;
+        }
+        if (cherryRig != null) cherryRig.gameObject.SetActive(false);
+        if (articulatedRig != null) articulatedRig.gameObject.SetActive(false);
         fusionTween?.Kill();
         idleBobTween?.Kill();
         recoilTween?.Kill();

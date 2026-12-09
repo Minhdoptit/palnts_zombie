@@ -1,0 +1,101 @@
+{
+  "name": "peashooter",
+  "kind": "shooter",
+  "signature": "Leaf comet",
+  "tempo": 2.7,
+  "recoil": 1.0,
+  "sway": 2.8,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/peashooter/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.433735
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.238554
+      },
+      "size": {
+        "x": 1.084337,
+        "y": 0.86747
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/peashooter/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.466265,
+        "y": 0.238554
+      },
+      "center": {
+        "x": 0.108434,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.466265,
+        "y": 0.585542
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/peashooter/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.221872
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.260241
+      },
+      "size": {
+        "x": 0.249398,
+        "y": 0.618072
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/peashooter/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.221872
+      },
+      "center": {
+        "x": -0.216867,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.628916,
+        "y": 0.477108
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/peashooter/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.221872
+      },
+      "center": {
+        "x": 0.216867,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.628916,
+        "y": 0.477108
+      }
+    }
+  ],
+  "accent": "PlantRigs/peashooter/accent"
+}

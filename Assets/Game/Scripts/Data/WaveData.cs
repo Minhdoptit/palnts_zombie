@@ -4,6 +4,15 @@ using UnityEngine;
 [CreateAssetMenu(fileName ="WaveData", menuName ="PVZF/Wave Data")]
 public class WaveData : ScriptableObject
 {
+    [Header("Campaign Stage")]
+    public string displayName;
+    public Sprite battlefield;
+    public float[] boardColumns;
+    public float[] boardRows;
+    public SunData sunData;
+    public ZombieData boss;
+
+    [Header("Waves")]
     public float prepareTime = 10f;
     public List<ZombiePoolKey> previews;
     public List<BigWave> bigWaves;

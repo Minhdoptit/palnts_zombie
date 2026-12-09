@@ -28,10 +28,15 @@ public class SunSpawner : Singleton<SunSpawner>
         InitData();
     }
 
+    internal void RefreshStage() => InitData();
+
     private void InitData()
     {
-        if (sunDatas == null || GameSettings.SelectedLevel >= sunDatas.Count) return;
-        var data = sunDatas[GameSettings.SelectedLevel];
+        SunData data = null;
+        if (ZodiacBattlefieldBackground.UsesCampaignPresentation)
+            data = CampaignCatalog.Current.GetStage(ZodiacBattlefieldBackground.CurrentStage).sunData;
+        else if (sunDatas != null && sunDatas.Count > 0)
+            data = sunDatas[Mathf.Clamp(GameSettings.SelectedLevel, 0, sunDatas.Count - 1)];
         if (data == null) return;
         SunManager.Instance.InitSun(data.startingSun);
         autoSpawn = data.autoSpawn;

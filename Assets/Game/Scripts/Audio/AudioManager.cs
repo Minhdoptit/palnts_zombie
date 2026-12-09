@@ -55,6 +55,7 @@ public class AudioManager : Singleton<AudioManager>
     [SerializeField] private int poolSize = 10;
 
     private AudioSource[] sourcePool;
+    private readonly Dictionary<AudioClip, float> nextCombatSound = new();
     private Dictionary<ProjectileHitType, Sound> hitSoundMap = new();
     private Dictionary<PlantEffectType, Sound> effectSoundMap = new();
     private Dictionary<PlantAttackType, Sound> plantAttackSoundMap = new();
@@ -111,7 +112,7 @@ public class AudioManager : Singleton<AudioManager>
             return;
         }
 
-        PlaySound(sound);
+        PlayCombatSound(sound);
     }
 
     private void HandleEffectActivate(PlantEffectType type)
@@ -133,6 +134,18 @@ public class AudioManager : Singleton<AudioManager>
             return;
         }
 
+        PlayCombatSound(sound);
+    }
+
+    private void PlayCombatSound(Sound sound)
+    {
+        if (sound.clip == null) return;
+        if (ZodiacBattlefieldBackground.UsesCampaignPresentation)
+        {
+            float now = Time.time;
+            if (nextCombatSound.TryGetValue(sound.clip, out float next) && now < next) return;
+            nextCombatSound[sound.clip] = now + .09f;
+        }
         PlaySound(sound);
     }
 

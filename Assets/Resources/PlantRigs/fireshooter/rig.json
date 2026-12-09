@@ -1,0 +1,101 @@
+{
+  "name": "fireshooter",
+  "kind": "shooter",
+  "signature": "Flame breath",
+  "tempo": 3.9,
+  "recoil": 1.2,
+  "sway": 3.4,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/fireshooter/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.425877
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.234232
+      },
+      "size": {
+        "x": 1.139221,
+        "y": 0.873048
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/fireshooter/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.457818,
+        "y": 0.234232
+      },
+      "center": {
+        "x": 0.106469,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.457818,
+        "y": 0.574934
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/fireshooter/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.234233
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.255526
+      },
+      "size": {
+        "x": 0.244879,
+        "y": 0.606875
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/fireshooter/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.234233
+      },
+      "center": {
+        "x": -0.212938,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.617522,
+        "y": 0.468465
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/fireshooter/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.234233
+      },
+      "center": {
+        "x": 0.212938,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.617522,
+        "y": 0.468465
+      }
+    }
+  ],
+  "accent": "PlantRigs/fireshooter/accent"
+}

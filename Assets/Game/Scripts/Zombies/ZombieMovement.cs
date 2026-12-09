@@ -11,6 +11,7 @@ public class ZombieMovement : MonoBehaviour
     [SerializeField] private float baseSpeedMultiplier = 3f;
 
     private SkeletonAnimation skeletonAnim;
+    private ZombieBase zombie;
     private bool canMove = true;
     private float speedMultiplier = 1f;
     private Vector3 targetPosition;
@@ -20,6 +21,7 @@ public class ZombieMovement : MonoBehaviour
     private void Awake()
     {
         skeletonAnim = GetComponent<SkeletonAnimation>();
+        zombie = GetComponent<ZombieBase>();
     }
 
     private void OnEnable()
@@ -57,8 +59,13 @@ public class ZombieMovement : MonoBehaviour
     {
         if (e.Data.Name != AnimEvents.EVENT_MOVE) return;
         if (!canMove) return;
+        GetComponent<ZombieVisualHandler>().OnStep();
 
-        float stepDistance = e.Float * baseSpeedMultiplier * speedMultiplier;
+        float dataSpeed = zombie.Data != null && zombie.Data.baseSpeedMultiplier > 0
+            ? zombie.Data.baseSpeedMultiplier : 1f;
+        if (zombie.Data != null && zombie.CurrentHP <= zombie.Data.maxHP / 2)
+            dataSpeed *= Mathf.Max(1f, zombie.Data.rageSpeedMultiplier);
+        float stepDistance = e.Float * baseSpeedMultiplier * dataSpeed * speedMultiplier;
         targetPosition = transform.position + Vector3.left * stepDistance;
         isMoving = true;
     }

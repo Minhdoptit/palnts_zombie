@@ -8,7 +8,7 @@ public class SceneLoader : PersistentSingleton<SceneLoader>
 
     public void GoToLevel(int levelIndex)
     {
-        GameSettings.SelectedLevel = levelIndex;
+        GameSettings.SelectedLevel = Mathf.Clamp(levelIndex, 0, ZodiacBattlefieldBackground.StageCount - 1);
         GoTo(gameScene);
     }
 

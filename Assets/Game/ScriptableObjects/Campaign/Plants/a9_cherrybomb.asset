@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d27666c192d84014da6824c179c69631, type: 3}
+  m_Name: a9_cherrybomb
+  m_EditorClassIdentifier: 
+  plantName: Cherry Bomb
+  plantID: 9
+  plantType: 8
+  tier: 1
+  description: Cherry Bombs can blow up all zombies in an area. They have a short
+    fuse so plant them near zombies.
+  maxHP: 90
+  sunCost: 150
+  firstcooldown: 12
+  cooldown: 30
+  isInvincible: 1
+  cardSprite: {fileID: -52124541, guid: 3b8e5b83bffc86945b48e15902695d6c, type: 3}
+  effectHitType: 0
+  effectDuration: 4
+  expireEffectDuration: 4
+  effectDieDuration: 0
+  damagePerTick: 0
+  damageSource: 1
+  rangeRow: 1
+  aoeDamage: 650
+  notBeEaten: 0

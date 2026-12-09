@@ -1,8 +1,10 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class LevelSelectController : MonoBehaviour
 {
+    [SerializeField] private bool buildCampaignMenu = true;
     [Header("Setting")]
     [SerializeField] private GameObject settingPanel;
     [Header("Music")]
@@ -16,6 +18,7 @@ public class LevelSelectController : MonoBehaviour
 
     private void Start()
     {
+        if (buildCampaignMenu) CampaignLevelMenu.Build(this);
         PlayBgMusic();
     }
 
@@ -40,7 +43,17 @@ public class LevelSelectController : MonoBehaviour
     }
 
     public void OnShowSettingPanel(bool isShow) => SetPanelActive(settingPanel, isShow);
-    public void OnLevelClicked(int levelIndex) => SceneLoader.Instance.GoToLevel(levelIndex);
+    public void OnLevelClicked(int levelIndex)
+    {
+        if (SceneLoader.Instance != null)
+        {
+            SceneLoader.Instance.GoToLevel(levelIndex);
+            return;
+        }
+
+        GameSettings.SelectedLevel = Mathf.Clamp(levelIndex, 0, ZodiacBattlefieldBackground.StageCount - 1);
+        SceneManager.LoadScene(ZodiacBattlefieldBackground.CampaignScene);
+    }
     public void OnSfxSliderChanged(float value) => GameSettings.SetSfxVolume(value);
 
     public void OnMusicSliderChanged(float value)

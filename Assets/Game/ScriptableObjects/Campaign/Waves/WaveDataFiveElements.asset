@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22b05bee72a436448a6667206c346cd2, type: 3}
+  m_Name: WaveDataFiveElements
+  m_EditorClassIdentifier: 
+  displayName: Ngũ Hành Huyền Cảnh
+  battlefield: {fileID: 21300000, guid: c0ac030aa76b49089347de6fd8bfba59, type: 3}
+  boardColumns:
+  - 291
+  - 405
+  - 518
+  - 631
+  - 743
+  - 855
+  - 969
+  - 1081
+  - 1193
+  - 1309
+  boardRows:
+  - 298
+  - 408
+  - 517
+  - 626
+  - 734
+  - 848
+  sunData: {fileID: 11400000, guid: 542c402dbde64ef096563db09f7b70b2, type: 2}
+  boss: {fileID: 11400000, guid: 68324ec3746e4c60a01640e4c55c7864, type: 2}
+  prepareTime: 15
+  previews: 000000000100000002000000030000000400000005000000
+  bigWaves:
+  - smallWaves:
+    - spawnCount: 4
+      maxWaveDuration: 9
+      spawnInterval: 5
+      entries:
+      - zombieType: 0
+        weight: 100
+    - spawnCount: 3
+      maxWaveDuration: 9
+      spawnInterval: 4
+      entries:
+      - zombieType: 1
+        weight: 100
+  - smallWaves:
+    - spawnCount: 4
+      maxWaveDuration: 9
+      spawnInterval: 3
+      entries:
+      - zombieType: 5
+        weight: 100
+    - spawnCount: 3
+      maxWaveDuration: 9
+      spawnInterval: 4
+      entries:
+      - zombieType: 2
+        weight: 100
+  - smallWaves:
+    - spawnCount: 4
+      maxWaveDuration: 9
+      spawnInterval: 3
+      entries:
+      - zombieType: 1
+        weight: 100
+    - spawnCount: 2
+      maxWaveDuration: 9
+      spawnInterval: 4
+      entries:
+      - zombieType: 6
+        weight: 100
+  - smallWaves:
+    - spawnCount: 1
+      maxWaveDuration: 9
+      spawnInterval: 2
+      entries:
+      - zombieType: 4
+        weight: 100
+    - spawnCount: 5
+      maxWaveDuration: 9
+      spawnInterval: 2.5
+      entries:
+      - zombieType: 5
+        weight: 100
+    - spawnCount: 3
+      maxWaveDuration: 9
+      spawnInterval: 3
+      entries:
+      - zombieType: 2
+        weight: 100
+  - smallWaves:
+    - spawnCount: 2
+      maxWaveDuration: 9
+      spawnInterval: 6
+      entries:
+      - zombieType: 4
+        weight: 100
+    - spawnCount: 3
+      maxWaveDuration: 9
+      spawnInterval: 3
+      entries:
+      - zombieType: 6
+        weight: 100
+    - spawnCount: 4
+      maxWaveDuration: 9
+      spawnInterval: 2.5
+      entries:
+      - zombieType: 5
+        weight: 100

@@ -1,0 +1,101 @@
+{
+  "name": "cabbage_pult",
+  "kind": "pult",
+  "signature": "Leaf slingshot",
+  "tempo": 2.4,
+  "recoil": 1.0,
+  "sway": 3.0,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/cabbage_pult/body",
+      "parent": -1,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.23055
+      },
+      "center": {
+        "x": 0.134956,
+        "y": 0.326144
+      },
+      "size": {
+        "x": 0.95594,
+        "y": 0.865969
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/cabbage_pult/action",
+      "parent": 0,
+      "order": 1,
+      "anchor": {
+        "x": 0.078724,
+        "y": 0.359883
+      },
+      "center": {
+        "x": -0.303652,
+        "y": 0.348637
+      },
+      "size": {
+        "x": 1.068403,
+        "y": 0.674781
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/cabbage_pult/support",
+      "parent": 1,
+      "order": 2,
+      "anchor": {
+        "x": -0.596057,
+        "y": 0.483593
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.044985
+      },
+      "size": {
+        "x": 0.404869,
+        "y": 0.382376
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/cabbage_pult/leaf_left",
+      "parent": -1,
+      "order": 3,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.163072
+      },
+      "center": {
+        "x": -0.224927,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.618549,
+        "y": 0.326144
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/cabbage_pult/leaf_right",
+      "parent": -1,
+      "order": 3,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.163072
+      },
+      "center": {
+        "x": 0.224927,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.618549,
+        "y": 0.326144
+      }
+    }
+  ],
+  "accent": "PlantRigs/cabbage_pult/accent"
+}

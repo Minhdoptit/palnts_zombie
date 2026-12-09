@@ -51,43 +51,57 @@ public class PoolManager : Singleton<PoolManager>
         RegisterCherryFusionRuntimePools();
     }
 
+    [Header("Campaign Cherry Projectiles")]
+    [SerializeField, Min(0)] private int balanceCherryDamage = 30;
+    [SerializeField, Min(0)] private int balanceCherrySplashDamage = 14;
+
     private void RegisterCherryFusionRuntimePools()
     {
-        if (!pools.ContainsKey(PoolKey.CherryPeaProjectile))
+        RegisterCherryProjectilePool(PoolKey.CherryPeaProjectile);
+        RegisterCherryProjectilePool(PoolKey.CherryRepeaterFireProjectile);
+        if (ZodiacBattlefieldBackground.UsesCampaignPresentation)
         {
-            var baseProjPrefab = FindPrefab(projectileEntries, PoolKey.PeaProjectile);
-            if (baseProjPrefab != null)
-            {
-                var template = Instantiate(baseProjPrefab, transform);
-                template.name = "RuntimeTemplate_CherryPeaProjectile";
-                template.SetActive(false);
-
-                var oldPea = template.GetComponent<PeaProjectile>();
-                var cherryProj = template.AddComponent<CherryPeaProjectile>();
-                cherryProj.CopyBaseConfigFrom(oldPea);
-
-                var runtimeData = ScriptableObject.CreateInstance<ProjectileData>();
-                runtimeData.damageSource = DamageSource.Burn;
-                runtimeData.damage = 40;
-                runtimeData.aoeDamage = 30;
-                runtimeData.rangeRow = 1;
-                runtimeData.linearSpeed = 8f;
-                runtimeData.hasEffect = true;
-
-                cherryProj.ConfigureRuntime(PoolKey.CherryPeaProjectile, runtimeData, PoolKey.SplatFirepea);
-                if (oldPea != null) DestroyImmediate(oldPea);
-
-                pools[PoolKey.CherryPeaProjectile] = new ObjectPool<MonoBehaviour>(template, transform, 0);
-            }
+            RegisterCherryProjectilePool(PoolKey.CherryPeashooterProjectile);
+            RegisterCherryProjectilePool(PoolKey.CherryGatlingProjectile);
         }
 
-        RegisterCherryShooterPool(PoolKey.CherryPeashooter, "RuntimeTemplate_CherryPeashooter", 1, 0.14f, PoolKey.CherryPeaProjectile);
-        RegisterCherryShooterPool(PoolKey.CherryRepeater, "RuntimeTemplate_CherryRepeater", 2, 0.16f, PoolKey.CherryPeaProjectile);
-        RegisterCherryShooterPool(PoolKey.CherryGatling, "RuntimeTemplate_CherryGatling", 4, 0.10f, PoolKey.CherryPeaProjectile);
+        RegisterCherryShooterPool(PoolKey.CherryPeashooter, "RuntimeTemplate_CherryPeashooter", 1, 0.14f, ZodiacBattlefieldBackground.UsesCampaignPresentation ? PoolKey.CherryPeashooterProjectile : PoolKey.CherryPeaProjectile);
+        RegisterCherryShooterPool(PoolKey.CherryRepeater, "RuntimeTemplate_CherryRepeater", 2, 0.16f, PoolKey.CherryRepeaterFireProjectile);
+        RegisterCherryShooterPool(PoolKey.CherryGatling, "RuntimeTemplate_CherryGatling", 4, 0.10f, ZodiacBattlefieldBackground.UsesCampaignPresentation ? PoolKey.CherryGatlingProjectile : PoolKey.CherryPeaProjectile);
         RegisterCherryShooterPool(PoolKey.FireGatling, "RuntimeTemplate_FireGatling", 4, 0.10f, PoolKey.FirepeaProjectile);
         RegisterCherryShooterPool(PoolKey.IceGatling, "RuntimeTemplate_IceGatling", 4, 0.10f, PoolKey.SnowpeaProjectile);
         RegisterCherryShooterPool(PoolKey.FrostfirePea, "RuntimeTemplate_FrostfirePea", 2, 0.14f, PoolKey.FirepeaProjectile, PoolKey.SnowpeaProjectile);
         RegisterCherrySunflowerPool();
+    }
+
+    private void RegisterCherryProjectilePool(PoolKey key)
+    {
+        if (pools.ContainsKey(key)) return;
+
+        var baseProjPrefab = FindPrefab(projectileEntries, PoolKey.PeaProjectile);
+        if (baseProjPrefab == null) return;
+
+        var template = Instantiate(baseProjPrefab, transform);
+        template.name = $"RuntimeTemplate_{key}";
+        template.SetActive(false);
+
+        var oldPea = template.GetComponent<PeaProjectile>();
+        var cherryProj = template.AddComponent<CherryPeaProjectile>();
+        cherryProj.CopyBaseConfigFrom(oldPea);
+
+        var runtimeData = ScriptableObject.CreateInstance<ProjectileData>();
+        runtimeData.damageSource = DamageSource.Burn;
+        bool useCampaignDamage = ZodiacBattlefieldBackground.UsesCampaignPresentation;
+        runtimeData.damage = useCampaignDamage ? balanceCherryDamage : 40;
+        runtimeData.aoeDamage = useCampaignDamage ? balanceCherrySplashDamage : 30;
+        runtimeData.rangeRow = 1;
+        runtimeData.linearSpeed = 8f;
+        runtimeData.hasEffect = true;
+
+        cherryProj.ConfigureRuntime(key, runtimeData, PoolKey.SplatFirepea);
+        if (oldPea != null) DestroyImmediate(oldPea);
+
+        pools[key] = new ObjectPool<MonoBehaviour>(template, transform, 0);
     }
 
     private void RegisterCherrySunflowerPool()
@@ -237,6 +251,9 @@ public enum PoolKey
     WintermelonProjectile = 8,
     PepperProjectile = 9,
     CherryPeaProjectile = 10,
+    CherryRepeaterFireProjectile = 11,
+    CherryPeashooterProjectile = 12,
+    CherryGatlingProjectile = 13,
 
     //Splat VFX
     SplatPea = 100,

@@ -1,0 +1,101 @@
+{
+  "name": "fire_gatling",
+  "kind": "gatling",
+  "signature": "Ember turbine",
+  "tempo": 4.1,
+  "recoil": 1.25,
+  "sway": 1.7,
+  "parts": [
+    {
+      "name": "body",
+      "sprite": "PlantRigs/fire_gatling/body",
+      "parent": 2,
+      "order": 2,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.457336
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.218726
+      },
+      "size": {
+        "x": 1.093629,
+        "y": 0.914672
+      }
+    },
+    {
+      "name": "action",
+      "sprite": "PlantRigs/fire_gatling/action",
+      "parent": 0,
+      "order": 3,
+      "anchor": {
+        "x": 0.447394,
+        "y": 0.178957
+      },
+      "center": {
+        "x": 0.139189,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.516988,
+        "y": 0.616409
+      }
+    },
+    {
+      "name": "support",
+      "sprite": "PlantRigs/fire_gatling/support",
+      "parent": -1,
+      "order": 0,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.216602
+      },
+      "center": {
+        "x": 0.0,
+        "y": 0.23861
+      },
+      "size": {
+        "x": 0.228668,
+        "y": 0.566699
+      }
+    },
+    {
+      "name": "leaf_left",
+      "sprite": "PlantRigs/fire_gatling/leaf_left",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.216602
+      },
+      "center": {
+        "x": -0.198842,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.576641,
+        "y": 0.437452
+      }
+    },
+    {
+      "name": "leaf_right",
+      "sprite": "PlantRigs/fire_gatling/leaf_right",
+      "parent": -1,
+      "order": 1,
+      "anchor": {
+        "x": 0.0,
+        "y": 0.216602
+      },
+      "center": {
+        "x": 0.198842,
+        "y": 0.0
+      },
+      "size": {
+        "x": 0.576641,
+        "y": 0.437452
+      }
+    }
+  ],
+  "accent": "PlantRigs/fire_gatling/accent"
+}

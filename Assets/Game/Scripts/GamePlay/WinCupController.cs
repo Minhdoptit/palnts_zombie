@@ -35,6 +35,12 @@ public class WinCupController : MonoBehaviour, IPointerClickHandler
         transform.DOScale(Vector3.one, flyInDuration).SetEase(Ease.OutBack).SetUpdate(true);
     }
 
+    private void OnDisable()
+    {
+        transform.DOKill();
+        transform.localPosition = targetPos;
+    }
+
     public void OnPointerClick(PointerEventData eventData)
     {
         if (clicked) return;

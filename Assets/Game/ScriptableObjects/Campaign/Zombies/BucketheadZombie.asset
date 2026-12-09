@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d5712720e0d7324e9dc5d108fd9eff7, type: 3}
+  m_Name: BucketheadZombie
+  m_EditorClassIdentifier: 
+  zombieName: Buckethead Zombie
+  zombieID: 1
+  zombieType: 2
+  maxHP: 220
+  armorHP: 240
+  attackDamage: 28
+  baseSpeedMultiplier: 0.82
+  isEatAnim: 1
+  immuneToFreeze: 0
+  weakToElectric: 0
+  cardSprite: {fileID: 0}
+  spawnCost: 3

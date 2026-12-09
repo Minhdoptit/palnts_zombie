@@ -20,6 +20,10 @@ public class ZombieManager : Singleton<ZombieManager>
     [SerializeField] private float distanceSpawn = 3f;
 
     public IReadOnlyList<ZombieBase> ActiveZombies => activeZombies;
+    public float SpawnDistance => distanceSpawn;
+
+    public int GetSpawnCost(ZombieType type) =>
+        dataLookup.TryGetValue(type, out var data) ? Mathf.Max(1, data.spawnCost) : 1;
 
     private Dictionary<ZombieType, ZombiePoolKey> keyLookup = new();
     private Dictionary<ZombieType, ZombieData> dataLookup = new();
@@ -60,6 +64,7 @@ public class ZombieManager : Singleton<ZombieManager>
         Vector3 spawnPos = spawnCell.transform.position + new Vector3(distanceSpawn, 0f, 0f);
 
         var zombie = PoolManager.Instance.GetZombie<ZombieBase>(key, spawnPos, Quaternion.identity);
+        if (zombie == null) return null;
         zombie.Init(dataLookup[zombieType]);
 
         RegisterZombie(zombie);
@@ -92,8 +97,8 @@ public class ZombieManager : Singleton<ZombieManager>
         foreach (var zombie in activeZombies)
         {
             if (zombie == null) continue;
-            var cellTracker = zombie.GetComponentInChildren<CellTracker>();
-            if (cellTracker.Row == row && fromPosX <= zombie.transform.position.x)
+            var cellTracker = zombie.CellTracker;
+            if (cellTracker != null && cellTracker.Row == row && fromPosX <= zombie.transform.position.x)
             {
                 return true;
             }
@@ -112,7 +117,7 @@ public class ZombieManager : Singleton<ZombieManager>
         {
             if (zombie == null) continue;
 
-            var cellTracker = zombie.GetComponentInChildren<CellTracker>();
+            var cellTracker = zombie.CellTracker;
             if (cellTracker == null) continue;
 
             if (cellTracker.Row == row && fromPosX <= zombie.transform.position.x)
